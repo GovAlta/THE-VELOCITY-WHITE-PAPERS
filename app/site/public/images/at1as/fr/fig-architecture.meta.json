@@ -1,0 +1,236 @@
+{
+  "paper_id": "at1as",
+  "locale": "fr",
+  "slot": "fig-architecture",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/at1as/fr/fig-architecture.jpg",
+    "height": 1060,
+    "nodes": [
+      {
+        "id": "p",
+        "x": 575,
+        "y": 30,
+        "w": 450,
+        "h": 85,
+        "title": "Le fonctionnaire",
+        "lines": [
+          "se connecte avec Microsoft"
+        ]
+      },
+      {
+        "id": "ask",
+        "x": 525,
+        "y": 165,
+        "w": 550,
+        "h": 85,
+        "title": "Demander à Atlas",
+        "lines": [
+          "par la voix ou au clavier, dans l’application ou depuis tout produit"
+        ]
+      },
+      {
+        "id": "yes",
+        "x": 40,
+        "y": 310,
+        "w": 430,
+        "h": 110,
+        "title": "Le oui de la personne",
+        "lines": [
+          "un aperçu, puis un oui, avant qu’Atlas",
+          "partage, envoie, supprime ou lance le travail"
+        ]
+      },
+      {
+        "id": "ag",
+        "x": 525,
+        "y": 310,
+        "w": 550,
+        "h": 110,
+        "title": "L’agent Atlas",
+        "lines": [
+          "une boucle de programme qui agit comme la personne;",
+          "modèle par défaut Claude Sonnet 5.5"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "aud",
+        "x": 1130,
+        "y": 310,
+        "w": 430,
+        "h": 110,
+        "title": "Le registre d’audit",
+        "lines": [
+          "en ajout seul : qui a fait quoi,",
+          "sur quel objet et pourquoi"
+        ]
+      },
+      {
+        "id": "tools",
+        "x": 525,
+        "y": 480,
+        "w": 550,
+        "h": 85,
+        "title": "Le catalogue d’outils",
+        "lines": [
+          "245 outils, chacun avec une classe de risque"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "con",
+        "x": 40,
+        "y": 640,
+        "w": 470,
+        "h": 130,
+        "title": "Connecteurs",
+        "lines": [
+          "Microsoft 365 comme la personne; GitHub, Jira,",
+          "Confluence et ServiceNow avec",
+          "la clé propre de la personne"
+        ]
+      },
+      {
+        "id": "ses",
+        "x": 565,
+        "y": 640,
+        "w": 470,
+        "h": 130,
+        "title": "Séances et tableau",
+        "lines": [
+          "écoute une réunion et la trie en",
+          "douze types de fiches; sujets, cartables",
+          "et éléments de travail"
+        ]
+      },
+      {
+        "id": "code",
+        "x": 1090,
+        "y": 640,
+        "w": 470,
+        "h": 130,
+        "title": "Projets de codage et équipes d’agents",
+        "lines": [
+          "quatre agents de codage; chacun s’exécute dans un",
+          "conteneur scellé; un répartiteur en code",
+          "ordinaire réveille les membres et applique les limites"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "db",
+        "x": 40,
+        "y": 840,
+        "w": 470,
+        "h": 110,
+        "title": "Base de données et stockage",
+        "lines": [
+          "à Montréal; un dépôt privé",
+          "par personne"
+        ]
+      },
+      {
+        "id": "mod",
+        "x": 565,
+        "y": 840,
+        "w": 470,
+        "h": 110,
+        "title": "Les modèles",
+        "lines": [
+          "Claude et Gemini sur Vertex AI; Grok et",
+          "recherche Web via la passerelle"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "w",
+        "x": 1090,
+        "y": 840,
+        "w": 470,
+        "h": 110,
+        "title": "La sentinelle",
+        "lines": [
+          "aux 20 minutes : lit les billets, corrige",
+          "petits bogues, publie et déploie"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "p",
+        "to": "ask",
+        "fromSide": "b",
+        "toSide": "t"
+      },
+      {
+        "from": "ask",
+        "to": "ag",
+        "fromSide": "b",
+        "toSide": "t"
+      },
+      {
+        "from": "ag",
+        "to": "yes"
+      },
+      {
+        "from": "ag",
+        "to": "aud"
+      },
+      {
+        "from": "ag",
+        "to": "tools",
+        "fromSide": "b",
+        "toSide": "t"
+      },
+      {
+        "from": "tools",
+        "to": "con",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 605
+      },
+      {
+        "from": "tools",
+        "to": "ses",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 605
+      },
+      {
+        "from": "tools",
+        "to": "code",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 605
+      },
+      {
+        "from": "con",
+        "to": "db",
+        "fromSide": "b",
+        "toSide": "t",
+        "dashed": true
+      },
+      {
+        "from": "ses",
+        "to": "mod",
+        "fromSide": "b",
+        "toSide": "t",
+        "dashed": true
+      },
+      {
+        "from": "code",
+        "to": "w",
+        "fromSide": "b",
+        "toSide": "t",
+        "dashed": true
+      }
+    ],
+    "note": "NOUS AVONS CONÇU ET NOUS EXPLOITONS TOUT CE QUI SE TROUVE AU-DESSUS DES MODÈLES. LES MODÈLES SONT PAYÉS AU JETON."
+  },
+  "generated_at": "2026-12-07T12:54:00.505Z",
+  "bytes_jpg": 173036,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

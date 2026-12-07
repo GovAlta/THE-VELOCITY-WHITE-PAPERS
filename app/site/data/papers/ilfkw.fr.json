@@ -1,0 +1,1549 @@
+{
+  "id": "ilfkw",
+  "num": "24",
+  "sequence": "24 sur 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "L’orchestration massive d’agents",
+  "subtitle": "L’échange à tour de rôle avec une IA, en clavardage ou avec un agent de codage, laisse la personne et l’agent s’attendre mutuellement. Un orchestrateur met en place les conditions de la réussite, et une équipe d’agents travaille jour et nuit.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "agents",
+    "orchestration",
+    "harness",
+    "oversight",
+    "maximalist"
+  ],
+  "repo": null,
+  "abstract": "La plupart des gens travaillent avec l’IA à tour de rôle : la personne formule une requête, l’agent exécute, puis la personne lit la réponse et formule une nouvelle requête. Ce mode d’échange ne permet pas à une personne de démultiplier sa productivité, car notre attention est fragmentée et l’agent a besoin de directives aux heures où nous ne pouvons pas lui en donner. Le gouvernement de l’Alberta remplace l’échange à tour de rôle par l’orchestration d’agents : une personne met en place les conditions de la réussite, et une équipe d’agents travaille jour et nuit. Un seul agent ne pouvait pas mener à bien la refonte d’un grand système hérité dans les délais, et les sous-agents ne produisaient pas un travail constant. Nous avons donc choisi une équipe calquée sur Jason et les Argonautes comme prototype viable et évolutif : des agents aux capacités équivalentes, dotés de rôles distincts, de leurs propres chartes et d’un salon de clavardage commun. Nous avons constaté qu’aucun harnais ne concilie à lui seul la productivité et l’ensemble des contrôles, qu’une équipe laissée à elle-même devient une bureaucratie agentique, et que deux superviseurs qui observent l’équipe sans jamais lui parler repèrent ce que l’équipe ne voit pas en elle-même. Le présent document décrit l’échange à tour de rôle, les conditions de la réussite, l’équipe, les superviseurs, le coût de ce modèle et la place de la personne qui dirige l’équipe.",
+  "hero_image": {
+    "src": "public/images/ilfkw/fr/hero.jpg",
+    "alt": "Un long navire à rames à proue en tête de cheval et à voile crème sur une rivière des prairies, son équipage de héros nommés à des postes distincts, tandis que deux petites silhouettes observent depuis un sommet montagneux au‑dessus des nuages.",
+    "image_prompt": "An editorial cover illustration of the Argo: a long, low oared ship with classical Greek lines, a tall carved oak stem that rises into a horse's head at the bow, one mast with a single plain cream square sail and a small crow's nest, a raised stern castle with one large spoked wheel, and one round council table on the open main deck. The ship is under way on a wide prairie river with badlands cliffs and distant mountains behind. Each member of the crew works at a separate station and matches the reference sheet: Hercules, a big man in his thirties with short dark hair and a short beard, in a dark work jacket, a smith's hammer in his hand; Jason, late twenties, long dark hair tied back, a leopard-skin mantle over a navy tunic, one sandal, a rolled blueprint under his arm; Argus, in his sixties, stocky and bald with a white beard, a leather apron, an adze in his hand; Lynceus, mid twenties, lean and clean-shaven in a dark jacket, a brass spyglass; Tiphys, in his sixties, lean and weathered with white hair and a close white beard, a star chart in one hand, at the steering oar; Castor, early twenties, a felt cap with a small star, a red cloak, a riding crop; Pollux, his twin but broader, the same felt cap, a navy cloak, leather straps on his hands; Atalanta, early twenties, wild dark hair, a bearskin across one shoulder, a bow and quiver, a tablet in her hand; Orpheus, early twenties, dark curls, a long tan scarf, a small lyre at his hip. On the river bank stands Atlas, an older bearded man in a long coat who carries a large globe on his shoulders. Far above, on a mountain top that rises through a band of cloud, two small distant figures stand and watch the ship, drawn only as silhouettes. Draw every person with the face, hair, build, clothing and props shown for them in the reference sheet, as ink line and flat wash, not as a photograph. Muted Alberta cream palette, deep navy line work, rust accents on the sail trim, the cloaks and the oar blades, archival print quality. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "ilfkw-tldr",
+    "title": "L’orchestration massive d’agents",
+    "locale": "fr",
+    "owner_id": "ilfkw",
+    "slides": [
+      {
+        "id": "01",
+        "title": "L’orchestration massive d’agents",
+        "visual": "image",
+        "caption": "Livre blanc 24 · L’orchestration massive d’agents",
+        "subcaption": "Une personne, une équipe d’agents.",
+        "image": {
+          "src": "public/images/ilfkw/fr/hero.jpg",
+          "alt": "Un long navire à rames à proue en tête de cheval et à voile crème sur une rivière des prairies, son équipage de héros nommés à des postes distincts, tandis que deux petites silhouettes observent depuis un sommet montagneux au‑dessus des nuages.",
+          "image_prompt": "An editorial cover illustration of the Argo: a long, low oared ship with classical Greek lines, a tall carved oak stem that rises into a horse's head at the bow, one mast with a single plain cream square sail and a small crow's nest, a raised stern castle with one large spoked wheel, and one round council table on the open main deck. The ship is under way on a wide prairie river with badlands cliffs and distant mountains behind. Each member of the crew works at a separate station and matches the reference sheet: Hercules, a big man in his thirties with short dark hair and a short beard, in a dark work jacket, a smith's hammer in his hand; Jason, late twenties, long dark hair tied back, a leopard-skin mantle over a navy tunic, one sandal, a rolled blueprint under his arm; Argus, in his sixties, stocky and bald with a white beard, a leather apron, an adze in his hand; Lynceus, mid twenties, lean and clean-shaven in a dark jacket, a brass spyglass; Tiphys, in his sixties, lean and weathered with white hair and a close white beard, a star chart in one hand, at the steering oar; Castor, early twenties, a felt cap with a small star, a red cloak, a riding crop; Pollux, his twin but broader, the same felt cap, a navy cloak, leather straps on his hands; Atalanta, early twenties, wild dark hair, a bearskin across one shoulder, a bow and quiver, a tablet in her hand; Orpheus, early twenties, dark curls, a long tan scarf, a small lyre at his hip. On the river bank stands Atlas, an older bearded man in a long coat who carries a large globe on his shoulders. Far above, on a mountain top that rises through a band of cloud, two small distant figures stand and watch the ship, drawn only as silhouettes. Draw every person with the face, hair, build, clothing and props shown for them in the reference sheet, as ink line and flat wash, not as a photograph. Muted Alberta cream palette, deep navy line work, rust accents on the sail trim, the cloaks and the oar blades, archival print quality. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+          "style_kind": "cover"
+        },
+        "text": "L’orchestration massive d’agents. Pour atteindre les économies visées, le maximaliste doit dépasser le clavardage, où la personne et l’IA s’attendent mutuellement à tour de rôle. Le maximaliste est un orchestrateur d’agents : une personne qui dirige des dizaines, voire des centaines d’agents.",
+        "audio_file": "public/audio/fr/ilfkw-tldr/01.mp3"
+      },
+      {
+        "id": "02",
+        "title": "La cohérence à grande échelle",
+        "visual": "list",
+        "caption": "Ce que chaque agent fait à son réveil",
+        "visual_config": {
+          "items": [
+            {
+              "label": "Exécuter les bonnes tâches",
+              "desc": "Et récupérer uniquement le contexte nécessaire."
+            },
+            {
+              "label": "Contribuer à un corpus de connaissances en croissance",
+              "desc": "Et consigner ses actions."
+            },
+            {
+              "label": "Répéter sans perdre en fidélité",
+              "desc": "Sans alourdir le contexte."
+            }
+          ]
+        },
+        "text": "Le plus difficile, c’est la cohérence. Chaque fois qu’un agent est réveillé, il doit exécuter les bonnes tâches, récupérer uniquement le contexte nécessaire, contribuer à un corpus de connaissances en croissance, consigner ses actions et répéter le tout sans perdre en fidélité à mesure que son contexte s’alourdit.",
+        "audio_file": "public/audio/fr/ilfkw-tldr/02.mp3"
+      },
+      {
+        "id": "03",
+        "title": "Jason et les Argonautes",
+        "visual": "compare",
+        "caption": "Le modèle de l’équipage",
+        "visual_config": {
+          "left": {
+            "label": "Personas",
+            "body": "Des agents nommés aux rôles distincts. Les noms distinguent les agents et offrent à l’humain un repère rapide."
+          },
+          "right": {
+            "label": "Le Pont",
+            "body": "La salle de clavardage de l’équipage, où les agents s’interpellent par leur nom et se confient des tâches."
+          }
+        },
+        "text": "Notre modèle d’équipage s’inspire de Jason et les Argonautes. Chaque agent est un héros doté d’un rôle distinct et d’une charte. Les agents s’interpellent par leur nom et se confient des tâches par l’entremise du Pont, leur salle de clavardage.",
+        "audio_file": "public/audio/fr/ilfkw-tldr/03.mp3"
+      },
+      {
+        "id": "04",
+        "title": "L’équilibre est un mythe",
+        "visual": "quote",
+        "visual_config": {
+          "text": "En empilant les couches de contrôle les unes sur les autres, on finit par freiner la productivité jusqu’à l’arrêt.",
+          "cite": "Livre blanc 24 · L’orchestration massive d’agents"
+        },
+        "text": "Il ne semble pas exister de harnais parfait. Laissés à eux-mêmes, les agents de sécurité, de test et de planification embourbent tout. En empilant les couches de contrôle les unes sur les autres, on finit par freiner la productivité jusqu’à l’arrêt.",
+        "audio_file": "public/audio/fr/ilfkw-tldr/04.mp3"
+      },
+      {
+        "id": "05",
+        "title": "Les Olympiens",
+        "visual": "compare",
+        "caption": "Deux superviseurs",
+        "visual_config": {
+          "left": {
+            "label": "Zeus",
+            "body": "Claude Code. Observe depuis le mont Olympe et ne parle jamais à l’équipage."
+          },
+          "right": {
+            "label": "Héra",
+            "body": "OpenAI Codex. La seconde clé, issue d’une famille de modèles différente."
+          }
+        },
+        "text": "Nous avons donc introduit Zeus et Héra. Ils observent l’équipage depuis le mont Olympe, un projet distinct, et ne lui adressent jamais la parole. Ils transmettent leurs directives à l’humain, qui les affine et les relaie.",
+        "audio_file": "public/audio/fr/ilfkw-tldr/05.mp3"
+      },
+      {
+        "id": "06",
+        "title": "L’humain dans le récit",
+        "visual": "quote",
+        "visual_config": {
+          "text": "Le membre invisible de l’équipage est en fait l’auteur : l’humain qui raconte l’histoire.",
+          "cite": "Livre blanc 24 · L’orchestration massive d’agents"
+        },
+        "text": "Le membre invisible de l’équipage est en fait l’auteur : l’humain qui raconte l’histoire. C’est une aventure où l’humain partage la gloire, les désastres et, ultimement, les triomphes.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/fr/ilfkw-tldr/06.mp3"
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Sommaire"
+    },
+    {
+      "n": "02",
+      "title": "Le problème de l’alternance des tours"
+    },
+    {
+      "n": "03",
+      "title": "Attention fragmentée"
+    },
+    {
+      "n": "04",
+      "title": "Conditions de la réussite"
+    },
+    {
+      "n": "05",
+      "title": "La cohérence à grande échelle"
+    },
+    {
+      "n": "06",
+      "title": "Jason et les Argonautes"
+    },
+    {
+      "n": "07",
+      "title": "L’équilibre est un mythe"
+    },
+    {
+      "n": "08",
+      "title": "Coûts de l’équipage"
+    },
+    {
+      "n": "09",
+      "title": "Les Olympiens"
+    },
+    {
+      "n": "10",
+      "title": "L’humain dans le récit"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Sommaire",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "text": "Pour que les maximalistes puissent dégager ces économies, nous devons délaisser une approche conversationnelle dysfonctionnelle où l’humain et l’IA attendent l’un après l’autre, à tour de rôle. Au fond, le maximaliste est un orchestrateur d’agents : une seule personne qui orchestre des dizaines ou des centaines de sous-agents pour obtenir les résultats visés.",
+      "author_verbatim": true,
+      "bid": "b2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le problème, c’est l’alternance des tours. Que ce soit en clavardage ou avec un agent, l’alternance est un mode brisé, parce que notre attention est fragmentée et que nous ne pouvons pas répondre à l’heure où l’agent a besoin de directives.",
+      "author_verbatim": true,
+      "bid": "b83"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons remplacé l’alternance des tours par l’orchestration d’agents. Une personne établit les conditions de la réussite, et une équipe d’agents travaille jour et nuit. Comme prototype fonctionnel et extensible, nous avons choisi un équipage d’agents nommés d’après Jason et les Argonautes. Dans la refonte d’un grand système hérité, les premiers 29 % du projet ont coûté plus de 41 millions de dollars avec des équipes traditionnelles, et l’équipage livre le 71 % restant pour environ 150 000 dollars.",
+      "bid": "b84"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons constaté trois choses. Aucun harnais parfait unique ne semble exister. Un équipage laissé à lui-même devient une bureaucratie agentique que nous pouvons mesurer en coûts et en temps. Deux superviseurs, Zeus et Héra, qui surveillent l’équipage et ne transmettent leurs directives que par l’intermédiaire de l’humain, ont été très efficaces pour détecter les dérapages.",
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’humain est le membre invisible de l’équipage : l’auteur qui raconte l’histoire, fixe les missions et partage la gloire, les désastres et, ultimement, les triomphes.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Le problème de l’alternance des tours",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "La plupart des gens travaillent avec l’IA à tour de rôle. La personne rédige une requête et attend. L’IA répond, puis l’IA attend pendant que la personne lit la réponse et décide quoi demander ensuite. Nous avons travaillé de cette façon tout au long des niveaux 1, 2 et 3 de l’Académie de l’IA, d’abord en clavardage, puis avec des agents de codage. Apprendre l’IA par le clavardage nous a fait partir du mauvais pied, et nous pouvons maintenant corriger cela.",
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un agent de codage allonge chaque tour, mais conserve le même modèle. L’agent travaille de cinq à trente minutes sur une requête, puis s’arrête. La personne est rarement présente quand l’agent s’arrête, et revient 45 minutes ou trois heures plus tard, après que d’autres tâches ont capté son attention.",
+      "bid": "b85"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les deux côtés perdent du temps. Le temps que l’agent passe à attendre la personne est perdu, tout comme le temps que la personne passe à attendre l’agent. L’agent travaille tout de même plus vite qu’une personne, donc l’alternance offre un gain de vitesse par rapport au travail manuel. Le gain s’arrête là, puisqu’une personne qui donne des requêtes à un agent à la main ne peut pas accroître sa productivité au‑delà du rythme de ses propres réponses.",
+      "bid": "b86"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Attention fragmentée",
+      "bid": "b89"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’attention d’une personne est la limite. Un employé du gouvernement de l’Alberta dispose d’environ 40 minutes de travail en profondeur par jour, et il faut environ 25 minutes pour revenir à une tâche après une interruption. [Le maximaliste](/paper/jslrf) (livre blanc 23) présente ces deux chiffres.",
+      "bid": "b90"
+    },
+    {
+      "type": "paragraph",
+      "text": "Faire fonctionner plus d’agents à la main ne lève pas la limite. Une personne qui donne des requêtes à cinq agents passe d’un travail à l’autre, et chaque changement a un coût. Certaines personnes affirment pouvoir gérer 20 agents à la fois, tandis que d’autres peinent à en gérer plus de deux ou trois.",
+      "bid": "b91"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’agent a aussi besoin d’orientation quand la personne n’est pas disponible. Un agent qui travaille le jour et la nuit arrive à une question à 2 h du matin, à 14 h pendant une réunion, ou un samedi, et avec l’alternance, l’agent attend le retour de la personne.",
+      "bid": "b93"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le coût de cette attente peut être calculé. Le nombre d’agents qu’une personne peut tenir occupés équivaut au temps entre les vérifications, divisé par le temps que prend chaque vérification. Si un agent a besoin de la personne toutes les cinq minutes, une personne peut gérer deux ou trois agents. Si un agent a besoin de la personne chaque heure, une personne peut en gérer une douzaine, et si les agents fonctionnent seuls pendant cinq heures, une personne peut en diriger des dizaines. [Le maximaliste](/paper/jslrf) (livre blanc 23) présente le calcul et les quatre mois de travail qui le sous-tendent.",
+      "bid": "b82"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Conditions de la réussite",
+      "bid": "b94"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’orchestration des agents remplace l’alternance. L’orchestrateur met en place les conditions de la réussite avant que les agents démarrent, afin qu’ils puissent exécuter de longues tâches en autonomie. La vérification passe de toutes les cinq minutes à toutes les cinq heures, la personne change de contexte moins souvent, et les agents bénéficient de longues périodes de travail sans interruption.",
+      "bid": "b95"
+    },
+    {
+      "type": "paragraph",
+      "text": "La personne travaille une journée normale de sept heures et quart, et utilise cette journée pour organiser du travail qui se déroule sur 24 heures. Lorsqu’un agent s’écarte du plan durant la nuit, les conditions le ramènent au plan sans intervention de la personne.",
+      "bid": "b96"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le matin, la personne reçoit un compte rendu de ce qui s’est passé pendant la nuit et un registre des décisions qui nécessitent une intervention humaine. La personne règle les décisions, donne une orientation et poursuit sa journée.",
+      "bid": "b97"
+    },
+    {
+      "type": "table",
+      "title": "Les conditions de la réussite",
+      "columns": [
+        "Condition",
+        "Ce que cela signifie pour l’équipage"
+      ],
+      "rows": [
+        [
+          "Une mission écrite et une charte",
+          "Rédigées avant que le premier agent ne s’exécute."
+        ],
+        [
+          "Des agents nommés, un rôle chacun",
+          "Chaque agent a un nom, une identité et un seul domaine de connaissances."
+        ],
+        [
+          "Une salle commune et une mémoire commune",
+          "Les agents se confient des tâches dans un même salon de clavardage, et chacun peut consulter son propre historique."
+        ],
+        [
+          "Des couloirs, des gabarits et des normes",
+          "Chaque agent n’écrit que dans son propre domaine, et tout nouveau travail part de gabarits communs."
+        ],
+        [
+          "Une courte liste à chaque réveil",
+          "Quand un agent s’active, il lit les 20 éléments les plus importants qu’il doit connaître maintenant."
+        ],
+        [
+          "Les décisions restent entre les mains des personnes",
+          "Les agents proposent, construisent, testent et alertent. Une personne nommée décide."
+        ],
+        [
+          "Surveillance indépendante",
+          "Deux superviseurs observent l’équipe et conseillent la personne responsable."
+        ]
+      ],
+      "caption": "Les conditions que nous avons établies pour l’équipe décrite dans ce livre blanc.",
+      "source": "Équipe d’agents du gouvernement de l’Alberta, octobre et novembre 2026.",
+      "bid": "b98"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le compte rendu est plus court que le travail. Un agent transforme les résultats des autres en un bulletin quotidien, en courtes vidéos narrées, en un journal de décisions et en billets. Si 10 heures de travail d’agents deviennent un compte rendu de 15 minutes, c’est une compression de 40 fois, et un compte rendu audio peut s’écouter pendant le trajet.",
+      "bid": "b99"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les équipes réduisent encore les points de contrôle. Si un agent en orchestre une douzaine d’autres, la personne n’a affaire qu’à un seul agent. Un maximaliste peut diriger six équipes ainsi, chacune avec un orchestrateur et onze agents, et consacrer une heure par jour à chaque équipe : 15 minutes pour le compte rendu, 30 pour l’orientation et 15 pour lever les blocages. Cela représente 72 agents et six relations à gérer.",
+      "bid": "b100"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons suivi un maximaliste pendant quatre mois. De ses requêtes, 84 % ont été saisies pendant que les agents travaillaient encore, et 87 % de tous les échanges ont été amorcés par un agent ou par l’automatisation.",
+      "bid": "b101"
+    },
+    {
+      "type": "paragraph",
+      "text": "Des outils comme Nexus et Atlas, présenté dans le livre blanc 38, sont nécessaires pour permettre à une seule personne d’orchestrer des dizaines ou des centaines de sous-agents afin d’atteindre les résultats visés.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "[L’usine d’IA : orchestration et observation (Nexus)](/paper/uwpxr) (livre blanc 9) décrit Nexus, l’environnement protégé sécuritaire où nos agents travaillent et où chaque action d’un agent demeure visible et vérifiable.",
+      "bid": "b11"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "La cohérence à grande échelle",
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est difficile, comme le décrit [Le problème de la compression](/paper/eujjc). Organiser ces sous-agents en une équipe cohésive et cohérente exige toute une gamme de nouvelles compétences qui se trouvent à la périphérie de l’expérience de la plupart des gens. Cela convient davantage à un utilisateur technique, comme un programmeur qui comprend les systèmes de mémoire et les bases de données, les fichiers Markdown, les graphes de connaissances et bon nombre des autres outils utilisés pour la gestion de la mémoire.",
+      "author_verbatim": true,
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "En principe, tout repose sur une seule question. Comment garder un ensemble cohérent d’objectifs chargés dans la bonne structure d’information, pour que chaque fois qu’un agent est réveillé, il soit en mesure d’exécuter les bonnes tâches, de récupérer uniquement le contexte dont il a besoin, de contribuer à un corpus de connaissances en expansion, de suivre ses actions, et de le faire de manière répétitive sans entraîner une dégradation massive de la fidélité par l’engorgement du contexte?",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.1",
+      "title": "Ce que chaque agent fait à son réveil",
+      "caption": "Les cinq choses qu’un agent doit faire chaque fois qu’il est réveillé, si une équipe d’agents doit demeurer cohérente.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Exécuter les bonnes tâches",
+            "desc": "L’agent prend en charge le travail qui lui revient."
+          },
+          {
+            "title": "Récupérer uniquement le contexte dont il a besoin",
+            "desc": "L’agent charge ce que la tâche exige et laisse le reste."
+          },
+          {
+            "title": "Contribuer à un corpus de connaissances en expansion",
+            "desc": "Ce que l’agent apprend s’ajoute au registre partagé."
+          },
+          {
+            "title": "Suivre ses actions",
+            "desc": "L’agent consigne ce qu’il a fait."
+          },
+          {
+            "title": "Répéter sans perte de fidélité",
+            "desc": "L’agent recommence encore et encore, sans la dégradation massive de fidélité qui découle de l’engorgement du contexte."
+          }
+        ]
+      },
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un agent peut lancer des sous-agents, soit des auxiliaires à courte durée de vie qui reçoivent chacun une requête d’une page, accomplissent une tâche et s’arrêtent. Les sous-agents démarrent sans aucune mémoire du projet : quatre sous-agents à qui l’on confie le même type de tâche peuvent donc produire quatre livrables réalisés chacun différemment.",
+      "bid": "b102"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chaque agent a besoin des mêmes réponses brèves chaque fois qu’il s’active : quelle est la mission, sur quel système et quel module il travaille, à quelle étape il se trouve, ce qu’il vient de faire, ce qu’il fera ensuite, ce qui le bloque et comment faire remonter le problème. Un agent qui s’active avec ces réponses en main récupère immédiatement son contexte et reste synchronisé avec les autres agents.",
+      "bid": "b103"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une longue session finit aussi par user un agent. Lorsque son contexte se remplit, la session est compactée en un résumé, et des détails se perdent chaque fois. Après une vingtaine de compactages, l’agent ne suit plus ses instructions. L’équipage garde donc ses connaissances à l’extérieur des sessions. Nous pouvons ainsi vider un agent et le redémarrer à neuf avec sa mission et ses 20 prochaines tâches, pendant que les autres agents poursuivent leur travail.",
+      "bid": "b104"
+    },
+    {
+      "type": "paragraph",
+      "text": "On peut faire cela avec un seul agent. On peut écrire un programme pour le faire. On peut créer des outils pour son agent. Un autre des modèles consiste à créer des équipes agentiques.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Jason et les Argonautes",
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons mis sur pied le premier équipage pour la refonte d’un grand système hérité. Nous avons commencé avec un seul agent de codage et mesuré la vitesse à laquelle il terminait ses tâches. À ce rythme, un seul agent ne pouvait pas achever à temps un projet de cette ampleur. Des sous-agents étaient disponibles, mais, d’après notre expérience, ils ne produisent pas un travail constant. Il nous fallait des agents distincts, aux capacités équivalentes, qui pouvaient se répartir des tâches.",
+      "bid": "b105"
+    },
+    {
+      "type": "paragraph",
+      "text": "Des agents qui peuvent se parler entre eux peuvent organiser et répartir le travail. Cette répartition devient plus facile lorsque chaque agent possède un ensemble distinct de compétences : un agent compresse les connaissances, un autre s’occupe des données, un autre fait les tests, un autre joue le rôle d’architecte, un autre gère l’infrastructure infonuagique et un autre écrit le code. Nous avons choisi Jason et les Argonautes comme prototype viable et évolutif de ce principe.",
+      "bid": "b108"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans le volume un, nous avons présenté l’idée d’un harnais. Le présent texte va plus loin et introduit des héros et des dieux, chacun ayant son propre harnais. Ils partagent une messagerie et une collaboration communes, ont des rôles différenciés — chacun étant responsable d’une partie distincte — et travaillent selon un rythme donné.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Le harnais bien conçu](/paper/p7p2k) (livre blanc 6) décrit un harnais : l’ensemble de fichiers qui définit nos attentes à l’égard d’un agent d’IA.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il y a 12 agents dans ce cas-ci, et ils tiennent lieu d’un ensemble de rôles différents. Voyez-les comme des archétypes distincts, où chaque agent accomplit son propre rôle fondamental, à la manière des héros d’une épopée ou de l’équipage d’un navire. C’est cet état d’esprit qui nous a amenés à choisir Jason et les Argonautes. Chaque héros a sa propre compétence et sa propre histoire, et nous les avons affectés à des parties distinctes du processus réel.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cela a aidé. Cela a aidé à répartir ces agents et à éviter les conflits entre eux en leur donnant des personnages distincts, tous fonctionnant sur des modèles similaires. Cela a aussi permis à la personne utilisatrice de se créer un raccourci cognitif : comprendre comment désigner ces différents agents en leur attribuant des traits et des caractéristiques uniques, puis en les nommant.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.2",
+      "title": "L’équipage",
+      "caption": "Douze membres de l’équipage tels qu’ils apparaissent sur le site de l’équipage. Rangée du haut : Hercule, Jason, Argos, Lyncée, Tiphys, Castor. Rangée du bas : Pollux, Atalante, Orphée, Atlas, Athéna, Apollon. Chaque allure s’inspire du mythe.",
+      "image": {
+        "src": "public/images/ilfkw/fr/fig-24-1.jpg",
+        "alt": "Douze portraits disposés sur deux rangées de six : un homme barbu à une forge avec un ordinateur portable et un marteau; un jeune homme vêtu d’un manteau en peau de léopard tenant un plan; un vieux charpentier de navire en tablier de cuir avec une herminette; un jeune homme mince avec une longue-vue; un timonier à la barbe blanche avec une carte des étoiles; un jeune homme en cape rouge et bonnet de feutre; son jumeau en cape bleu marine; une jeune femme avec une peau d’ours et une tablette; un jeune homme avec une écharpe et une lyre; un homme plus âgé portant un globe; une femme en veste bleu marine avec un carnet; un homme en long manteau bleu marine sur un rocher au-dessus d’une rivière.",
+        "image_prompt": "Portraits from the crew's site. Shared style: \"Photorealistic full-length portrait in warm golden-hour light, on the weathered wooden deck of an ancient Greek ship moored on a wide prairie river with badlands cliffs behind\". Each portrait adds that member's look, for example Jason: \"Late 20s, long dark hair tied back, light stubble, one sandal, a leopard-skin mantle over a navy tunic; an open, persuasive face; a rolled blueprint and dividers.\" All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’équipage comptait au départ 12 membres et est passé à 15. Héphaïstos s’est joint à l’équipe pour maintenir les standards, et une deuxième paire de construction, Hercule2 et Lyncée2, s’est ajoutée par la suite.",
+      "bid": "b23"
+    },
+    {
+      "type": "table",
+      "title": "L’effectif",
+      "columns": [
+        "Membre",
+        "Rôle",
+        "Fonctionne sur"
+      ],
+      "rows": [
+        [
+          "Hercule",
+          "Bâtisseur et orchestrateur. Écrit tout le code du produit et réveille, surveille et relance l’équipage.",
+          "Claude Code"
+        ],
+        [
+          "Jason",
+          "Architecte et navigateur. Trace l’architecture cible, les normes et l’ordre des travaux.",
+          "Claude Code"
+        ],
+        [
+          "Argus et Tiphys",
+          "Argus bâtit l’infrastructure et chaque environnement. Tiphys dirige la migration des données.",
+          "Claude Code"
+        ],
+        [
+          "Lyncée et Héphaïstos",
+          "Lyncée effectue les tests et agit comme barrière avant chaque fusion. Héphaïstos maintient les normes de référence et évalue la structure du code.",
+          "Claude Code"
+        ],
+        [
+          "Castor et Pollux",
+          "Castor est l’équipe rouge, pour la sécurité offensive. Pollux est l’équipe bleue, pour la sécurité défensive et la résilience.",
+          "Claude Code"
+        ],
+        [
+          "Atalante, Atlas et Orphée",
+          "Atalante tient la mémoire partagée, le Deck et le journal des décisions. Atlas rédige et présente le compte rendu quotidien. Orphée s’occupe de la gestion du changement, des vidéos et de la formation.",
+          "Claude Code"
+        ],
+        [
+          "Athéna et Apollon",
+          "Athéna est la guide et l’auditrice. Apollon est le dépanneur et le contradicteur. Ni l’un ni l’autre n’a de livrables.",
+          "OpenAI Codex (Athéna) et xAI Grok (Apollon)"
+        ],
+        [
+          "Hercules2 et Lynceus2",
+          "Le second chef de construction, pour la reddition de comptes, et le réviseur du second chef de construction.",
+          "Claude Code"
+        ]
+      ],
+      "caption": "Athéna et Apollon fonctionnent volontairement sur d’autres familles de modèles. La charte d’Apollon se lit ainsi : « L’équipage est Claude; quand tous sont d’accord, tu vérifies s’ils ne se trompent pas tous de la même façon. »",
+      "source": "Liste de l’équipage, 22 novembre 2026.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il s’agit de Jason et des Argonautes. Jason est le pilote, donc il joue davantage un rôle de planificateur : Jason dirige le plan. Hercule est le principal agent de codage, parce qu’il relève les défis : c’est l’archétype héroïque et puissant qui assume le gros du travail, tandis que les autres ont leurs propres rôles distincts.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les agents se désignent entre eux par leur nom. Ils se parlent par l’intermédiaire du Pont, qui est leur salon de clavardage et qui leur permet de collaborer et de se confier des tâches. Ce sont tous des systèmes de codage agentiques à part entière, comme Claude Code, Codex, Grok ou Gemini. Ils fonctionnent selon leur propre horaire et ont leurs propres tâches.",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le Pont est le salon de clavardage de l’équipage. Un membre s’éveille lorsqu’un autre membre ou une personne l’interpelle par son nom, et un éveil reprend la session propre à ce membre. Les agents proposent, et seule une personne nommée prend une décision. Dans l’équipage actuel, 13 membres fonctionnent sur Claude Code, Athéna fonctionne sur OpenAI Codex et Apollon fonctionne sur xAI Grok.",
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le prototype comporte quatre règles : une limite aux boucles entre agents, une réinitialisation forcée pour un agent dont la fenêtre de contexte est pleine, la délégation entre agents indépendants qui fonctionnent comme une organisation horizontale, et une surveillance indépendante.",
+      "bid": "b109"
+    },
+    {
+      "type": "paragraph",
+      "text": "La limite aux boucles existe parce que les agents, laissés à eux-mêmes, tombent dans une boucle de politesses faite de remerciements et de réponses. Après la dernière intervention d’une personne, les agents peuvent se répondre trois fois. Cette limite coûte rarement quelque chose, car une demande qui dépasse la limite reste sur la liste du membre et est reprise au prochain éveil.",
+      "bid": "b106"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fait intéressant, ces agents, chacun avec sa propre personnalité, la respectent vraiment. Ils se réservent mutuellement un ensemble de tâches. Ils partagent une mission, et ils partagent un seul fichier crew.md, qui explique leur fonctionnement. Chacun a aussi son propre fichier distinct, sa charte, et ils travaillent tous ensemble de façon cohérente. Résultat : on peut relever de plus grands défis avec un équipage complet.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.3",
+      "title": "L’Argo",
+      "caption": "Le navire sur lequel vit l’équipage, tiré du site de l’équipage. Une personne peut parcourir 89 scènes du navire et visiter chaque membre dans ses quartiers.",
+      "image": {
+        "src": "public/images/ilfkw/fr/fig-24-2.jpg",
+        "alt": "Un long navire de bois à rames avec une proue en tête de cheval et une seule voile crème sur une rivière à l’heure dorée, avec une table ronde de conseil sur son pont et des montagnes en arrière-plan.",
+        "image_prompt": "A rendering from the crew's site. The ship's style guide describes it as a long, low oared ship with classical Greek lines, built with modern joinery; at the bow a tall carved oak stem rises into a horse's head; one mainmast amidships carries a single square sail of cream canvas, plain, with no emblem, with a small railed crow's nest platform at the masthead. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b30"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "L’équilibre est un mythe",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si les IA ont besoin d’un harnais, ne peut-on pas concevoir un harnais parfait qui équilibre parfaitement la productivité et la responsabilité, avec l’alternance des tours, la vérification des faits et l’exécution? Nous ne pouvons pas affirmer de façon définitive que c’est possible ou impossible, car il existe un nombre infini de requêtes différentes que l’on peut soumettre à ces modèles probabilistes. Ce que nous pouvons vous dire, c’est qu’il ne semble pas y avoir un seul harnais parfait.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons constaté qu’il est plus productif de réserver des périodes où les agents prennent en charge de grandes missions, comme une migration massive de base de données, la création de 72 flux de travail entre un matin et le suivant, ou encore une analyse à grande échelle sur un sujet donné, avec mise en scène et retour des résultats. Ces missions doivent franchir des jalons importants, puis se poursuivre, synthétiser les données et les cristalliser dans la mission.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans le cadre de la refonte, l’équipe a reconstruit et republié 194 formulaires en une seule nuit, et quarante bâtisseurs ont élaboré les scripts pour migrer 1,2 milliard de lignes de données en deux jours.",
+      "bid": "t1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce qui est ressorti de l’orchestration de ces agents, c’est que, laissés à eux‑mêmes, l’agent de cybersécurité, l’agent de test et l’agent de planification seront, en quelque sorte par conception, opposés au changement. Ils seront aussi réfractaires au risque par nature, et ils finiront par tout ralentir. On aboutit à une bureaucratie agentique émergente. Ce n’est pas qu’ils se disputent ou qu’il y ait un conflit entre eux. C’est qu’à force d’empiler les couches de contrôle, on finit par étouffer complètement la productivité.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "pullquote",
+      "text": "À force d’empiler les couches de contrôle, on finit par étouffer complètement la productivité.",
+      "cite": "Livre blanc 24 · L’orchestration massive d’agents",
+      "author_verbatim": true,
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "On peut l’observer de façon mesurable, en coût et en temps : trop d’agents deviennent eux‑mêmes une machine bureaucratique, et souvent un seul agent affecté à une tâche précise est beaucoup plus efficace pour s’attaquer à un enjeu ciblé.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "En une journée de construction, environ 40 % du temps des bâtisseurs a été consacré à lancer les tests ou à attendre leurs résultats, et moins de 1 % à rédiger les modifications de fichiers. Les fusions vers la branche principale sont passées de 531 au cours d’une semaine à 269 la semaine suivante.",
+      "bid": "t2"
+    },
+    {
+      "type": "table",
+      "title": "Un agent contre une équipe, même mandat",
+      "columns": [
+        "Volet",
+        "Dépenses, deux exécutions",
+        "Heures de travail",
+        "Vérifications cachées réussies, sur 80",
+        "Juges à l’aveugle, sur 10"
+      ],
+      "rows": [
+        [
+          "Un agent",
+          "20,81 $ et 23,76 $",
+          "1,3 et 1,5",
+          "80 et 78",
+          "8,2 et 6,8"
+        ],
+        [
+          "Équipe de sept rôles, appels",
+          "72,36 $ et 63,37 $",
+          "8,5 et 7,0",
+          "80 et 78",
+          "8,8 et 8,4"
+        ],
+        [
+          "Équipe de sept rôles, standard",
+          "177,86 $ et 189,20 $",
+          "7,1 et 8,6",
+          "79 et 80",
+          "8,6 et 9,0"
+        ]
+      ],
+      "caption": "Les équipes ont coûté de 3 à 8 fois plus cher et ont pris environ cinq fois plus de temps. Les vérifications cachées étaient équivalentes. Trois juges à l’aveugle, qui ont vu les applications terminées sans en connaître les auteurs, ont accordé de meilleures notes aux équipes. Avec deux essais par volet, le résultat n’indique qu’une tendance.",
+      "source": "Essais de l’équipe Atlas, novembre 2026.",
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette nature bureaucratique exige que l’orchestrateur, à la manière d’une symphonie, comporte différents mouvements ou missions, ou encore, à la manière d’un conteur, qu’il fasse passer les agents par des épreuves et des péripéties où la rapidité et la ruse sont nécessaires. Ce n’est qu’en les menant à travers ces processus qu’ils peuvent accomplir les choses de manière suffisante. Il faut aussi les soumettre à des vagues d’autoréflexion et d’auto-examen pour s’assurer qu’ils ne s’égarent pas tout simplement.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est une tâche qu’une personne pourrait accomplir, mais qu’un superviseur pourrait aussi faire.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Coûts de l’équipage",
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans l’ensemble, la séparation des tâches augmente la bande passante. Elle multiplie aussi les coûts dans une certaine mesure, parce que l’organisation de tout groupe d’opérateurs exige de la communication, et la communication, ce sont des jetons.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nos essais situent le coût d’une équipe ainsi : le coût correspond environ au nombre de membres, multiplié par le nombre de messages, multiplié par la taille de la conversation que chaque membre relit à son réveil.",
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "Au cours de ses six premières semaines, l’équipage a exécuté 22 465 réveils pour environ 38 900 dollars, soit environ 2,17 dollars par réveil. Ce total constitue une borne supérieure pour les réveils et exclut la session d’Hercule lui-même, les bâtisseurs qu’Hercule exécute, la machine virtuelle et les environnements infonuagiques.",
+      "bid": "t3"
+    },
+    {
+      "type": "paragraph",
+      "text": "La cadence est orchestrée entre les agents eux-mêmes. Il faut aussi orchestrer le transfert des connaissances avec la personne, qui a souvent beaucoup de mal à suivre ce que font ces 12 génies. Cette personne doit maintenir des points de contact cohérents et tenir des séances de stratégie, à la manière d’un véritable gestionnaire de personnel. Elle doit aussi laisser les agents travailler de façon autonome, sans que cela n’introduise d’incohérence dans la vision ni dans le produit qu’ils bâtissent.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’équipage maintient une cadence quotidienne à cet effet. Il se réunit chaque matin, Atlas présente le compte rendu du jour avant que les personnes commencent à travailler, l’équipage se réunit de nouveau en fin d’après-midi, et Atalante rédige le registre de la journée.",
+      "bid": "b51"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Les Olympiens",
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "À mesure que nous étudions et surveillons ces choses, nous constatons effectivement l’émergence de ce caractère bureaucratique, et l’agent manque d’auto-réflexion. Nous avons donc introduit deux Olympiens. Nous avons introduit Zeus et Héra.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si vous aimez la mythologie, vous savez que la relation entre Zeus, Héra et Hercule a toujours été chargée de drames. Dans notre cas, Zeus est Claude Code et Héra est OpenAI Codex. Ils supervisent et surveillent en temps réel ce que font Hercule et les autres membres de l’équipage, mais ils n’interagissent jamais avec eux. Ils observent depuis le mont Olympe, qui est un projet distinct au sein de Nexus.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.4",
+      "title": "L’équipage, l’humain et les Olympiens",
+      "caption": "Zeus et Héra lisent le registre de l’équipage sans jamais y écrire. Leurs constats sont transmis à l’humain, qui les affine et transmet les directives à l’équipage.",
+      "image": {
+        "src": "public/images/ilfkw/fr/fig-24-3.jpg",
+        "alt": "Un diagramme avec un navire à proue de cheval étiqueté L’ÉQUIPAGE au bas et un panneau de clavardage étiqueté LE PONT à côté, une personne à un bureau étiquetée L’HUMAIN au milieu, et un sommet de montagne étiqueté MONT OLYMPE en haut avec deux silhouettes étiquetées ZEUS et HÉRA. Une flèche pointillée étiquetée OBSERVE va de la montagne au navire. Une flèche pleine étiquetée CONSTATS va de la montagne à l’humain, et une flèche pleine étiquetée DIRECTIVES va de l’humain au navire.",
+        "image_prompt": "A diagram in three levels. At the bottom, a side view of a long, low oared ship with a carved horse-head prow, one mast and one plain square sail, with a row of small modern-dressed crew figures on deck, labelled \"L’ÉQUIPAGE\", and beside it a small chat-window panel with message bubbles labelled \"LE PONT\". In the middle, one person in modern office clothes seated at a desk with a laptop, labelled \"L’HUMAIN\". At the top, a mountain peak above a band of cloud labelled \"MONT OLYMPE\", with two plain seated silhouettes, drawn without faces, costumes or thrones, each looking down through a spyglass, labelled \"ZEUS\" and \"HÉRA\". A dashed arrow labelled \"OBSERVE\" runs from the mountain down to the ship. A solid arrow labelled \"CONSTATS\" runs from the mountain to the person at the desk. A solid arrow labelled \"DIRECTIVES\" runs from the person at the desk to the ship. No statues, no togas, no classical columns. The only words in the image are: L’ÉQUIPAGE, LE PONT, L’HUMAIN, MONT OLYMPE, ZEUS, HÉRA, OBSERVE, CONSTATS, DIRECTIVES. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram"
+      },
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ils surveillent les fichiers de mémoire de chaque membre, le degré de dégradation du contexte qu’il subit, le nombre de compactages, les tours effectués, ses demandes de tirage, ses erreurs. Ils mesurent même des éléments que l’utilisateur ne peut pas voir, comme les commandes shell et les commandes de test exécutées en coulisse, le nombre et l’efficacité des sous-agents, ainsi que l’alternance des tours, qui tend à se dégrader avec le temps à mesure que chaque agent s’enlise dans ses propres ornières. Ils dégagent des directives à transmettre à l’humain, qui les transmettra à l’agent.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un script d’observation s’exécute toutes les dix minutes, et Zeus et Héra se réveillent dans une nouvelle session lorsqu’un changement important est survenu. Le script signale, par exemple, un fichier de session de plus de 50 Mo ou un membre dont plus de 40 % des commandes shell exécutent des tests.",
+      "bid": "t4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Zeus et Héra sont intentionnellement deux modèles de pointe distincts. L’un propose un constat, et l’autre vérifie les preuves et le confirme ou le conteste. Les deux, en travaillant ensemble, ont démontré une intervention efficace. Au cours de leurs quatre premières semaines, les superviseurs ont consigné 115 constats.",
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "Parmi les constats, les bâtisseurs ont exécuté 359 commandes de test pour 50 modifications de fichiers, et à deux reprises dans la même journée, l’équipage a dit à l’humain que du travail avait été déposé alors qu’une synchronisation avait retenu les 20 éléments.",
+      "bid": "t5"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un constat illustre le fonctionnement du schéma. Hercule avait mené une seule session pendant quinze jours ; la session avait atteint 464 Mo et avait été compactée 23 fois. Zeus a proposé que cette longue session faisait dériver Hercule et lui faisait perdre ses méthodes. Héra a contesté une affirmation, et Zeus a resserré le constat. L’humain a demandé à quelle fréquence vider la session, Zeus a rédigé une formulation, et l’humain a dit à Hercule de consigner le plan et d’amorcer une nouvelle session. Hercule a mesuré l’effet. Dans l’ancienne session, l’étape médiane du bâtisseur prenait 28 minutes. Dans la nouvelle session, le lendemain, l’étape médiane prenait sept minutes, avec des étapes plus courtes et une règle de test allégée en place. Hercule amorce désormais une nouvelle session à chaque passation de l’après-midi ou après deux compactages, selon la première éventualité.",
+      "bid": "b107"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cela s’est révélé très efficace pour détecter quand les choses dérapent. Pourquoi, demanderez-vous, les dieux ne contrôlent-ils pas simplement le destin de l’équipage ? L’IA n’est pas parfaite. Comme ils utilisent les mêmes modèles, ils sont soumis aux mêmes biais et aux mêmes pièges cognitifs qu’Hercule et l’équipage. Ils transmettent donc des messages à considérer, qui sont affinés, adaptés et ajustés, puis communiqués à l’équipage.",
+      "author_verbatim": true,
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour chaque constat, les superviseurs donnent à l’humain une formulation destinée à l’équipage : une à cinq phrases que l’humain peut ajuster et envoyer en son propre nom. L’humain et les deux superviseurs partagent une pièce appelée l’Agora.",
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il est probable qu’Hercule et l’équipage aient découvert qu’il existe une forme de supervision. Il est probable, bien qu’Hercule ne l’ait jamais mentionné, qu’ils savent que l’utilisateur humain n’écrit pas les requêtes occasionnelles qui les frappent comme des coups de tonnerre venus d’en haut, simplement à la structure de l’écriture, car l’IA peut détecter d’autres IA et les superviseurs n’écrivent pas comme l’auteur. Ils ne lui en parlent jamais. Ils restent dans leur rôle et suivent la direction.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le dernier paragraphe est une observation de l’auteur. Nous ne l’avons pas mesurée.",
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quand l’équipage s’écarte de la trajectoire, faire superviser le travail par Héra et Zeus s’est révélé être un autre schéma inattendu et très efficace. Les fondations de cette approche ont été posées dans [Technique : Le harnais anti-dérive](/paper/of1cj) au volume un, et il s’agit d’une mise en œuvre du harnais anti-dérive qui est maintenant appliqué comme un schéma réutilisable.",
+      "author_verbatim": true,
+      "bid": "b65"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "L’humain dans le récit",
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous nous sommes appuyés sur ce mythe, et il nous a rendu quelques services. Il a créé un cadre raisonnable. Il a donné une structure aux différents personnages, et il nous a permis de relier l’ensemble du mythe. Mais une rose porterait un autre nom qu’elle sentirait aussi bon, et d’autres schémas que ces 12 ou 14 personnages différents verront probablement le jour.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons longuement parlé des modèles décideurs, comme Jev et Clef, et des API de décisions qui ont émergé. On pourrait les considérer comme des divinités mineures : les nymphes et les faunes de la mythologie grecque, ou les lutins et les elfes du folklore britannique. On peut les nommer comme on veut. En fait, bon nombre de maximalistes ont déjà développé leurs propres personnages pour les aider à nouer et à maintenir la relation.",
+      "author_verbatim": true,
+      "bid": "b69"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un modèle décideur est un petit modèle rapide qui fait un seul choix restreint. Dans le premier prototype Contact Alberta, un modèle décideur appelé Clef-flash tranchait quel programme un appelant visait lorsque deux programmes obtenaient des pointages rapprochés, et répondait en 38,8 millisecondes en médiane.",
+      "bid": "b70"
+    },
+    {
+      "type": "paragraph",
+      "text": "Même s’il n’existe aucune preuve en ce sens, l’aspect ludique et l’esprit d’aventure, ainsi que l’élan vers une entreprise héroïque où l’humain fait partie de l’histoire, procurent une certaine satisfaction. Donner un visage et une voix à ces personnages est un autre élément de ce que nous avons fait. Nous avons même construit un navire virtuel dans lequel ces personnages peuvent vivre et naviguer.",
+      "author_verbatim": true,
+      "bid": "b71"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.5",
+      "title": "Sous le pont",
+      "caption": "Une coupe de l’Argo tirée du site de l’équipage : la cale et ses coffres d’archives, les couchettes, les râteliers et la forge où travaille Hercule.",
+      "image": {
+        "src": "public/images/ilfkw/fr/fig-24-4.jpg",
+        "alt": "Vue en coupe d’un navire à rames en bois sur une rivière à l’heure dorée, son flanc ouvert laissant voir des pièces éclairées à la lampe sous le pont, avec des coffres, des couchettes, des râteliers d’équipement et une forge.",
+        "image_prompt": "A rendering from the crew's site: the master section view of the ship, drawn to the same ship style guide as the exterior view. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vous pouvez visiter chacun d’eux dans ses quartiers et, avec le temps, vous commencez à ressentir que vous êtes en mission. Vous vivez une aventure. Vous parlez aux personnages, vous apprenez leurs noms, vous observez leur évolution, vous voyez leurs échecs, vous vous impatientez devant eux, vous élaborez de nouvelles stratégies, vous vous attaquez à différentes choses et vous atteignez les jalons ensemble.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.6",
+      "title": "Hercule dans ses quartiers",
+      "caption": "Les quartiers d’un membre sur le site de l’équipage : le portrait, un espace pour échanger par la voix ou le texte, et l’équipement du membre.",
+      "image": {
+        "src": "public/images/ilfkw/fr/fig-24-5.jpg",
+        "alt": "Capture d’écran recadrée d’une page Web. À gauche, un portrait d’Hercule à sa forge avec un ordinateur portable et un marteau; au centre, un panneau de conversation intitulé Vous et Hercule; à droite, une image de son établi.",
+        "image_prompt": "A screenshot of the crew's site, captured on October 12, 2026, cropped to the portrait, the conversation panel and the equipment picture. It is not a generated image. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b74"
+    },
+    {
+      "type": "paragraph",
+      "text": "Même si nous parlons des agents, le membre invisible de l’équipage est en fait l’auteur : l’humain qui raconte l’histoire. Il ne s’agit pas d’une personne ennuyeuse et désabusée qui examine des demandes de tirage et assume la responsabilité des erreurs que les agents pourraient commettre. Il s’agit plutôt d’une aventure où vous, l’humain, vous épanouirez et partagerez la gloire, les revers et, au bout du compte, les triomphes.",
+      "author_verbatim": true,
+      "bid": "b75"
+    },
+    {
+      "type": "pullquote",
+      "text": "Le membre invisible de l’équipage est en fait l’auteur : l’humain qui raconte l’histoire.",
+      "cite": "Livre blanc 24 · L’orchestration massive d’agents",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si nous imaginons remplacer le système d’exploitation, Windows, Outlook et le chiffrier Excel par cette aventure visuellement magnifique et captivante, ce n’est pas un mauvais compromis. À bien des égards, cela nous ramène à la nature narrative des humains, ce qui constitue une expérience utilisateur bien meilleure que ce que le clavier et la souris pourraient laisser croire.",
+      "author_verbatim": true,
+      "bid": "b77"
+    },
+    {
+      "type": "table",
+      "title": "Documents connexes",
+      "columns": [
+        "Document",
+        "Pourquoi il est lié"
+      ],
+      "rows": [
+        [
+          "[Le problème de la compression](/paper/eujjc) (livre blanc 15)",
+          "Pourquoi il est difficile de garder les agents cohérents"
+        ],
+        [
+          "[Le harnais bien conçu](/paper/p7p2k) (livre blanc 6)",
+          "Chaque membre de l’équipage exécute son propre harnais"
+        ],
+        [
+          "[Technique : Le harnais anti-dérive](/paper/of1cj) (livre blanc 18)",
+          "Les Olympiens le mettent en pratique"
+        ],
+        [
+          "[L’usine d’IA : orchestration et observation (Nexus)](/paper/uwpxr) (livre blanc 9)",
+          "Nexus héberge l’équipage et le mont Olympe"
+        ],
+        [
+          "[Le maximaliste](/paper/jslrf) (livre blanc 23)",
+          "Le maximaliste comme orchestrateur"
+        ],
+        [
+          "Nexus 2.0",
+          "La prochaine version de Nexus"
+        ],
+        [
+          "[Atlas et le destin numérique](/paper/at1as) (livre blanc 38)",
+          "Présente Atlas"
+        ]
+      ],
+      "caption": "",
+      "bid": "b79"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "agents",
+        "orchestration",
+        "oversight",
+        "harness"
+      ],
+      "bid": "b80"
+    },
+    {
+      "type": "related",
+      "bid": "b81"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "eujjc",
+    "p7p2k",
+    "of1cj",
+    "uwpxr",
+    "jslrf"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title"
+    ],
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "num_override": "24",
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "1808230217",
+  "audio": {
+    "src": "public/audio/fr/ilfkw.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/fr/ilfkw-seg/title.mp3",
+        "dur": 3,
+        "hash": "9486390d0445",
+        "chars": 41
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/fr/ilfkw-seg/subtitle.mp3",
+        "dur": 14,
+        "hash": "7bf1a844f584",
+        "chars": 242
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/fr/ilfkw-seg/abstract.mp3",
+        "dur": 83,
+        "hash": "a3bec7aa9646",
+        "chars": 1444
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/fr/ilfkw-seg/b1.mp3",
+        "dur": 1,
+        "hash": "98376b9c4cfa",
+        "chars": 9
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/fr/ilfkw-seg/b2.mp3",
+        "dur": 20,
+        "hash": "9e4120352f7a",
+        "chars": 361
+      },
+      {
+        "seg": "b83",
+        "src": "public/audio/fr/ilfkw-seg/b83.mp3",
+        "dur": 13,
+        "hash": "0a5ec6742a1a",
+        "chars": 240
+      },
+      {
+        "seg": "b84",
+        "src": "public/audio/fr/ilfkw-seg/b84.mp3",
+        "dur": 30,
+        "hash": "1bfd8d83b330",
+        "chars": 505
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/fr/ilfkw-seg/b4.mp3",
+        "dur": 22,
+        "hash": "bfe35d4dc015",
+        "chars": 378
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/fr/ilfkw-seg/b5.mp3",
+        "dur": 10,
+        "hash": "d83b32a368da",
+        "chars": 166
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/fr/ilfkw-seg/b6.mp3",
+        "dur": 3,
+        "hash": "8ea09ecc2bb0",
+        "chars": 38
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/fr/ilfkw-seg/b8.mp3",
+        "dur": 27,
+        "hash": "af9d8ad1a34f",
+        "chars": 461
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/fr/ilfkw-seg/b85.mp3",
+        "dur": 17,
+        "hash": "f65586147c81",
+        "chars": 302
+      },
+      {
+        "seg": "b86",
+        "src": "public/audio/fr/ilfkw-seg/b86.mp3",
+        "dur": 24,
+        "hash": "a98921c8a481",
+        "chars": 453
+      },
+      {
+        "seg": "b89",
+        "src": "public/audio/fr/ilfkw-seg/b89.mp3",
+        "dur": 2,
+        "hash": "812a8726af3c",
+        "chars": 21
+      },
+      {
+        "seg": "b90",
+        "src": "public/audio/fr/ilfkw-seg/b90.mp3",
+        "dur": 17,
+        "hash": "fae30893ebcd",
+        "chars": 300
+      },
+      {
+        "seg": "b91",
+        "src": "public/audio/fr/ilfkw-seg/b91.mp3",
+        "dur": 16,
+        "hash": "19e658bce492",
+        "chars": 303
+      },
+      {
+        "seg": "b93",
+        "src": "public/audio/fr/ilfkw-seg/b93.mp3",
+        "dur": 15,
+        "hash": "1aeee48702b1",
+        "chars": 261
+      },
+      {
+        "seg": "b82",
+        "src": "public/audio/fr/ilfkw-seg/b82.mp3",
+        "dur": 32,
+        "hash": "b3ebe1e9d381",
+        "chars": 607
+      },
+      {
+        "seg": "b94",
+        "src": "public/audio/fr/ilfkw-seg/b94.mp3",
+        "dur": 2,
+        "hash": "758874a6c76b",
+        "chars": 26
+      },
+      {
+        "seg": "b95",
+        "src": "public/audio/fr/ilfkw-seg/b95.mp3",
+        "dur": 21,
+        "hash": "c3ef9a1626d0",
+        "chars": 399
+      },
+      {
+        "seg": "b96",
+        "src": "public/audio/fr/ilfkw-seg/b96.mp3",
+        "dur": 14,
+        "hash": "c96e3ce1ffb0",
+        "chars": 265
+      },
+      {
+        "seg": "b97",
+        "src": "public/audio/fr/ilfkw-seg/b97.mp3",
+        "dur": 13,
+        "hash": "ef9ae0c4bdad",
+        "chars": 232
+      },
+      {
+        "seg": "b99",
+        "src": "public/audio/fr/ilfkw-seg/b99.mp3",
+        "dur": 19,
+        "hash": "77c51adce35f",
+        "chars": 354
+      },
+      {
+        "seg": "b100",
+        "src": "public/audio/fr/ilfkw-seg/b100.mp3",
+        "dur": 26,
+        "hash": "47a7273ba099",
+        "chars": 425
+      },
+      {
+        "seg": "b101",
+        "src": "public/audio/fr/ilfkw-seg/b101.mp3",
+        "dur": 14,
+        "hash": "984c3605089e",
+        "chars": 218
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/fr/ilfkw-seg/b10.mp3",
+        "dur": 12,
+        "hash": "ffcc75b4847c",
+        "chars": 214
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/fr/ilfkw-seg/b11.mp3",
+        "dur": 13,
+        "hash": "fa50c9b34f3e",
+        "chars": 221
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/fr/ilfkw-seg/b12.mp3",
+        "dur": 2,
+        "hash": "4b98fa37f1ab",
+        "chars": 30
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/fr/ilfkw-seg/b13.mp3",
+        "dur": 26,
+        "hash": "9447fd0aa0cf",
+        "chars": 519
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/fr/ilfkw-seg/b14.mp3",
+        "dur": 27,
+        "hash": "c04ef7c13231",
+        "chars": 494
+      },
+      {
+        "seg": "b102",
+        "src": "public/audio/fr/ilfkw-seg/b102.mp3",
+        "dur": 19,
+        "hash": "6aa18ea7f4a7",
+        "chars": 350
+      },
+      {
+        "seg": "b103",
+        "src": "public/audio/fr/ilfkw-seg/b103.mp3",
+        "dur": 22,
+        "hash": "b2f8b80e6a00",
+        "chars": 407
+      },
+      {
+        "seg": "b104",
+        "src": "public/audio/fr/ilfkw-seg/b104.mp3",
+        "dur": 25,
+        "hash": "8eee2d43f7a4",
+        "chars": 462
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/fr/ilfkw-seg/b16.mp3",
+        "dur": 11,
+        "hash": "b7dc72d71907",
+        "chars": 184
+      },
+      {
+        "seg": "b17",
+        "src": "public/audio/fr/ilfkw-seg/b17.mp3",
+        "dur": 2,
+        "hash": "9d2855ed2c5e",
+        "chars": 24
+      },
+      {
+        "seg": "b105",
+        "src": "public/audio/fr/ilfkw-seg/b105.mp3",
+        "dur": 27,
+        "hash": "8d8bfd4c81ae",
+        "chars": 494
+      },
+      {
+        "seg": "b108",
+        "src": "public/audio/fr/ilfkw-seg/b108.mp3",
+        "dur": 27,
+        "hash": "fb59ea134ca3",
+        "chars": 483
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/fr/ilfkw-seg/b18.mp3",
+        "dur": 19,
+        "hash": "677c6888cbe1",
+        "chars": 336
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/fr/ilfkw-seg/b19.mp3",
+        "dur": 9,
+        "hash": "853cf19394cb",
+        "chars": 148
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/fr/ilfkw-seg/b20.mp3",
+        "dur": 25,
+        "hash": "9c181710af70",
+        "chars": 458
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/fr/ilfkw-seg/b21.mp3",
+        "dur": 22,
+        "hash": "1fbbedda4381",
+        "chars": 387
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/fr/ilfkw-seg/b23.mp3",
+        "dur": 12,
+        "hash": "44a34ac34928",
+        "chars": 211
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/fr/ilfkw-seg/b25.mp3",
+        "dur": 20,
+        "hash": "08a2bac3d1eb",
+        "chars": 330
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/fr/ilfkw-seg/b26.mp3",
+        "dur": 20,
+        "hash": "079273d98bea",
+        "chars": 363
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/fr/ilfkw-seg/b27.mp3",
+        "dur": 24,
+        "hash": "d6781282d455",
+        "chars": 392
+      },
+      {
+        "seg": "b109",
+        "src": "public/audio/fr/ilfkw-seg/b109.mp3",
+        "dur": 16,
+        "hash": "e301a2bd27da",
+        "chars": 283
+      },
+      {
+        "seg": "b106",
+        "src": "public/audio/fr/ilfkw-seg/b106.mp3",
+        "dur": 21,
+        "hash": "c0ad3aca36f7",
+        "chars": 382
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/fr/ilfkw-seg/b28.mp3",
+        "dur": 25,
+        "hash": "2d304638d507",
+        "chars": 427
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/fr/ilfkw-seg/b31.mp3",
+        "dur": 2,
+        "hash": "19cfa2d66eee",
+        "chars": 25
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/fr/ilfkw-seg/b32.mp3",
+        "dur": 27,
+        "hash": "67827b13592f",
+        "chars": 495
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/fr/ilfkw-seg/b33.mp3",
+        "dur": 26,
+        "hash": "ee706ad0c26d",
+        "chars": 472
+      },
+      {
+        "seg": "t1",
+        "src": "public/audio/fr/ilfkw-seg/t1.mp3",
+        "dur": 14,
+        "hash": "55a38237217a",
+        "chars": 206
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/fr/ilfkw-seg/b36.mp3",
+        "dur": 29,
+        "hash": "7696d6c52159",
+        "chars": 531
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/fr/ilfkw-seg/b38.mp3",
+        "dur": 13,
+        "hash": "b0efb35a227d",
+        "chars": 237
+      },
+      {
+        "seg": "t2",
+        "src": "public/audio/fr/ilfkw-seg/t2.mp3",
+        "dur": 19,
+        "hash": "2f7c89dc5d22",
+        "chars": 299
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/fr/ilfkw-seg/b43.mp3",
+        "dur": 28,
+        "hash": "db85125d3bcc",
+        "chars": 514
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/fr/ilfkw-seg/b44.mp3",
+        "dur": 5,
+        "hash": "278c7ab3e8a0",
+        "chars": 96
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/fr/ilfkw-seg/b45.mp3",
+        "dur": 2,
+        "hash": "804e03b932e3",
+        "chars": 20
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/fr/ilfkw-seg/b46.mp3",
+        "dur": 13,
+        "hash": "c2b1c00f8592",
+        "chars": 247
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/fr/ilfkw-seg/b47.mp3",
+        "dur": 12,
+        "hash": "2ac3e4fab458",
+        "chars": 214
+      },
+      {
+        "seg": "t3",
+        "src": "public/audio/fr/ilfkw-seg/t3.mp3",
+        "dur": 22,
+        "hash": "b5bca62f461c",
+        "chars": 333
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/fr/ilfkw-seg/b50.mp3",
+        "dur": 26,
+        "hash": "888974832e7e",
+        "chars": 503
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/fr/ilfkw-seg/b51.mp3",
+        "dur": 15,
+        "hash": "475ad15bb60b",
+        "chars": 271
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/fr/ilfkw-seg/b52.mp3",
+        "dur": 1,
+        "hash": "318431848061",
+        "chars": 14
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/fr/ilfkw-seg/b53.mp3",
+        "dur": 14,
+        "hash": "f9311cfbc51a",
+        "chars": 240
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/fr/ilfkw-seg/b54.mp3",
+        "dur": 24,
+        "hash": "4b4957ce6d13",
+        "chars": 406
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/fr/ilfkw-seg/b56.mp3",
+        "dur": 31,
+        "hash": "486c712687b8",
+        "chars": 592
+      },
+      {
+        "seg": "t4",
+        "src": "public/audio/fr/ilfkw-seg/t4.mp3",
+        "dur": 17,
+        "hash": "0caa93a67bef",
+        "chars": 300
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/fr/ilfkw-seg/b59.mp3",
+        "dur": 20,
+        "hash": "a51f32a18a57",
+        "chars": 321
+      },
+      {
+        "seg": "t5",
+        "src": "public/audio/fr/ilfkw-seg/t5.mp3",
+        "dur": 15,
+        "hash": "fc4ae3c17049",
+        "chars": 263
+      },
+      {
+        "seg": "b107",
+        "src": "public/audio/fr/ilfkw-seg/b107.mp3",
+        "dur": 55,
+        "hash": "49279b720997",
+        "chars": 892
+      },
+      {
+        "seg": "b61",
+        "src": "public/audio/fr/ilfkw-seg/b61.mp3",
+        "dur": 23,
+        "hash": "20ccb7ae1c0f",
+        "chars": 438
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/fr/ilfkw-seg/b62.mp3",
+        "dur": 14,
+        "hash": "82971f1a56b0",
+        "chars": 242
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/fr/ilfkw-seg/b63.mp3",
+        "dur": 26,
+        "hash": "fd05ce521cc4",
+        "chars": 505
+      },
+      {
+        "seg": "b64",
+        "src": "public/audio/fr/ilfkw-seg/b64.mp3",
+        "dur": 5,
+        "hash": "8d63164bf7ee",
+        "chars": 83
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/fr/ilfkw-seg/b65.mp3",
+        "dur": 20,
+        "hash": "ec142e1e0dd3",
+        "chars": 383
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/fr/ilfkw-seg/b67.mp3",
+        "dur": 2,
+        "hash": "3d7508df0d84",
+        "chars": 23
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/fr/ilfkw-seg/b68.mp3",
+        "dur": 21,
+        "hash": "572868e91684",
+        "chars": 368
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/fr/ilfkw-seg/b69.mp3",
+        "dur": 24,
+        "hash": "ed99d1e7304e",
+        "chars": 437
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/fr/ilfkw-seg/b70.mp3",
+        "dur": 19,
+        "hash": "3abec96ba261",
+        "chars": 311
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/fr/ilfkw-seg/b71.mp3",
+        "dur": 21,
+        "hash": "6aaf2ad56e8e",
+        "chars": 401
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/fr/ilfkw-seg/b73.mp3",
+        "dur": 23,
+        "hash": "e29f4f8855d7",
+        "chars": 410
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/fr/ilfkw-seg/b75.mp3",
+        "dur": 24,
+        "hash": "478cd2f73a6f",
+        "chars": 430
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/fr/ilfkw-seg/b77.mp3",
+        "dur": 20,
+        "hash": "f400db18843d",
+        "chars": 378
+      }
+    ],
+    "duration_sec": 1557
+  },
+  "reading_min": 26
+}

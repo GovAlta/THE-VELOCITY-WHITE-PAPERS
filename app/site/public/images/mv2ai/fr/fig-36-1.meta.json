@@ -1,0 +1,289 @@
+{
+  "paper_id": "mv2ai",
+  "locale": "fr",
+  "slot": "fig-36-1",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/mv2ai/fr/fig-36-1.jpg",
+    "height": 850,
+    "lanes": [
+      {
+        "x": 40,
+        "y": 60,
+        "w": 300,
+        "h": 700,
+        "label": "APPELANTS"
+      },
+      {
+        "x": 380,
+        "y": 60,
+        "w": 720,
+        "h": 700,
+        "label": "MVAI SUR CLOUD RUN, MONTRÉAL"
+      },
+      {
+        "x": 1140,
+        "y": 60,
+        "w": 420,
+        "h": 700,
+        "label": "SERVICES EXTERNES"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "person",
+        "x": 65,
+        "y": 120,
+        "w": 250,
+        "h": 110,
+        "title": "Personne",
+        "lines": [
+          "dans un navigateur, authentifiée",
+          "par la passerelle"
+        ]
+      },
+      {
+        "id": "agent",
+        "x": 65,
+        "y": 300,
+        "w": 250,
+        "h": 110,
+        "title": "Agent d’IA",
+        "lines": [
+          "clé API, 28 outils MCP",
+          "ou l’API REST"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "atlas",
+        "x": 65,
+        "y": 480,
+        "w": 250,
+        "h": 110,
+        "title": "Atlas",
+        "lines": [
+          "une clé de service qui agit",
+          "au nom d’une personne désignée"
+        ]
+      },
+      {
+        "id": "web",
+        "x": 415,
+        "y": 120,
+        "w": 290,
+        "h": 110,
+        "title": "Service Web",
+        "lines": [
+          "appli, API et MCP;",
+          "coordonne et assemble"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "db",
+        "x": 415,
+        "y": 300,
+        "w": 290,
+        "h": 100,
+        "title": "Base de données des tâches",
+        "lines": [
+          "tâches, journal d’audit, registre des dépenses"
+        ]
+      },
+      {
+        "id": "store",
+        "x": 415,
+        "y": 480,
+        "w": 290,
+        "h": 110,
+        "title": "Stockage privé",
+        "lines": [
+          "un conteneur par personne,",
+          "aucun accès public"
+        ]
+      },
+      {
+        "id": "work",
+        "x": 775,
+        "y": 120,
+        "w": 290,
+        "h": 110,
+        "title": "Travailleurs de construction",
+        "lines": [
+          "jusqu’à 20 conteneurs : ébauche,",
+          "voix, minutage, mixage, vérifications"
+        ]
+      },
+      {
+        "id": "render",
+        "x": 775,
+        "y": 330,
+        "w": 290,
+        "h": 110,
+        "title": "Parc de rendu",
+        "lines": [
+          "jusqu’à 200 machines, une",
+          "tranche de 4 secondes chacune"
+        ]
+      },
+      {
+        "id": "pres",
+        "x": 775,
+        "y": 600,
+        "w": 290,
+        "h": 120,
+        "title": "Piste du présentateur",
+        "lines": [
+          "Verity et Tristan : contrôles,",
+          "reprises, assemblage, rendu"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "gv",
+        "x": 1175,
+        "y": 110,
+        "w": 350,
+        "h": 85,
+        "title": "Voix Google",
+        "lines": [
+          "Montréal, au Canada"
+        ]
+      },
+      {
+        "id": "el",
+        "x": 1175,
+        "y": 215,
+        "w": 350,
+        "h": 85,
+        "title": "Voix ElevenLabs",
+        "lines": [
+          "hors du Canada"
+        ]
+      },
+      {
+        "id": "cl",
+        "x": 1175,
+        "y": 320,
+        "w": 350,
+        "h": 85,
+        "title": "Claude sur Vertex AI",
+        "lines": [
+          "rédaction, de l’autre côté de la frontière"
+        ]
+      },
+      {
+        "id": "im",
+        "x": 1175,
+        "y": 425,
+        "w": 350,
+        "h": 85,
+        "title": "Modèle d’image",
+        "lines": [
+          "illustrations, hors du Canada"
+        ]
+      },
+      {
+        "id": "hf",
+        "x": 1175,
+        "y": 605,
+        "w": 350,
+        "h": 110,
+        "title": "Modèle vidéo de synchro labiale",
+        "lines": [
+          "reçoit l’audio de narration et une",
+          "image de départ; hors du Canada"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "person",
+        "to": "web",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "agent",
+        "to": "web",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "atlas",
+        "to": "web",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "web",
+        "to": "db"
+      },
+      {
+        "from": "web",
+        "to": "work",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "web",
+        "to": "render",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 730
+      },
+      {
+        "from": "web",
+        "to": "pres",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 730
+      },
+      {
+        "from": "render",
+        "to": "store",
+        "fromSide": "l",
+        "toSide": "r",
+        "mid": 752,
+        "tone": "rust"
+      },
+      {
+        "from": "work",
+        "to": "gv",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "work",
+        "to": "el",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "work",
+        "to": "cl",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "work",
+        "to": "im",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "pres",
+        "to": "hf",
+        "fromSide": "r",
+        "toSide": "l"
+      }
+    ],
+    "note": "LE RENDU ET LE STOCKAGE RESTENT AU CANADA. LA CLASSIFICATION DÉTERMINE QUELS SERVICES EXTERNES UN FILM PEUT UTILISER."
+  },
+  "generated_at": "2026-12-07T05:38:00.125Z",
+  "bytes_jpg": 168517,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

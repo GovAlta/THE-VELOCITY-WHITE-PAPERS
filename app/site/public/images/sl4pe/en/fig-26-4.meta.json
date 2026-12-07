@@ -1,0 +1,136 @@
+{
+  "paper_id": "sl4pe",
+  "locale": "en",
+  "slot": "fig-26-4",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/sl4pe/en/fig-26-4.jpg",
+    "height": 760,
+    "nodes": [
+      {
+        "id": "note",
+        "x": 560,
+        "y": 40,
+        "w": 480,
+        "h": 95,
+        "title": "The briefing note",
+        "lines": [
+          "the information a leader needs"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "bib",
+        "x": 90,
+        "y": 230,
+        "w": 420,
+        "h": 110,
+        "title": "Bibliography",
+        "lines": [
+          "every source, in a format",
+          "that withstands audit"
+        ]
+      },
+      {
+        "id": "time",
+        "x": 590,
+        "y": 230,
+        "w": 420,
+        "h": 110,
+        "title": "Timeline",
+        "lines": [
+          "when each fact entered",
+          "the record"
+        ]
+      },
+      {
+        "id": "map",
+        "x": 1090,
+        "y": 230,
+        "w": 420,
+        "h": 110,
+        "title": "Mind map of sources",
+        "lines": [
+          "how each statement traces",
+          "to its origin"
+        ]
+      },
+      {
+        "id": "src",
+        "x": 420,
+        "y": 440,
+        "w": 760,
+        "h": 100,
+        "title": "Sources, each with provenance and pedigree",
+        "lines": [
+          "where it came from, and how reliable that origin is"
+        ]
+      },
+      {
+        "id": "first",
+        "x": 420,
+        "y": 620,
+        "w": 760,
+        "h": 95,
+        "title": "First principles",
+        "lines": [
+          "the law, the regulations, the policies"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "note",
+        "to": "bib",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 185
+      },
+      {
+        "from": "note",
+        "to": "time",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 185
+      },
+      {
+        "from": "note",
+        "to": "map",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 185
+      },
+      {
+        "from": "bib",
+        "to": "src",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 390
+      },
+      {
+        "from": "time",
+        "to": "src",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 390
+      },
+      {
+        "from": "map",
+        "to": "src",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 390
+      },
+      {
+        "from": "src",
+        "to": "first",
+        "tone": "rust"
+      }
+    ]
+  },
+  "generated_at": "2026-11-29T01:47:40.055Z",
+  "bytes_jpg": 67259,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

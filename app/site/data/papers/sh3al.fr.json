@@ -1,0 +1,1055 @@
+{
+  "id": "sh3al",
+  "num": "33",
+  "sequence": "33 sur 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "Les applications autoréparatrices et l’avenir du maintien en service",
+  "subtitle": "Une IA capable de bâtir, de déployer et de mettre à niveau une application peut aussi l’entretenir. Bâtir est devenu la partie facile; la gouvernance, et des clients prêts à y prendre part, sont les parties difficiles.",
+  "track": "Factory 2.0",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "self-healing",
+    "sustainment",
+    "governance",
+    "agents",
+    "delivery"
+  ],
+  "repo": null,
+  "abstract": "Le gouvernement de l’Alberta bâtit de nouvelles applications qui se réparent elles-mêmes : des agents repèrent les bogues, les menaces et les demandes des utilisateurs, les corrigent et déploient les correctifs dans un cadre d’autorité défini. Depuis le début d’octobre, nous avons produit 50 applications et prototypes autoréparateurs, et plusieurs s’en vont en production pour des milliers d’utilisateurs gouvernementaux.",
+  "hero_image": {
+    "src": "public/images/sh3al/fr/hero.jpg",
+    "alt": "Une usine automobile la nuit vue depuis une galerie. Des bras robotisés assemblent des voitures sur une longue chaîne sans aucun ouvrier. Au bout de la chaîne, une voiture terminée a été projetée contre un mur d’essai avec des mannequins d’essai de collision à l’intérieur, et un bras robotisé soulève la voiture endommagée pour la ramener vers la chaîne. Deux inspecteurs dans la galerie observent une rangée de cadrans.",
+    "image_prompt": "An editorial cover illustration of a car factory at night, seen from a gallery above the floor. A long assembly line of robot arms builds cars with no workers on the line. At the far end, one finished car has been driven into a concrete test wall with crash test dummies inside, and robot arms are already lifting the crumpled car back toward the start of the line to rebuild it. In the gallery, two inspectors watch a row of large gauges instead of the robots. Muted Alberta cream palette, deep navy line work, rust accents on the gauges and the test wall, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "sh3al-tldr",
+    "title": "Les applications autoréparatrices",
+    "locale": "fr",
+    "owner_id": "sh3al",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Les applications autoréparatrices",
+        "visual": "image",
+        "caption": "Livre blanc 33 · Les applications autoréparatrices",
+        "subcaption": "Et l’avenir du maintien en service.",
+        "image": {
+          "src": "public/images/sh3al/fr/hero.jpg",
+          "alt": "Une usine automobile la nuit vue depuis une galerie. Des bras robotisés assemblent des voitures sur une longue chaîne sans aucun ouvrier. Au bout de la chaîne, une voiture terminée a été projetée contre un mur d’essai avec des mannequins d’essai de collision à l’intérieur, et un bras robotisé soulève la voiture endommagée pour la ramener vers la chaîne. Deux inspecteurs dans la galerie observent une rangée de cadrans.",
+          "image_prompt": "An editorial cover illustration of a car factory at night, seen from a gallery above the floor. A long assembly line of robot arms builds cars with no workers on the line. At the far end, one finished car has been driven into a concrete test wall with crash test dummies inside, and robot arms are already lifting the crumpled car back toward the start of the line to rebuild it. In the gallery, two inspectors watch a row of large gauges instead of the robots. Muted Alberta cream palette, deep navy line work, rust accents on the gauges and the test wall, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+          "style_kind": "cover"
+        },
+        "text": "Les applications autoréparatrices et l’avenir du maintien en service. Nous concevons désormais tout ce que nous bâtissons de neuf avec l’IA de façon qu’une équipe humaine n’ait plus jamais à en assurer le soutien.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Cinquante applications",
+        "visual": "stat",
+        "caption": "Octobre et novembre 2026",
+        "visual_config": {
+          "stat_value": "50",
+          "stat_label": "applications autoréparatrices et prototypes, maintenant en test d’acceptation par les utilisateurs"
+        },
+        "text": "Du début d’octobre à la fin de novembre, nous avons produit 50 applications autoréparatrices et prototypes. Des agents écoutent les journaux des serveurs et les demandes des utilisateurs, testent chaque fonctionnalité dans le navigateur et ouvrent leurs propres billets.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Gouvernance",
+        "visual": "stat",
+        "caption": "La partie difficile",
+        "visual_config": {
+          "stat_value": "Certifier la chaîne de montage",
+          "stat_label": "et n’intervenir que lorsque la qualité descend sous un seuil"
+        },
+        "text": "Construire est désormais la partie facile. La partie difficile, c’est la gouvernance : certifier le système de livraison et ses seuils, et décider qui fixe les fonctionnalités de chaque application et combien de changement les personnes peuvent absorber.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Plateformes existantes",
+        "visual": "stat",
+        "caption": "Futurs projets d’immobilisations",
+        "visual_config": {
+          "stat_value": "65 %",
+          "stat_label": "ou plus des projets d’immobilisations que nous avons modélisés pourraient fonctionner sur des plateformes que le gouvernement possède déjà"
+        },
+        "text": "Nous avons modélisé de futurs projets d’immobilisations et constaté que 65 % ou plus de leurs exigences pourraient être satisfaites sur des plateformes que le gouvernement possède déjà, avec une couche agentique par-dessus.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Résumé"
+    },
+    {
+      "n": "02",
+      "title": "Le plus petit saut"
+    },
+    {
+      "n": "03",
+      "title": "La fouille archéologique"
+    },
+    {
+      "n": "04",
+      "title": "Cinquante applications"
+    },
+    {
+      "n": "05",
+      "title": "Gouvernance"
+    },
+    {
+      "n": "06",
+      "title": "Les clients et les attentes"
+    },
+    {
+      "n": "07",
+      "title": "Leçons"
+    },
+    {
+      "n": "08",
+      "title": "Les plateformes existantes"
+    },
+    {
+      "n": "09",
+      "title": "Prochaines étapes"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Résumé",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "Dans le volume un, une application qui se répare elle-même semblait hors d’atteinte. Les harnais agentiques ont changé la donne. Lorsque l’IA construit une application, écrit ses scripts de déploiement et ajoute ses fonctionnalités, la déployer et la maintenir devient le plus petit saut mental. Nous concevons désormais toute nouvelle application bâtie avec l’IA de sorte qu’une équipe humaine n’ait plus jamais à en assurer le soutien."
+    },
+    {
+      "type": "paragraph",
+      "text": "Du début d’octobre à la fin de novembre, nous avons produit 50 applications et prototypes autoréparateurs, maintenant en phase d’essais d’acceptation par les utilisateurs. Des agents écoutent les journaux de serveur et les demandes des utilisateurs, testent chaque fonctionnalité au moyen du navigateur, ouvrent eux-mêmes leurs billets et ferment des dizaines de bogues par jour. La construction d’une application prend environ 11 heures à partir des exigences du client, soit environ le vingtième du coût et 20 fois la vitesse de ce qui se fait de mieux actuellement.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Construire est désormais la partie facile. La partie difficile, c’est la gouvernance : certifier le système de livraison et ses seuils, et décider qui fixe les fonctionnalités de chaque application et quelle quantité de changement les gens peuvent absorber. Les clients doivent aussi être mobilisés, prêts à tester en 24 heures et capables d’exprimer leurs besoins. Nous avons modélisé de futurs projets d’immobilisations et avons constaté qu’au moins 65 % de leurs exigences pouvaient être satisfaites sur des plateformes que le gouvernement possède déjà, avec une couche agentique par‑dessus.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "APPLICATIONS AUTORÉPARATRICES ET PROTOTYPES",
+      "value": "50",
+      "body": "Produits du début d’octobre à la fin de novembre 2026, ils sont maintenant en essais d’acceptation par les utilisateurs. Plusieurs se dirigent vers la production pour des milliers d’utilisateurs gouvernementaux.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Le plus petit saut",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le volume un portait sur les méthodes de modernisation, comme la refonte d’un système. L’idée qu’une application puisse se réparer elle‑même semblait alors hors du domaine du possible. En décembre 2026, ce n’est plus le cas. Les applications autoréparatrices deviennent la norme de fait pour nos nouveaux projets d’innovation.",
+      "author_verbatim": true,
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "Elles ouvrent des possibilités pour le laboratoire de prototypes, pour Atlas, pour la console Agent Builder Console et même pour les livres blancs eux‑mêmes, comme couche agentique de réparation. Lorsque cette couche se conjuguera à nos activités de cybersécurité, elle assurera que nos systèmes demeurent intacts et sécuritaires pour des décennies à venir.",
+      "author_verbatim": true,
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lorsque nous sommes passés à la livraison appuyée par l’IA, nous avons adopté des harnais agentiques comme le Keystone Harness. Ces harnais amènent l’agent à mettre en œuvre la documentation, l’architecture et les exigences de ce qu’il construit. [Le harnais bien conçu](/paper/p7p2k) (livre blanc 6) décrit ce qu’est un harnais.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Autrefois, nous remettions ces solutions à des équipes humaines qui lisaient la documentation et assuraient le soutien du système. Si une IA peut construire l’application, écrire les scripts Terraform pour la déployer, puis la mettre à niveau et y ajouter de nouvelles fonctionnalités de manière itérative et continue, alors c’est en fait le plus petit saut mental pour une IA que de la déployer et de la maintenir. Les scripts Terraform sont des fichiers qui décrivent l’infrastructure infonuagique dont une application a besoin.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce qui manque, c’est une série de contrôles relativement légers et un changement de mentalité : tout ce que nous construisons de nouveau avec l’IA selon ces méthodes devrait être conçu de sorte qu’une équipe humaine n’ait plus jamais à en assurer le soutien.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "La vitesse à laquelle l’IA produit du travail dépasse la capacité humaine à l’absorber. Une IA peut construire 10 applications en une journée, et il n’y a aucun moyen que 10 équipes de produit de 100 personnes puissent les reprendre et en assurer le soutien le lendemain. Dans l’autre sens, les applications soutenues par des humains n’ont rarement assez de documentation, d’architecture et de cartes de services pour qu’une IA puisse les reprendre. Nous sommes un peu dans une impasse entre ces deux groupes.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "La fouille archéologique",
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un environnement d’entreprise manque de précision et de structure, mais regorge de connaissances tacites et tribales. Nos systèmes de connaissance et de consignation sont fragmentés, les identifiants d’une même application diffèrent d’un système à l’autre, et personne n’est parvenu à relier tous ces éléments dans un graphe de connaissances faisant autorité.",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans bien des cas, une livraison appuyée par l’IA commence donc par une fouille archéologique. L’IA parcourt des dizaines de milliers de dossiers, de billets, de dépôts, de diagrammes et d’exigences client afin de brosser un premier portrait à basse résolution du système dont elle hérite. Elle doit retourner vers le client et revenir à la réalité du terrain à de nombreuses reprises.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Au fil des travaux de correction, l’IA arrive à bâtir un meilleur modèle de connaissances et à le maintenir pendant la livraison, dans une certaine mesure, mieux que ses homologues humains. Avec la bonne orchestration d’agents et des tests adversariaux, nous produisons un bien meilleur artefact, et beaucoup plus rapidement. L’artefact n’est peut-être pas exact, puisque ses sources d’information sont elles-mêmes intrinsèquement imparfaites, mais il progresse vers une cohérence avec la livraison. [Les agents rouge, bleu, vert et jaune](/paper/l199t) (livre blanc 7) décrit des agents qui mettent une application à l’épreuve comme le ferait un adversaire.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "pullquote",
+      "text": "L’application est elle-même l’artefact d’un système de connaissances et d’un ensemble de règles et de principes qui sous-tendent les lois, les règlements et les politiques du gouvernement.",
+      "cite": "Livre blanc 33 · Les applications autoréparatrices",
+      "author_verbatim": true,
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans la plupart des cas, il est nettement préférable de revenir à la réalité du terrain et de bâtir les exigences à partir de là, plutôt que de s’appuyer sur les artefacts hérités de codeurs et de développeurs humains, assemblés au fil d’une génération ou deux. [Le contenu bâclé, notre ennemi](/paper/sl4pe) (livre blanc 26) explique pourquoi le retour aux premiers principes est le remède.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Cinquante applications",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Du début d’octobre à la fin de novembre, l’Alberta a produit une cinquantaine d’applications et de prototypes autoréparateurs qui sont à diverses étapes des tests d’acceptation par les utilisateurs. La majorité est passée par le laboratoire de prototypes, et [Le laboratoire avant l’usine](/paper/pl4bx) (livre blanc 34) décrit cette méthode.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plusieurs sont en file d’attente pour passer en production et accueillir des milliers d’utilisateurs gouvernementaux : Atlas, la console Agent Builder Console, la plateforme de projets des robots Atlas, le garage d’IA lui-même et plusieurs autres systèmes clés.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ces applications partagent un environnement semblable à celui décrit dans [L’usine d’IA : orchestration et observation (Nexus)](/paper/uwpxr) (livre blanc 9). Dans cet environnement, que nous appelons le nexus de soutien faute de meilleur terme, elles disposent d’une autorité déléguée pour effectuer la détection des menaces, l’atténuation des risques, le développement et le déploiement jusqu’à un certain point — y compris jusqu’en production — à l’intérieur d’un cadre d’autorité. Dans le laboratoire de prototypes, par exemple, la session d’IA bâtit un correctif clair ou un changement demandé dans la portée d’un prototype sans étape d’approbation, transmet au propriétaire du laboratoire tout changement de portée, d’intégration, d’accès ou de contrôles de sécurité, et n’exécute jamais une commande, ne modifie jamais un accès et ne supprime jamais de données sur la seule parole d’un testeur.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.1",
+      "title": "La couche de soutien agentique",
+      "caption": "Ce que font les agents qui entourent une application autoréparatrice.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Écouter",
+            "desc": "Les agents lisent les journaux du serveur, ainsi que les bogues et les demandes de fonctionnalités envoyés par les utilisateurs."
+          },
+          {
+            "title": "Reproduire",
+            "desc": "Un agent tente de reproduire chaque problème signalé en temps réel."
+          },
+          {
+            "title": "Parcourir",
+            "desc": "Les agents parcourent l’application dans le navigateur, passent par chaque fonctionnalité et créent leurs propres billets."
+          },
+          {
+            "title": "Corriger",
+            "desc": "Un agent écrit le correctif, puis les tests, les harnais et les agents rouges et bleus le vérifient."
+          },
+          {
+            "title": "Déployer",
+            "desc": "Le correctif est déployé aussi loin que le cadre d’autorité le permet, y compris en production."
+          }
+        ]
+      },
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons des agents qui écoutent les journaux du serveur. Nous avons des agents qui écoutent les bogues et les demandes de fonctionnalités des utilisateurs et qui tentent de les reproduire en temps réel. Nous avons des agents qui pilotent d’autres applications dans le navigateur, qui passent par chaque fonctionnalité, qui créent leurs propres billets et qui ferment des dizaines de bogues par jour. Ces bogues sont repérés uniquement par des tests fonctionnels, du point de vue de l’utilisateur, même si cet utilisateur est une intelligence artificielle.",
+      "author_verbatim": true,
+      "bid": "b24"
+    },
+    {
+      "type": "table",
+      "title": "La couche de soutien à l’œuvre",
+      "columns": [
+        "Lieu",
+        "Ce qui s’est passé"
+      ],
+      "rows": [
+        [
+          "Laboratoire de prototypes, sept semaines",
+          "Les testeurs ont envoyé 769 demandes, et 540 correctifs ont été mis en production."
+        ],
+        [
+          "Laboratoire de prototypes, la dernière de ces semaines",
+          "326 demandes et 235 correctifs."
+        ],
+        [
+          "Laboratoire de prototypes, temps pour fermer une demande",
+          "La médiane est passée de 43 heures à 9 heures une fois qu’une session d’IA a fait fonctionner le laboratoire en continu."
+        ],
+        [
+          "Console Agent Builder Console, les deux premières heures où un agent la pilote",
+          "11 flux de travail exécutés et 4 bogues trouvés, chacun avec les étapes pour le reproduire."
+        ]
+      ],
+      "caption": "Au cours de la dernière de ces sept semaines, le laboratoire de prototypes a mis en production 235 correctifs, soit en moyenne plus d’un correctif à l’heure, 24 heures sur 24. L’observateur d’Atlas a lu 318 billets et publié des correctifs pour 39 des 62 billets qu’il a tenté de corriger.",
+      "source": "Rapports hebdomadaires du laboratoire de prototypes et projet de relance de l’Académie de l’IA de l’Alberta, octobre et novembre 2026.",
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour les systèmes entièrement nouveaux, lorsque nous contrôlons l’infrastructure cible et que nous intégrons dès le premier jour les tests de bout en bout et la livraison automatisée, cela devient en fait très simple.",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "À mesure que notre cadence augmente, l’auteur estime que ces applications permettent d’éviter des dizaines de millions de dollars de coûts, comparativement à ce qu’il faudrait débourser pour les obtenir par des équipes de produit agiles traditionnelles ou par des produits fournis par des tiers. Les économies ainsi réalisées se traduisent par une capacité accrue et par la possibilité d’investir dans la couche de soutien agentique qui nous permettra de faire évoluer nos systèmes.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Gouvernance",
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une fois le nexus de soutien en place, il ne reste en vérité qu’une série de décisions de gouvernance : des décisions philosophiques et organisationnelles au départ, puis des décisions du propriétaire de produit quant aux fonctionnalités à mettre de l’avant. Le propriétaire de produit doit concilier un ensemble d’exigences très disparates, provenant d’un groupe vaste et complexe de parties prenantes humaines, lesquelles se contredisent souvent d’un billet à l’autre.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "paragraph",
+      "text": "D’abord, nous devons être à l’aise avec l’idée que des agents corrigent nos systèmes. Comme l’explique [Le garage d’IA 2.0](/paper/gr4ge) (livre blanc 28), cette approche est globalement plus sécuritaire que l’inverse, bien qu’elle ne soit pas sans risque, puisque rien ne l’est.",
+      "author_verbatim": true,
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Accepter qu’un système puisse se briser et qu’un humain ne soit pas dans la boucle à chaque décision est une décision de gouvernance avec laquelle nous devons nous familiariser. Cela signifie que nous acceptons de ne pas regarder chaque robot sur la chaîne de montage. Nous avons inspecté la chaîne de montage et l’avons jugée sécuritaire. Nous n’intervenons pas sur chaque boulon et chaque rivet. Nous n’intervenons que lorsqu’une couche d’assurance ou un déclencheur signale que l’automatisation dérape : une baisse de la qualité mesurable sous un seuil. Cela exige des gabarits standards et des mesures de seuil.",
+      "author_verbatim": true,
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous devons cesser de réviser chaque correctif de chaque application et de prétendre que cette révision est autre chose qu’un théâtre, alors que l’IA écrit 99 % du code, selon l’estimation de l’auteur. La vraie question est maintenant celle-ci : comment certifier le système de livraison, et comment faire confiance aux évaluations et aux vérifications, puis les mettre en œuvre?",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si l’on imagine une usine automobile, nous devons toujours projeter la voiture contre le mur de béton avec les mannequins de collision à l’intérieur. Les agents rouges et bleus de [Cyber 2.0](/paper/cyb2r) (livre blanc 27) sont désormais automatisés dans la livraison. Comme il s’agit de logiciel, au lieu de tester une voiture sur 10 000, nous pouvons tester la même voiture 10 000 fois sur le chemin de la livraison : la fracasser, l’accidenter et la reconstruire, et renforcer l’application à l’intérieur même du processus de l’usine.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’autre volet de la gouvernance concerne qui décide de ce que chaque application doit faire. Nous devrions toujours partir de la réalité du terrain et des premiers principes, car autrement nous aboutissons à du contenu bâclé.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "table",
+      "title": "Qui décide",
+      "columns": [
+        "Décision",
+        "Qui ou quoi décide"
+      ],
+      "rows": [
+        [
+          "Ce que les règles exigent",
+          "La vérité de base, à partir des premiers principes : la législation, les règlements et les politiques"
+        ],
+        [
+          "Si un correctif peut être publié de façon sécuritaire",
+          "Le système de livraison certifié : ses évaluations, ses vérifications et ses seuils"
+        ],
+        [
+          "Quand une personne intervient",
+          "Une couche d’assurance, lorsque la qualité mesurable descend sous un seuil"
+        ],
+        [
+          "Une fonctionnalité, un niveau d’accès ou un flux de travail plutôt qu’un autre",
+          "Un ensemble de principes, une personne ou un comité à qui l’organisation délègue cette décision"
+        ],
+        [
+          "À quelle fréquence l’application change",
+          "L’organisation, selon la quantité de changement que son personnel peut absorber"
+        ]
+      ],
+      "caption": "L’IA n’a pas d’opinion sur les préférences, la conception et le style, domaines où les gens peuvent diverger. Ces décisions reviennent aux personnes.",
+      "source": "L’auteur, novembre 2026.",
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il y a aussi la question du calendrier. Mettons-nous à jour une version chaque jour, avec de nouveaux écrans en continu, ou procédons-nous de façon mesurée pour laisser le changement s’installer et permettre aux gens de s’habituer aux nouveaux processus?",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Les clients et les attentes",
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "La conception de ces applications et leur mise en service ne sont plus difficiles. Le temps médian pour bâtir une application fonctionnelle est d’environ 11 heures à partir du moment où les exigences du client sont ajoutées.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le point difficile, c’est de trouver des clients qui acceptent de participer aux essais utilisateurs dans un délai de 24 heures, qui acceptent de donner de la rétroaction à un système automatisé et qui acceptent de faire un suivi toutes les heures et chaque jour pendant que le système évolue sous leurs yeux.",
+      "author_verbatim": true,
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "Beaucoup de clients disent : je suis trop occupé à gérer un programme, je ne suis pas une personne des TI, pourquoi voulez-vous que je regarde ça, donnez-moi simplement une application pleinement fonctionnelle et qu’on en finisse. L’auteur hésite à qualifier cela de paresse.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce que beaucoup de clients veulent, c’est qu’un fournisseur arrive et règle les problèmes comme par magie. À maintes reprises, les gouvernements ont subi des échecs de livraison en TI, de l’ordre de millions à des dizaines de millions de dollars, parce que personne ne comprenait le produit qu’il recevait. Le produit n’était pas adapté à l’usage prévu, le fournisseur ne comprenait pas les activités, et les responsables des activités ne comprenaient pas l’application.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "On souhaite que tout soit aussi simple que l’achat d’une voiture neuve : on s’installe et elle roule. Ce n’est pas ce qu’est la TI. La TI est adaptée à la façon dont une organisation doit fonctionner, elle s’inscrit dans un cadre législatif et réglementaire, et elle doit respecter certains principes et certaines règles, ce qui rend chaque système unique à sa manière.",
+      "author_verbatim": true,
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le bénéficiaire doit adhérer psychologiquement à la démarche. Le plus souvent, un projet qu’on attend comme une solution clé en main échoue, parce que l’écart entre les attentes et la réalité demeure trop grand. Un système peut passer de l’analyse de rentabilisation aux essais utilisateurs en 24 heures et évoluer selon le besoin de l’utilisateur seulement dans la mesure où ce besoin est connu, et où les bénéficiaires ont les mots pour l’exprimer assez clairement pour qu’un système puisse le mettre en œuvre. Cet écart existe que ce soit un système ou une personne qui bâtisse l’application.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Leçons",
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’application est un artefact d’un système de connaissances et des règles qui sous-tendent la législation, la réglementation et les politiques. Bâtir les exigences à partir de la réalité du terrain fonctionne mieux que de s’appuyer sur des artefacts hérités.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour les systèmes entièrement nouveaux dont nous maîtrisons l’infrastructure et où les essais et la livraison automatisée sont intégrés dès le premier jour, l’autoréparation est d’une facilité déconcertante.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous inspectons et certifions la chaîne de montage, puis nous intervenons seulement lorsque la qualité descend sous un seuil donné.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’écart entre les attentes et la réalité existe, qu’un système ou un humain construise l’application.",
+      "author_verbatim": true,
+      "bid": "b48"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Les plateformes existantes",
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous devons cesser de traiter chaque application comme une entreprise individuelle qui s’étire sur des années. Nous avons modélisé un vaste ensemble de futurs projets d’immobilisations et constaté que 65 % ou plus de leurs exigences pourraient être satisfaites sur des systèmes que le gouvernement possède déjà. La couche agentique assure l’expérience utilisateur et l’intégration. Des plateformes comme ServiceNow, SharePoint, Microsoft 365 et le service de connexion du compte Alberta.ca constituent les fondations et le premier étage de ces applications.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.2",
+      "title": "Les fondations et le premier étage",
+      "caption": "Une application repose sur une couche agentique, laquelle repose sur des plateformes que le gouvernement possède déjà, configurées selon la législation, la réglementation et les politiques.",
+      "image": {
+        "src": "public/images/sh3al/fr/fig-30-3.jpg",
+        "alt": "Un diagramme de quatre boîtes empilées reliées par des flèches ascendantes. De bas en haut : la vérité de base, la législation, la réglementation et les politiques; les plateformes que le gouvernement possède déjà; la couche agentique, en rouille; et l’application demandée par un client.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec, not by an image model. Script: scripts/draw-diagram.mjs. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b51"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.3",
+      "title": "Futurs projets d’immobilisations",
+      "caption": "Parmi les futurs projets d’immobilisations que nous avons modélisés, 65 % ou plus pourraient être mis en œuvre sur des plateformes que le gouvernement possède déjà.",
+      "image": {
+        "src": "public/images/sh3al/fr/fig-30-4.jpg",
+        "alt": "Deux barres horizontales dessinées à l’échelle : pourraient fonctionner sur des plateformes que le gouvernement possède déjà, 65 % ou plus, en rouille; le reste, 35 % ou moins.",
+        "image_prompt": "Drawn by code, not by an image model, so the bars are to scale. Script: scripts/draw-hours-bars.mjs. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous esquissons et ajustons les flux de travail et les processus dans un environnement de gestion des données et de l’information qui, dans bien des cas, est déjà bien résolu, et nous le configurons pour qu’il s’aligne sur les premiers principes, la législation et la réglementation. Puisque nous sommes propriétaires de ces éléments, nous pouvons être très prescriptifs dans la pile technologique, pendant que le client pilote la mise en œuvre.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les économies de coûts et de temps sont près de 20 fois supérieures à l’état de l’art : un vingtième du coût et 20 fois plus rapide. À titre de gestionnaires des fonds publics, responsables des dollars des contribuables, nous devons prendre cela au sérieux.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Prochaines étapes",
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le ministère de la Technologie et de l’Innovation s’attend à ce que les applications autoréparatrices, autosuffisantes et autoconstructrices, qui répondent aux pressions de la cybersécurité, des affaires, de la législation et des politiques, soient la norme de fait. Il s’agit de l’architecture de référence que nous devons mettre en place.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "La partie difficile consiste à déterminer qui décide, à quelle fréquence et quelle quantité de changement peut être absorbée, puis à commencer à faire connaître ces idées.",
+      "author_verbatim": true,
+      "bid": "b57"
+    },
+    {
+      "type": "paragraph",
+      "text": "Presque tous les restaurants de restauration rapide ont maintenant une application qui permet de commander à l’avance et de récupérer sa commande sur le comptoir. Cela ne vous empêche pas de faire la file si vous le souhaitez. Après avoir vu une vingtaine de personnes recevoir leur repas avant vous grâce au service rapide, d’autres emboîteront le pas. Nous devons faire connaître cette approche et expliquer aux gens pourquoi il s’agit d’une voie avantageuse.",
+      "author_verbatim": true,
+      "bid": "b58"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.4",
+      "title": "L’étagère des commandes anticipées",
+      "caption": "Les personnes qui commandent à l’avance récupèrent leur repas et repartent, pendant que celles qui font la file les regardent partir.",
+      "image": {
+        "src": "public/images/sh3al/fr/fig-30-5.jpg",
+        "alt": "Une illustration d’un restaurant pour emporter. À gauche, des clients soulèvent des sacs en papier prêts sur une étagère de ramassage et sortent. À droite, une longue file de clients attend au comptoir, et l’un d’eux regarde les autres partir.",
+        "image_prompt": "An editorial illustration of the inside of a small takeout restaurant. On the right, a long line of customers waits at the till. On the left, a pick-up shelf holds a row of ready paper bags, and a few customers walk straight in, lift a bag from the shelf and leave past the line. One person in the line watches them go. Muted Alberta cream palette, deep navy line work, rust accent on the pick-up shelf, archival print quality. Wide aspect. Absolutely no text, no signs with words, no labels, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "cover"
+      },
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "Travailler de cette façon avec le ministère de la Technologie et de l’Innovation représente un important changement psychologique. Dans bien des cas, il n’y a pas de fournisseur TI traditionnel. Il n’y a peut-être qu’une conversation entre des personnes, qui cadrent ensemble le besoin et le résultat attendu, puis laissent l’IA combler les écarts.",
+      "author_verbatim": true,
+      "bid": "b60"
+    },
+    {
+      "type": "table",
+      "title": "Documents connexes",
+      "columns": [
+        "Document",
+        "Pourquoi c’est pertinent"
+      ],
+      "rows": [
+        [
+          "[Le garage d’IA 2.0](/paper/gr4ge) (livre blanc 28)",
+          "Pourquoi les agents qui corrigent les systèmes sont plus sécuritaires dans l’ensemble"
+        ],
+        [
+          "[Cyber 2.0](/paper/cyb2r) (livre blanc 27)",
+          "Les agents rouges et bleus"
+        ],
+        [
+          "[Le contenu bâclé, notre ennemi](/paper/sl4pe) (livre blanc 26)",
+          "La vérité terrain et les premiers principes"
+        ],
+        [
+          "[Le laboratoire avant l’usine](/paper/pl4bx) (livre blanc 34)",
+          "D’où proviennent la plupart des 50 applications"
+        ],
+        [
+          "[L’usine d’IA : orchestration et observation (Nexus)](/paper/uwpxr) (livre blanc 9)",
+          "L’environnement auquel ressemble le nexus de soutien"
+        ]
+      ],
+      "caption": "",
+      "bid": "b62"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "self-healing",
+        "sustainment",
+        "governance",
+        "agents",
+        "delivery"
+      ],
+      "bid": "b63"
+    },
+    {
+      "type": "related",
+      "bid": "b64"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "gr4ge",
+    "cyb2r",
+    "sl4pe",
+    "pl4bx",
+    "uwpxr"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "33",
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "3745560040",
+  "audio": {
+    "src": "public/audio/fr/sh3al.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/fr/sh3al-seg/title.mp3",
+        "dur": 5,
+        "hash": "028e27627a5c",
+        "chars": 77
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/fr/sh3al-seg/subtitle.mp3",
+        "dur": 13,
+        "hash": "55db563e33a0",
+        "chars": 218
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/fr/sh3al-seg/abstract.mp3",
+        "dur": 24,
+        "hash": "8e72984574f3",
+        "chars": 431
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/fr/sh3al-seg/b1.mp3",
+        "dur": 1,
+        "hash": "993afc78a370",
+        "chars": 7
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/fr/sh3al-seg/b2.mp3",
+        "dur": 25,
+        "hash": "be96b8be7d6a",
+        "chars": 437
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/fr/sh3al-seg/b3.mp3",
+        "dur": 30,
+        "hash": "511c133c89e0",
+        "chars": 568
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/fr/sh3al-seg/b4.mp3",
+        "dur": 33,
+        "hash": "33d2cb0dfaec",
+        "chars": 594
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/fr/sh3al-seg/b6.mp3",
+        "dur": 2,
+        "hash": "99f4ac67b0a5",
+        "chars": 19
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/fr/sh3al-seg/b7.mp3",
+        "dur": 18,
+        "hash": "15d9c6bc7b22",
+        "chars": 326
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/fr/sh3al-seg/b8.mp3",
+        "dur": 19,
+        "hash": "588d73553a8c",
+        "chars": 357
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/fr/sh3al-seg/b9.mp3",
+        "dur": 18,
+        "hash": "45fc1bdebd7b",
+        "chars": 329
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/fr/sh3al-seg/b10.mp3",
+        "dur": 29,
+        "hash": "e64831faab73",
+        "chars": 530
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/fr/sh3al-seg/b11.mp3",
+        "dur": 13,
+        "hash": "52a2538986d0",
+        "chars": 258
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/fr/sh3al-seg/b12.mp3",
+        "dur": 27,
+        "hash": "d5bc4db139d9",
+        "chars": 509
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/fr/sh3al-seg/b13.mp3",
+        "dur": 2,
+        "hash": "5351669bf085",
+        "chars": 25
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/fr/sh3al-seg/b14.mp3",
+        "dur": 19,
+        "hash": "a1e47ec16ade",
+        "chars": 359
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/fr/sh3al-seg/b15.mp3",
+        "dur": 22,
+        "hash": "a9e31a85a4db",
+        "chars": 385
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/fr/sh3al-seg/b16.mp3",
+        "dur": 36,
+        "hash": "8e751a84d34a",
+        "chars": 658
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/fr/sh3al-seg/b18.mp3",
+        "dur": 22,
+        "hash": "b3c9dd9e007d",
+        "chars": 391
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/fr/sh3al-seg/b19.mp3",
+        "dur": 2,
+        "hash": "b9bc15bb6565",
+        "chars": 23
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/fr/sh3al-seg/b20.mp3",
+        "dur": 18,
+        "hash": "82328ef5bb09",
+        "chars": 342
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/fr/sh3al-seg/b21.mp3",
+        "dur": 15,
+        "hash": "86a8cd9cd9be",
+        "chars": 261
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/fr/sh3al-seg/b22.mp3",
+        "dur": 51,
+        "hash": "03d6d0c50113",
+        "chars": 901
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/fr/sh3al-seg/b24.mp3",
+        "dur": 28,
+        "hash": "d02c88e135d6",
+        "chars": 558
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/fr/sh3al-seg/b26.mp3",
+        "dur": 12,
+        "hash": "0b871040c252",
+        "chars": 217
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/fr/sh3al-seg/b27.mp3",
+        "dur": 25,
+        "hash": "9d6c01a340aa",
+        "chars": 482
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/fr/sh3al-seg/b28.mp3",
+        "dur": 1,
+        "hash": "33f7e479e0bc",
+        "chars": 12
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/fr/sh3al-seg/b29.mp3",
+        "dur": 24,
+        "hash": "870549048afb",
+        "chars": 470
+      },
+      {
+        "seg": "b30",
+        "src": "public/audio/fr/sh3al-seg/b30.mp3",
+        "dur": 15,
+        "hash": "51ec9989cf6a",
+        "chars": 279
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/fr/sh3al-seg/b31.mp3",
+        "dur": 34,
+        "hash": "9ecf44d24d98",
+        "chars": 615
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/fr/sh3al-seg/b32.mp3",
+        "dur": 22,
+        "hash": "f2c7129e2242",
+        "chars": 379
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/fr/sh3al-seg/b33.mp3",
+        "dur": 30,
+        "hash": "403eb3945aa0",
+        "chars": 537
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/fr/sh3al-seg/b34.mp3",
+        "dur": 12,
+        "hash": "9bbe61900c69",
+        "chars": 225
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/fr/sh3al-seg/b36.mp3",
+        "dur": 13,
+        "hash": "8cc0ada9d400",
+        "chars": 254
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/fr/sh3al-seg/b37.mp3",
+        "dur": 2,
+        "hash": "86e6b78df33b",
+        "chars": 28
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/fr/sh3al-seg/b38.mp3",
+        "dur": 12,
+        "hash": "ed7c3d9ae37f",
+        "chars": 224
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/fr/sh3al-seg/b39.mp3",
+        "dur": 16,
+        "hash": "0d3e934fc00f",
+        "chars": 309
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/fr/sh3al-seg/b40.mp3",
+        "dur": 15,
+        "hash": "1b844f382ffc",
+        "chars": 275
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/fr/sh3al-seg/b41.mp3",
+        "dur": 25,
+        "hash": "97b16f269f41",
+        "chars": 470
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/fr/sh3al-seg/b42.mp3",
+        "dur": 20,
+        "hash": "11dc94b9751a",
+        "chars": 369
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/fr/sh3al-seg/b43.mp3",
+        "dur": 33,
+        "hash": "622c69136e87",
+        "chars": 595
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/fr/sh3al-seg/b44.mp3",
+        "dur": 1,
+        "hash": "d7b048615a4d",
+        "chars": 7
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/fr/sh3al-seg/b45.mp3",
+        "dur": 14,
+        "hash": "af4709038025",
+        "chars": 258
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/fr/sh3al-seg/b46.mp3",
+        "dur": 12,
+        "hash": "79569c30e2f0",
+        "chars": 207
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/fr/sh3al-seg/b47.mp3",
+        "dur": 7,
+        "hash": "0065e89cdd4a",
+        "chars": 131
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/fr/sh3al-seg/b48.mp3",
+        "dur": 6,
+        "hash": "c0f3732b7d7b",
+        "chars": 101
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/fr/sh3al-seg/b49.mp3",
+        "dur": 2,
+        "hash": "687d73fc5531",
+        "chars": 27
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/fr/sh3al-seg/b50.mp3",
+        "dur": 34,
+        "hash": "c2b1a31a169e",
+        "chars": 557
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/fr/sh3al-seg/b53.mp3",
+        "dur": 23,
+        "hash": "306395d06e2b",
+        "chars": 445
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/fr/sh3al-seg/b54.mp3",
+        "dur": 14,
+        "hash": "71cdcd0154cd",
+        "chars": 257
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/fr/sh3al-seg/b55.mp3",
+        "dur": 1,
+        "hash": "938e9f182e48",
+        "chars": 18
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/fr/sh3al-seg/b56.mp3",
+        "dur": 19,
+        "hash": "6dad33b5cb6b",
+        "chars": 340
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/fr/sh3al-seg/b57.mp3",
+        "dur": 10,
+        "hash": "0d8b10f36315",
+        "chars": 171
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/fr/sh3al-seg/b58.mp3",
+        "dur": 23,
+        "hash": "d3edbfba9587",
+        "chars": 461
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/fr/sh3al-seg/b60.mp3",
+        "dur": 19,
+        "hash": "9ce942edd6b5",
+        "chars": 348
+      }
+    ],
+    "duration_sec": 971
+  },
+  "reading_min": 16
+}

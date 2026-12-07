@@ -1,0 +1,113 @@
+{
+  "paper_id": "abc5m",
+  "locale": "es",
+  "slot": "fig-workflow",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/abc5m/es/fig-workflow.jpg",
+    "height": 520,
+    "nodes": [
+      {
+        "id": "s",
+        "x": 40,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Búsqueda web",
+        "lines": [
+          "Brave o Perplexity",
+          "busca en internet"
+        ]
+      },
+      {
+        "id": "r",
+        "x": 440,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Agente lector",
+        "lines": [
+          "lee los resultados"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "st",
+        "x": 840,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Agente estratega",
+        "lines": [
+          "prepara una estrategia"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "i",
+        "x": 1240,
+        "y": 70,
+        "w": 320,
+        "h": 120,
+        "title": "Generación de imágenes",
+        "lines": [
+          "crea una infografía"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "d",
+        "x": 440,
+        "y": 300,
+        "w": 330,
+        "h": 120,
+        "title": "Consulta de base de datos",
+        "lines": [
+          "obtiene los registros"
+        ]
+      },
+      {
+        "id": "t",
+        "x": 840,
+        "y": 300,
+        "w": 330,
+        "h": 120,
+        "title": "Tabla",
+        "lines": [
+          "rellenada desde la base de datos"
+        ],
+        "tone": "navy"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "s",
+        "to": "r"
+      },
+      {
+        "from": "r",
+        "to": "st"
+      },
+      {
+        "from": "st",
+        "to": "i"
+      },
+      {
+        "from": "d",
+        "to": "t"
+      },
+      {
+        "from": "st",
+        "to": "t",
+        "fromSide": "b",
+        "toSide": "t",
+        "dashed": true
+      }
+    ],
+    "note": "CADA BLOQUE ES UN PASO. UNA PERSONA PUEDE LEER EL FLUJO COMO UN PLANO, VOLVER A EJECUTARLO Y COMPARTIRLO."
+  },
+  "generated_at": "2026-12-07T05:37:12.615Z",
+  "bytes_jpg": 59498,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

@@ -1,0 +1,136 @@
+{
+  "paper_id": "sl4pe",
+  "locale": "fr",
+  "slot": "fig-26-4",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/sl4pe/fr/fig-26-4.jpg",
+    "height": 760,
+    "nodes": [
+      {
+        "id": "note",
+        "x": 560,
+        "y": 40,
+        "w": 480,
+        "h": 95,
+        "title": "La note d’information",
+        "lines": [
+          "l’information dont un dirigeant a besoin"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "bib",
+        "x": 90,
+        "y": 230,
+        "w": 420,
+        "h": 110,
+        "title": "Bibliographie",
+        "lines": [
+          "chaque source, dans un format",
+          "qui résiste à l’audit"
+        ]
+      },
+      {
+        "id": "time",
+        "x": 590,
+        "y": 230,
+        "w": 420,
+        "h": 110,
+        "title": "Chronologie",
+        "lines": [
+          "à quel moment chaque fait est entré",
+          "au dossier"
+        ]
+      },
+      {
+        "id": "map",
+        "x": 1090,
+        "y": 230,
+        "w": 420,
+        "h": 110,
+        "title": "Carte heuristique des sources",
+        "lines": [
+          "comment chaque énoncé remonte",
+          "à son origine"
+        ]
+      },
+      {
+        "id": "src",
+        "x": 420,
+        "y": 440,
+        "w": 760,
+        "h": 100,
+        "title": "Sources, chacune avec provenance et pedigree",
+        "lines": [
+          "d’où elle vient et la fiabilité de cette origine"
+        ]
+      },
+      {
+        "id": "first",
+        "x": 420,
+        "y": 620,
+        "w": 760,
+        "h": 95,
+        "title": "Principes de base",
+        "lines": [
+          "la loi, les règlements, les politiques"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "note",
+        "to": "bib",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 185
+      },
+      {
+        "from": "note",
+        "to": "time",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 185
+      },
+      {
+        "from": "note",
+        "to": "map",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 185
+      },
+      {
+        "from": "bib",
+        "to": "src",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 390
+      },
+      {
+        "from": "time",
+        "to": "src",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 390
+      },
+      {
+        "from": "map",
+        "to": "src",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 390
+      },
+      {
+        "from": "src",
+        "to": "first",
+        "tone": "rust"
+      }
+    ]
+  },
+  "generated_at": "2026-12-07T05:36:35.504Z",
+  "bytes_jpg": 73056,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

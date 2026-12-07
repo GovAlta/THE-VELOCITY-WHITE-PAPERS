@@ -1,0 +1,102 @@
+{
+  "paper_id": "cmp2x",
+  "locale": "es",
+  "slot": "fig-layers",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/cmp2x/es/fig-layers.jpg",
+    "height": 760,
+    "nodes": [
+      {
+        "id": "h",
+        "x": 500,
+        "y": 30,
+        "w": 600,
+        "h": 95,
+        "title": "El humano que regresa",
+        "lines": [
+          "lee un resumen matutino de unas 800 palabras"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "d",
+        "x": 425,
+        "y": 175,
+        "w": 750,
+        "h": 95,
+        "title": "El resumen del día",
+        "lines": [
+          "634 palabras, escritas una vez al día"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "c",
+        "x": 325,
+        "y": 320,
+        "w": 950,
+        "h": 95,
+        "title": "La crónica",
+        "lines": [
+          "un agente registrador escribe una fase cada 30 a 60 minutos: 292 kilobytes"
+        ]
+      },
+      {
+        "id": "db",
+        "x": 200,
+        "y": 465,
+        "w": 1200,
+        "h": 95,
+        "title": "Una copia en base de datos de cada sesión",
+        "lines": [
+          "palabra por palabra, guardada por un script"
+        ]
+      },
+      {
+        "id": "r",
+        "x": 60,
+        "y": 610,
+        "w": 1480,
+        "h": 95,
+        "title": "Cada pensamiento parlanchín",
+        "lines": [
+          "los registros brutos de sesión de los agentes de un día: 630 megabytes, 7887 mensajes"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "r",
+        "to": "db",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "db",
+        "to": "c",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "c",
+        "to": "d",
+        "fromSide": "t",
+        "toSide": "b",
+        "label": "2157 a 1",
+        "labelDx": 110,
+        "labelDy": -60
+      },
+      {
+        "from": "d",
+        "to": "h",
+        "fromSide": "t",
+        "toSide": "b"
+      }
+    ]
+  },
+  "generated_at": "2026-12-07T05:36:52.941Z",
+  "bytes_jpg": 76465,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

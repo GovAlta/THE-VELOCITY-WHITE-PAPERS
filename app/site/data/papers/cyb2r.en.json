@@ -1,0 +1,1472 @@
+{
+  "id": "cyb2r",
+  "num": "27",
+  "sequence": "27 of 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "Cyber 2.0",
+  "subtitle": "The cyber winter we warned of in May arrived on schedule. Alberta patched within the day with AI, and is now extending that safety net to other public bodies.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Martin Dinel",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 22,
+  "status": "Published",
+  "tags": [
+    "cybersecurity",
+    "remediation",
+    "threat-intelligence",
+    "open-source",
+    "cyber-alberta"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta warned in May 2026 of a cyber winter, and the cyber winter arrived in October and November. Alberta used AI to detect threats before the official alerts, take systems offline within hours and patch them within the day. Alberta now passively scans other public bodies through CyberAlberta, shares its agents and methods as open source, and asks every organization to remediate its systems with all possible haste.",
+  "hero_image": {
+    "src": "public/images/cyb2r/en/hero.jpg",
+    "alt": "A walled prairie town in a winter storm at dusk. Crews with lanterns repair and brace a long timber and stone wall while snow drives across the plain. A watchtower holds a lit beacon, and a line of lantern lights leads across the snow to two smaller settlements in the distance.",
+    "image_prompt": "An editorial cover illustration of a walled prairie town in a hard winter storm at dusk. Snow drives across the plain and drifts against a long timber and stone wall. Along the top of the wall, small crews with lanterns repair gaps and brace the gates while the storm is still blowing; one watchtower holds a lit beacon, and a line of lantern lights leads out across the snow toward two smaller neighbouring settlements in the distance. Mountains faint behind the snow. Muted Alberta cream palette, deep navy line work, rust accents on the lanterns and the beacon, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "cyb2r-tldr",
+    "title": "Cyber 2.0",
+    "locale": "en",
+    "owner_id": "cyb2r",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Cyber 2.0",
+        "visual": "image",
+        "caption": "Paper 27 · Cyber 2.0",
+        "subcaption": "We have to save ourselves.",
+        "image": {
+          "src": "public/images/cyb2r/en/hero.jpg",
+          "alt": "A walled prairie town in a winter storm at dusk. Crews with lanterns repair and brace a long timber and stone wall while snow drives across the plain. A watchtower holds a lit beacon, and a line of lantern lights leads across the snow to two smaller settlements in the distance.",
+          "image_prompt": "An editorial cover illustration of a walled prairie town in a hard winter storm at dusk. Snow drives across the plain and drifts against a long timber and stone wall. Along the top of the wall, small crews with lanterns repair gaps and brace the gates while the storm is still blowing; one watchtower holds a lit beacon, and a line of lantern lights leads out across the snow toward two smaller neighbouring settlements in the distance. Mountains faint behind the snow. Muted Alberta cream palette, deep navy line work, rust accents on the lanterns and the beacon, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "Cyber 2.0. The cyber winter we warned of in May arrived on schedule, and the wave of attempted hacks has not stopped."
+      },
+      {
+        "id": "02",
+        "title": "Saving ourselves",
+        "visual": "stat",
+        "caption": "Alberta's response",
+        "visual_config": {
+          "stat_value": "Within the day",
+          "stat_label": "systems were offline in minutes to hours and patched within the day"
+        },
+        "text": "When the vulnerabilities were identified, our systems were offline in minutes to hours and patched within the day, with zero disruption to business activities and critical operations.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Extending the safety net",
+        "visual": "stat",
+        "caption": "CyberAlberta",
+        "visual_config": {
+          "stat_value": "1,300+",
+          "stat_label": "members of CyberAlberta, which PASA can passively scan and help to remediate"
+        },
+        "text": "Through CyberAlberta, a service called PASA passively scans public bodies and helps them remediate. Alberta can extend its safety net across hundreds of other organizations.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "No more warnings",
+        "visual": "stat",
+        "caption": "The lesson",
+        "visual_config": {
+          "stat_value": "A fraction of the cost",
+          "stat_label": "the frontier models cost a fraction of what a cyber incident costs"
+        },
+        "text": "Your time is up. There is no time left for another warning. The frontier models available today cost a fraction of what an actual cyber incident costs. Invest now in your people and processes for the new normal.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Cyber Winter"
+    },
+    {
+      "n": "03",
+      "title": "Saving Ourselves"
+    },
+    {
+      "n": "04",
+      "title": "Situational Awareness"
+    },
+    {
+      "n": "05",
+      "title": "Five Capabilities"
+    },
+    {
+      "n": "06",
+      "title": "Vulnerability and Threat Management"
+    },
+    {
+      "n": "07",
+      "title": "AI-Augmented Incident Response"
+    },
+    {
+      "n": "08",
+      "title": "GovRisk Studio"
+    },
+    {
+      "n": "09",
+      "title": "PASA"
+    },
+    {
+      "n": "10",
+      "title": "Red Team and Blue Team"
+    },
+    {
+      "n": "11",
+      "title": "Lessons"
+    },
+    {
+      "n": "12",
+      "title": "Challenges"
+    },
+    {
+      "n": "13",
+      "title": "Sharing and Open Source"
+    },
+    {
+      "n": "14",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "bid": "b2",
+      "text": "In May 2026 we warned that a cyber winter was about six months away. The cyber winter arrived on schedule. In October and November, hundreds of websites and services were taken offline to patch critical vulnerabilities, and the attempted hacks have not stopped.",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T14:26:24.498Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alberta's position is that we cannot wait to be saved, and that we have to save ourselves. When the vulnerabilities were identified, our systems were offline in minutes to hours and patched within the day. Artificial intelligence found the alerts before the official briefings, helped write the patches and watches our systems around the clock.",
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are now extending that safety net. Through CyberAlberta, a service called PASA passively scans public bodies and helps them remediate, and we share our agents, our harnesses and our method as open source.",
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest challenge is no longer the patch. The challenge is getting a patch into production on legacy systems that have no automated release process. The time for warnings is over: the frontier models cost a fraction of what a cyber incident costs, and organizations that ignore AI do so at their peril.",
+      "bid": "b5"
+    },
+    {
+      "type": "keystat",
+      "label": "FROM VULNERABILITY TO PATCH",
+      "value": "Within the day",
+      "body": "When critical vulnerabilities were identified, our systems were offline in minutes to hours and patched within the day, with zero disruption to business activities and critical operations.",
+      "bid": "b6"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Cyber Winter",
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Cyber Imperative](/paper/mwo98) (Paper 2) made the case that AI-driven modernization is a security requirement. It described rising attacks on an aging estate, a software supply chain that had become a primary target, and AI generating exploits at speed.",
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "In May, when Technology and Innovation was preparing the white papers for release, cybersecurity had a prominent role in the urgency behind releasing them in a public forum. Digital transformation challenges and technical debt have been around for decades, but the liability window was expanding rapidly, and it was apparent to Alberta that we were roughly six months out from what the author called at the time a cyber winter. We repeated that number through our engagements and at the Velocity Symposium in July.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cyber winter is the exponential takeoff of the exploitation of the inherent vulnerabilities in our software. In a cyber winter, waiting for vendor patches, or for sustainment teams to work at their current speed, is asking for disaster.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "The reasoning was simple. The frontier models of the time, Mythos and then Fable, were clearly demonstrating a capacity to identify cybersecurity vulnerabilities accurately. Open source trails the frontier by four to six months in capability, and people need lead time to learn the methods of exploit. It was reasonable to think that four to six months from May we would enter a phase of heightened danger, and history has borne that out.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Black October, and November after it, was a tremendously challenging window. Hundreds of websites and services were urgently taken offline to patch critical vulnerabilities, several of them scored at the highest severity. We saw the largest cyber heist in history, about US$6.3 billion stolen from Binance. We saw an intrusion into a United States intelligence system, an outage of the classified network of the NSA, a breach at Bell Canada and breaches across private industry. We saw departures halted across America for about five hours, and Microsoft 365 disrupted around the world for about a day.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of these organizations say there was no intrusion, and that they brought their systems offline to patch them, or that patches made in haste knocked systems offline. The aviation regulator attributed the halt to a faulty router, and Microsoft attributed its outage to a software defect. The organizations have not aligned on their narrative. In October alone, 21 of the largest software organizations disclosed nearly 3,000 high-severity vulnerabilities and more than 450 critical ones, and ransomware groups claimed about 1,000 victims, the highest month on record. It takes no imagination, and it does not require an AI, to infer that the two are related.",
+      "author_verbatim": true,
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "The attempted hacks have not stopped, and they will not stop for a while, and possibly not ever. No organization, whether government or business, is immune to these issues. Law enforcement and intelligence agencies have all indicated significant events. Days before this paper was written, SAP confirmed a security incident in Germany after a report that attackers had copied and modified its source code. We remain in a state of advanced vigilance, which must become the standard condition for any organization. That is why we need better tools, and AI of our own, that we can use to build strong walls.",
+      "author_verbatim": true,
+      "bid": "b14",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T14:28:17.990Z"
+    },
+    {
+      "type": "table",
+      "bid": "src1",
+      "title": "Public sources for the events of October and November 2026",
+      "columns": [
+        "Event or figure",
+        "Source"
+      ],
+      "rows": [
+        [
+          "The theft from Binance",
+          "[BBC News](https://www.bbc.com/news/articles/cwg7xp8kx4v5o), October 30, 2026"
+        ],
+        [
+          "The intrusion into a United States intelligence system and the outage of the classified network",
+          "[CNN](https://www.cnn.com/2026/11/24/politics/cia-odni-hack-unclassified-information), November 24, 2026, and [CNN](https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down), November 17, 2026"
+        ],
+        [
+          "The breach at Bell Canada",
+          "[BleepingComputer](https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/), November 2026"
+        ],
+        [
+          "The halt of departures in the United States",
+          "[Federal Aviation Administration statement](https://www.faa.gov/newsroom/faa-statement-nationwide-ground-stop), November 2026"
+        ],
+        [
+          "The Microsoft 365 outage",
+          "[BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/), November 2026"
+        ],
+        [
+          "Vulnerabilities disclosed in October",
+          "[Epoch AI](https://epoch.ai/data/cve)"
+        ],
+        [
+          "Ransomware victims claimed in October",
+          "[Check Point Research](https://blog.checkpoint.com/research/october-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-an-ai-powered-newcomer/amp/)"
+        ],
+        [
+          "The SAP incident",
+          "[The Record](https://therecord.media/sap-germany-cyberattack-github), November 27, 2026"
+        ],
+        [
+          "The share of websites that run PHP",
+          "[W3Techs](https://w3techs.com/technologies/details/pl-php), December 2026"
+        ],
+        [
+          "The gap between open models and the frontier",
+          "[Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap), May 29, 2026"
+        ],
+        [
+          "The Canadian Cybersecurity Collaboration Agreement",
+          "[Canadian Intergovernmental Conference Secretariat](https://scics.ca/en/product-produit/breaking-down-digital-barriers-for-canadians/), September 24, 2025"
+        ],
+        [
+          "CyberAlberta membership",
+          "[CyberAlberta](https://cyberalberta.ca/community-of-interest)"
+        ]
+      ],
+      "caption": "",
+      "source": ""
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Saving Ourselves",
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alberta started this work in January. Our position was, and is, that we cannot afford to wait a moment, or to wait to be saved. We have to save ourselves, and that continues to be our ethos.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "pullquote",
+      "text": "We cannot afford to wait to be saved. We have to save ourselves.",
+      "cite": "Paper 27 · Cyber 2.0",
+      "author_verbatim": true,
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "Through the AI Garage and our investments in cybersecurity, we have continued to remediate our systems at speed. [AI Garage 2.0](/paper/gr4ge) (Paper 28) describes how the patches are made.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "As the waves of events came, we took our systems offline within hours and brought them back up. We took several systems offline out of an abundance of caution as the underlying technologies in these platforms needed to be patched. In several instances our systems were offline in minutes to hours after a vulnerability was identified, and patched within the day.",
+      "author_verbatim": true,
+      "bid": "b19",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T14:29:14.877Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Several of the vulnerabilities hit the biggest languages and platforms of 20 years ago, such as PHP, which still runs about 68% of the websites on the internet and is embedded in legacy systems in governments around the world.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "As soon as the indicators of compromise and the patches were available, teams across Technology and Innovation worked with our partners to patch the systems, notify our ministries and, in many instances, bring the systems back online with zero disruption to business activities and critical operations. An indicator of compromise is a sign, such as an address or a file, that shows a system has been attacked.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Artificial intelligence remains the most expedient, cost-effective and promising way to remediate these systems. That returns us to education, communication and change management as the primary defence against these events. A team that can use these AI tools can remediate its systems with the same speed and efficacy that we have had in Alberta.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Situational Awareness",
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "Good situational awareness decided much of the outcome. In many cases it let us detect these events hours or days before the formal alerts came out.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "Information about a new threat arrives from email, from partners, from social media and from other sources, all the time, and none of it feeds our systems in a structured way. The cyber team used AI to transform these unstructured alerts into actionable intelligence that integrates into our data systems. The indicators of compromise were loading into our threat detection and monitoring systems before the official vendor briefings came out.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "This was effort, and an investment of time. The work was setting up the tools to digest the inbound information and turn it into reasonable alerts, and then into insight around the clock.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 27.1",
+      "title": "From a rumour to a patched system",
+      "caption": "The alert pipeline and what follows it.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Listen",
+            "desc": "Alerts arrive from email, partners, social media and other sources, in no common format."
+          },
+          {
+            "title": "Structure",
+            "desc": "AI turns each alert into a structured record: what is affected, how severe it is and what to look for."
+          },
+          {
+            "title": "Load",
+            "desc": "The indicators of compromise go into the threat detection and monitoring systems."
+          },
+          {
+            "title": "Wake",
+            "desc": "A serious alert pages the on-call member of the threat intelligence team, at any hour."
+          },
+          {
+            "title": "Act",
+            "desc": "Teams take the system offline if they must, patch it, notify the ministry and bring it back online."
+          },
+          {
+            "title": "Share",
+            "desc": "What we learn goes to our federal, provincial and territorial partners and to CyberAlberta members."
+          }
+        ]
+      },
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "The feeds that used to land on people's desks on Monday morning can now ping an on-call member of the threat intelligence team at four o'clock in the morning on a Sunday, and wake and activate them.",
+      "author_verbatim": true,
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "We saw extraordinary events. The Prime Minister of Japan, Minister Solomon of the federal government and others took to social media to warn people. We saw indicators of the freezer hack on European grocery stores several hours before any news media reported it. We detected these through proper listening, feeding the intelligence through AI to structure it, and then notifying people or tuning our systems to be ready.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Five Capabilities",
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cyber team, led by our Chief Information Security Officer, has built five capabilities with AI. Each is a short case study within a broader cyber response, and each has a film that the cyber team made for Agency 2026.",
+      "bid": "b24"
+    },
+    {
+      "type": "table",
+      "title": "The five capabilities",
+      "columns": [
+        "Capability",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "Vulnerability and threat management",
+          "An automated monitor checks tens of thousands of devices and servers for each new flaw that attackers are known to use, and sends the response team one alert with a priority and a deadline."
+        ],
+        [
+          "AI-augmented incident response",
+          "An AI agent does the first investigation of each security incident, and an analyst keeps every decision."
+        ],
+        [
+          "GovRisk Studio",
+          "AI drafts a security threat and risk assessment, and a risk specialist approves every step."
+        ],
+        [
+          "PASA",
+          "Reads what an organization shows on the public internet and reports it. PASA changes nothing."
+        ],
+        [
+          "Red team and blue team",
+          "Two AI tools check one application, one as an attacker and one as a defender."
+        ]
+      ],
+      "caption": "Built by the cyber security team in the Ministry of Technology and Innovation.",
+      "source": "Cyber security team fact sheets for Agency 2026, December 2026.",
+      "bid": "b25"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Vulnerability and Threat Management",
+      "bid": "cs1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some software flaws are ones that attackers are known to use. For each new flaw, the detection and response team, called DART, must know three things: whether the Government of Alberta has the flaw, where the flaw is and how urgent the fix is.",
+      "bid": "cs2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vulnerability and threat management is an automated monitor that answers all three. The monitor collects new flaws from KEV, a public list of software flaws that attackers are known to use, and from other trusted sources, and it sends those sources no government data. For each new flaw the monitor checks tens of thousands of government devices and servers and sends DART one alert, by email and as a case.",
+      "bid": "cs3"
+    },
+    {
+      "type": "paragraph",
+      "text": "One table sets each priority and its deadline. Priority 1 is a flaw that attackers use on a government system that the internet can reach, and the deadline to fix the flaw or reduce the risk is 24 hours. Priority 2 has 7 days and priority 3 has 30 days. Priority 4 means that no government system has the flaw, and the alert says so in one line. An alert for a priority 1 flaw names each recommended action with its owner.",
+      "bid": "cs4"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a flaw affects a server that the internet can reach, an AI agent called the Threat Hunter starts. The agent confirms the installed version and looks for signs that an attacker already got in, and a DART analyst validates the findings of the agent before anyone acts. The monitor is read-only and changes no security tool, setting or system. People make every decision, and each action owner applies the fix.",
+      "bid": "cs5"
+    },
+    {
+      "type": "youtube",
+      "fno": "FIG. 27.2",
+      "title": "",
+      "caption": "Vulnerability and threat management, a film made by the cyber security team for Agency 2026.",
+      "url": "https://youtu.be/mRRrGFG3W3k",
+      "alt": "Vulnerability and threat management, a film made by the Government of Alberta cyber security team.",
+      "bid": "cs6"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "AI-Augmented Incident Response",
+      "bid": "cs7"
+    },
+    {
+      "type": "paragraph",
+      "text": "A monitoring system watches the networks of the Government of Alberta and raises about 50 incidents a day. Before, a DART analyst assessed every incident for an hour or more.",
+      "bid": "cs8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Now an AI agent does the first investigation of every incident. The agent picks the right investigation guide for the incident, searches the security tools, tests harmful and harmless explanations against the evidence and challenges its own findings. The agent changes nothing and takes no action itself.",
+      "bid": "cs9"
+    },
+    {
+      "type": "paragraph",
+      "text": "For every incident the analyst receives a report by email with a verdict, a confidence level, a recommended decision and recommended steps with the business impact of each. When the confidence of the agent is low, the agent gives no verdict. The analyst reviews the report in minutes and then contains the threat, closes the incident or escalates it. Every query, result and decision is recorded.",
+      "bid": "cs10"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a sample of hundreds of incidents, about two in three were authorized activity that looked suspicious, about one in five were false alarms, and fewer than one in ten were malicious activity. The work moves in phases, and each phase starts only when accuracy meets an agreed bar. Today the AI agent only investigates.",
+      "bid": "cs11"
+    },
+    {
+      "type": "youtube",
+      "fno": "FIG. 27.3",
+      "title": "",
+      "caption": "AI-augmented incident response, a film made by the cyber security team for Agency 2026.",
+      "url": "https://youtu.be/nHwg2ZLHHKw",
+      "alt": "AI-augmented incident response, a film made by the Government of Alberta cyber security team.",
+      "bid": "cs12"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "GovRisk Studio",
+      "bid": "cs13"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every new system or major change needs a security threat and risk assessment. Today one assessment takes days of reading documents, collecting answers and writing the report.",
+      "bid": "cs14"
+    },
+    {
+      "type": "paragraph",
+      "text": "GovRisk Studio is a Government of Alberta application in which AI drafts the assessment and a risk management practitioner approves every step. The practitioner fills in the assessment form online and attaches a diagram of the system, or uploads a completed form. The AI reads the documents and the diagram and drafts questions in plain language, and each question says why it matters and who can answer. For one system the AI drafted 18 questions. The practitioner edits and sends the questions, and the AI grades each answer.",
+      "bid": "cs15"
+    },
+    {
+      "type": "paragraph",
+      "text": "GovRisk Studio rates every risk by the Government of Alberta method, which is how likely the risk is times how much harm it would do, and drafts a treatment plan for every risk. The AI builds possible attack routes from MITRE ATT&CK, a public catalogue of attacker techniques. Automatic checks correct or stop text that the evidence does not support, and where evidence is missing the AI asks a question. The official report is produced with one click.",
+      "bid": "cs16"
+    },
+    {
+      "type": "paragraph",
+      "text": "GovRisk Studio scans no system: the practitioner brings in the findings of security tools. Every conclusion links to its evidence, so an auditor can follow the reasoning.",
+      "bid": "cs17"
+    },
+    {
+      "type": "youtube",
+      "fno": "FIG. 27.4",
+      "title": "",
+      "caption": "GovRisk Studio, a film made by the cyber security team for Agency 2026.",
+      "url": "https://youtu.be/frgptH--3b4",
+      "alt": "GovRisk Studio, a film made by the Government of Alberta cyber security team.",
+      "bid": "cs18"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "PASA",
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "It was one thing to ring the bell through the Velocity White Papers. We are now implementing something that we hope helps the broader public community. PASA is a platform and a service that we are launching through CyberAlberta. It passively scans public bodies and the members of CyberAlberta, a community of more than 1,300 members from more than 500 organizations, and helps them remediate their systems.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have already done this for several municipal and public bodies, and we are now expanding it as an automated service.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "PASA has limits. We do not take liability for catching every single thing. We scan passively: we do not actively exploit a system or attempt to knock it down. There is plenty that can be seen simply by looking through the screen door, so to speak, by looking through the front window at what information is being exposed to the world. Much of that information is unsafe systems broadcasting their vulnerabilities loudly and clearly for everybody to see.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 27.5",
+      "title": "Looking through the front window",
+      "caption": "A passive scan looks only at what a system shows to anyone on the public internet.",
+      "image": {
+        "src": "public/images/cyb2r/en/fig-27-2.jpg",
+        "alt": "An illustration of a street of houses at night. One house has a bright, uncurtained front window that shows a desk, papers and an open wall safe, and its screen door stands ajar. A watchman with a lantern and a notebook stands on the public sidewalk and looks in without stepping onto the property.",
+        "image_prompt": "An editorial illustration of a row of houses on a street at night, seen from the sidewalk. One house has its front window uncurtained and brightly lit, so that the furniture, a wall safe standing open and papers on a desk are plainly visible from outside, and its screen door stands ajar. A single watchman with a notebook and a lantern stands on the public sidewalk looking in, without stepping onto the property. The other houses have drawn curtains. Muted Alberta cream palette, deep navy line work, rust accent on the lit window, archival print quality. Wide aspect. Absolutely no text, no labels, no arrows, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "PASA is the CyberAlberta Passive Attack Surface Assessment. An analyst enters one web address. PASA reads public certificate records, the address book of the internet, email settings and what each website sends back, and returns a PDF report, a web page and a full evidence file.",
+      "bid": "cs19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Computer code with no AI collects the observations, works out the numbers and holds the safety rules. An AI model writes the summary and the advice and adds no numbers of its own. Each draft passes two checks, one by rules in code and one by a second AI that checks every claim against the evidence, and safe pre-written text replaces a draft that fails. PASA needs permission before every check, contacts public addresses only and records every request it sends.",
+      "bid": "cs20"
+    },
+    {
+      "type": "paragraph",
+      "text": "PASA is a big deal, because Alberta can extend its safety net across hundreds of other organizations. CyberAlberta is free to join, and its members receive information from us and we receive information from them. We become part of an integrated situational awareness network. There are only so many types of IT system, so if one of us is affected by a vulnerability, there is a reasonable to high chance that others are as well.",
+      "author_verbatim": true,
+      "bid": "b39"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 27.6",
+      "title": "A situational awareness network",
+      "caption": "Alberta shares in real time with the federal, provincial and territorial governments. PASA passes findings to CyberAlberta members, and our agents, harnesses and method are open source.",
+      "image": {
+        "src": "public/images/cyb2r/en/fig-27-3.jpg",
+        "alt": "A diagram. Two boxes at the top, Federal, provincial and territorial governments and Canadian Centre for Cyber Security, lead to a central navy box, Government of Alberta. That box leads down to a rust box, PASA, which connects to CyberAlberta members on the left and Open source on the right.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec, not by an image model. Script: scripts/draw-diagram.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "We hope that others, through PASA, remediate their systems and also put in place the kind of open source and agentic situational awareness that we are implementing.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "youtube",
+      "fno": "FIG. 27.7",
+      "title": "",
+      "caption": "PASA, a film made by the cyber security team for Agency 2026.",
+      "url": "https://youtu.be/q79Fl5ovzcg",
+      "alt": "PASA, a film made by the Government of Alberta cyber security team.",
+      "bid": "cs21"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "Red Team and Blue Team",
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "The red and blue agents study every application. They develop kill chains, which are vulnerability exploits that can be linked together to take down a system. The red team does active and passive exploitation against our own systems in a sandbox environment, and the two teams share information back and forth through a process of continual recursive enhancement and remediation.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Red, Blue, Green, and Yellow Agents](/paper/l199t) (Paper 7) describes the agents, and [Hill Climbing and RSI](/paper/spd47) (Paper 25) describes improvement in measured rounds.",
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cyber team built the two tools as skills for Claude Code, and a team runs them on an application that the team is responsible for. Together the tools read the code of the application, list the threats, check the code against 57 Government of Alberta cyber security standards and an application security standard, and run four open source scanners. Four agents then do the work of the red team in turn: they test the running application with attacks and report which attacks work.",
+      "bid": "cs22"
+    },
+    {
+      "type": "paragraph",
+      "text": "The team receives a repair plan that starts with the fixes that break the most attack chains, with recommended code fixes. A team can set a spending limit for each red team agent, or run only the stages that do not attack the running application.",
+      "bid": "cs23"
+    },
+    {
+      "type": "paragraph",
+      "text": "On OWASP Juice Shop, a practice web shop that is built to be insecure, 15 of 18 attacks worked, which is 83%, and the four scanners found 336 issues. The Alberta AI Academy teaches both tools in the Level 3 lesson Red and Blue Agentic Security Teams.",
+      "bid": "cs24"
+    },
+    {
+      "type": "paragraph",
+      "text": "We share our red and blue agents, our AI Garage methodology and our harnesses with other organizations that wish to use these capabilities internally. We have not shared the AI Garage code base itself outside Alberta.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "youtube",
+      "fno": "FIG. 27.8",
+      "title": "",
+      "caption": "Red team, blue team, a film made by the cyber security team for Agency 2026.",
+      "url": "https://youtu.be/2PkLeX9EFv4",
+      "alt": "Red team, blue team, a film made by the Government of Alberta cyber security team.",
+      "bid": "cs25"
+    },
+    {
+      "type": "section_heading",
+      "n": "11",
+      "title": "Lessons",
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Your time is up. There is no more time to wait, and there is no more grace period. An organization that is not actively implementing the kinds of solutions we describe cannot simply anticipate business as usual.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have not seen the apex of these vulnerabilities. We are still on the upward incline, and we do not know what is coming next.",
+      "author_verbatim": true,
+      "bid": "b48"
+    },
+    {
+      "type": "paragraph",
+      "text": "What we do know is that the frontier models available today cost a fraction of what an actual cyber incident costs. With what Alberta is sharing as open source, we believe an organization can get ahead of this issue for the most part, in a way that scales across multiple organizations across government. Fail to do so, or ignore the opportunity of AI, at your peril.",
+      "author_verbatim": true,
+      "bid": "b49"
+    },
+    {
+      "type": "pullquote",
+      "text": "There is no time left for another warning.",
+      "cite": "Paper 27 · Cyber 2.0",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "section_heading",
+      "n": "12",
+      "title": "Challenges",
+      "bid": "b51"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest challenge is not the patching. We have that down nearly to an art. The challenge is what to do with the patch: how a patch gets to production, and the risk tolerance an organization needs to have.",
+      "author_verbatim": true,
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not all legacy systems have a continuous integration pipeline, which is an automated path that builds, tests and releases a change. Where the rubber hits the road, or where the car hits the wall, is the IT system with no documented, systematic release method. For such a system AI cannot simply patch, deploy into development, monitor, resolve issues and deploy into production. Teams of people still compile some of these applications by hand and release them onto legacy networks, and that is the biggest slowdown in remediation.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "table",
+      "title": "The path of a patch",
+      "columns": [
+        "",
+        "A system with an automated release",
+        "A legacy system without one"
+      ],
+      "rows": [
+        [
+          "Who releases the patch",
+          "AI patches, deploys to development, monitors, resolves issues and deploys to production",
+          "People compile the application by hand and release it onto a legacy network"
+        ],
+        [
+          "Time the path should take",
+          "Hours",
+          "Weeks or months under many legacy contracts"
+        ],
+        [
+          "What we are doing",
+          "Making automated remediation the standard for all systems",
+          "Setting a service expectation with vendors for AI-delivered patches and a time to production"
+        ]
+      ],
+      "caption": "",
+      "source": "The author, November 2026.",
+      "bid": "b54"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many of our legacy contracts did not anticipate the urgency we now experience. We are renegotiating and re-baselining these standards with our partners, because patches cannot wait weeks or months. They have to happen in hours.",
+      "author_verbatim": true,
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "The outages of October and November were likely organizations making the same calculation that we make. It may be suboptimal to wait for the perfect green light or the perfect patch before acting in the face of an oncoming cyber event. Bringing a system offline while it is patched is perhaps the only responsible action left in the face of a near certain ten out of ten vulnerability.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "section_heading",
+      "n": "13",
+      "title": "Sharing and Open Source",
+      "bid": "b57"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alberta has a strong position in Canada through the Canadian Cybersecurity Collaboration Agreement, which the federal government and every province and territory signed in September 2025. Under it we share what we are doing in real time, and we disclose proactively to our partners. We share with the members of the CyberAlberta community as well.",
+      "author_verbatim": true,
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "In June 2026 the Deputy Minister of Technology and Innovation signed the Open Source Code Policy, which for the first time makes code developed by Alberta MIT by default. Only by exception do we hold code back. Some exceptions exist because we have further work to do to solidify our own systems, and we have to take care of ourselves first to some degree.",
+      "author_verbatim": true,
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "This means an organization can call us and our federal, provincial and territorial partners. We have access to code, and we are not holding it back. We are trying to share it as proactively as possible.",
+      "author_verbatim": true,
+      "bid": "b60"
+    },
+    {
+      "type": "section_heading",
+      "n": "14",
+      "title": "Next Steps",
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will expand PASA as an automated service and continue to grow CyberAlberta.",
+      "author_verbatim": true,
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will set service expectations with our vendors for AI-delivered patches and for the time within which a patch must reach production, and we will move with all haste to automated remediation as the standard for all systems.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are actively seeking partners, from the large vendors to small boutique firms, that can provide rapid remediation to public bodies with smaller cybersecurity teams, first through consultation and then through collaboration.",
+      "author_verbatim": true,
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "We implore every organization to work with us and with our federal counterparts at the Canadian Centre for Cyber Security to address and remediate its systems with all possible haste.",
+      "author_verbatim": true,
+      "bid": "b65"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[The Cyber Imperative](/paper/mwo98) (Paper 2)",
+          "The warning this paper follows"
+        ],
+        [
+          "[Red, Blue, Green, and Yellow Agents](/paper/l199t) (Paper 7)",
+          "The red and blue agents"
+        ],
+        [
+          "[AI Garage 2.0](/paper/gr4ge) (Paper 28)",
+          "How the patches are made"
+        ],
+        [
+          "[Hill Climbing and RSI](/paper/spd47) (Paper 25)",
+          "Recursive improvement"
+        ],
+        [
+          "[Slop as the Enemy](/paper/sl4pe) (Paper 26)",
+          "Provenance and audit of what AI produces"
+        ]
+      ],
+      "caption": "",
+      "bid": "b67"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "cybersecurity",
+        "remediation",
+        "threat-intelligence",
+        "open-source",
+        "cyber-alberta"
+      ],
+      "bid": "b68"
+    },
+    {
+      "type": "related",
+      "bid": "b69"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "mwo98",
+    "l199t",
+    "spd47",
+    "sl4pe",
+    "gr4ge"
+  ],
+  "audio": {
+    "src": "public/audio/en/cyb2r.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/cyb2r-seg/title.mp3",
+        "dur": 3,
+        "hash": "a366f9642168",
+        "chars": 18
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/cyb2r-seg/subtitle.mp3",
+        "dur": 10,
+        "hash": "48804e8e8bcc",
+        "chars": 158
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/cyb2r-seg/abstract.mp3",
+        "dur": 30,
+        "hash": "9207f535dae4",
+        "chars": 690
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/cyb2r-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/cyb2r-seg/b2.mp3",
+        "dur": 17,
+        "hash": "2d7ec9936b1e",
+        "chars": 261
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/cyb2r-seg/b3.mp3",
+        "dur": 21,
+        "hash": "ef5dac8858d0",
+        "chars": 344
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/cyb2r-seg/b4.mp3",
+        "dur": 14,
+        "hash": "41444e0443f7",
+        "chars": 207
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/en/cyb2r-seg/b5.mp3",
+        "dur": 19,
+        "hash": "e5e9f5957bfb",
+        "chars": 306
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/cyb2r-seg/b7.mp3",
+        "dur": 1,
+        "hash": "f21c51dde43f",
+        "chars": 17
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/cyb2r-seg/b8.mp3",
+        "dur": 17,
+        "hash": "db4d89250b7c",
+        "chars": 259
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/cyb2r-seg/b9.mp3",
+        "dur": 30,
+        "hash": "1fec6a246072",
+        "chars": 514
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/cyb2r-seg/b10.mp3",
+        "dur": 15,
+        "hash": "3344daf09cce",
+        "chars": 240
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/cyb2r-seg/b11.mp3",
+        "dur": 27,
+        "hash": "854e31833454",
+        "chars": 438
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/cyb2r-seg/b12.mp3",
+        "dur": 41,
+        "hash": "8a4891105370",
+        "chars": 602
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/cyb2r-seg/b13.mp3",
+        "dur": 44,
+        "hash": "91d3e3764b08",
+        "chars": 661
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/cyb2r-seg/b14.mp3",
+        "dur": 38,
+        "hash": "c5f14ba0ecc0",
+        "chars": 604
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/cyb2r-seg/b15.mp3",
+        "dur": 2,
+        "hash": "ed87450f043a",
+        "chars": 17
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/cyb2r-seg/b16.mp3",
+        "dur": 14,
+        "hash": "624b6d484b89",
+        "chars": 190
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/cyb2r-seg/b18.mp3",
+        "dur": 12,
+        "hash": "fce9189f2175",
+        "chars": 189
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/cyb2r-seg/b19.mp3",
+        "dur": 21,
+        "hash": "20b76403f69b",
+        "chars": 362
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/cyb2r-seg/b20.mp3",
+        "dur": 14,
+        "hash": "11a1a42d77e0",
+        "chars": 226
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/cyb2r-seg/b21.mp3",
+        "dur": 25,
+        "hash": "0203f8f0306d",
+        "chars": 409
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/cyb2r-seg/b22.mp3",
+        "dur": 21,
+        "hash": "1d48e04b621a",
+        "chars": 346
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/cyb2r-seg/b26.mp3",
+        "dur": 2,
+        "hash": "f4e10405528a",
+        "chars": 22
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/cyb2r-seg/b27.mp3",
+        "dur": 9,
+        "hash": "9ec9248e248e",
+        "chars": 148
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/cyb2r-seg/b28.mp3",
+        "dur": 26,
+        "hash": "d700b296a494",
+        "chars": 443
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/cyb2r-seg/b29.mp3",
+        "dur": 12,
+        "hash": "0edc70500fb0",
+        "chars": 187
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/cyb2r-seg/b31.mp3",
+        "dur": 11,
+        "hash": "26b3c3666856",
+        "chars": 198
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/cyb2r-seg/b32.mp3",
+        "dur": 25,
+        "hash": "b086bf9e273c",
+        "chars": 420
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/cyb2r-seg/b23.mp3",
+        "dur": 2,
+        "hash": "a70d3736855f",
+        "chars": 18
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/cyb2r-seg/b24.mp3",
+        "dur": 15,
+        "hash": "1b071c6ce0fe",
+        "chars": 221
+      },
+      {
+        "seg": "cs1",
+        "src": "public/audio/en/cyb2r-seg/cs1.mp3",
+        "dur": 2,
+        "hash": "e936fd806078",
+        "chars": 36
+      },
+      {
+        "seg": "cs2",
+        "src": "public/audio/en/cyb2r-seg/cs2.mp3",
+        "dur": 16,
+        "hash": "d429e2ce6080",
+        "chars": 243
+      },
+      {
+        "seg": "cs3",
+        "src": "public/audio/en/cyb2r-seg/cs3.mp3",
+        "dur": 26,
+        "hash": "2e072118085b",
+        "chars": 407
+      },
+      {
+        "seg": "cs4",
+        "src": "public/audio/en/cyb2r-seg/cs4.mp3",
+        "dur": 30,
+        "hash": "1089d7d0de2a",
+        "chars": 422
+      },
+      {
+        "seg": "cs5",
+        "src": "public/audio/en/cyb2r-seg/cs5.mp3",
+        "dur": 26,
+        "hash": "4856b5edc292",
+        "chars": 412
+      },
+      {
+        "seg": "cs7",
+        "src": "public/audio/en/cyb2r-seg/cs7.mp3",
+        "dur": 3,
+        "hash": "c1ea030a4466",
+        "chars": 31
+      },
+      {
+        "seg": "cs8",
+        "src": "public/audio/en/cyb2r-seg/cs8.mp3",
+        "dur": 11,
+        "hash": "b9083505eb58",
+        "chars": 174
+      },
+      {
+        "seg": "cs9",
+        "src": "public/audio/en/cyb2r-seg/cs9.mp3",
+        "dur": 20,
+        "hash": "9d4df94caf2e",
+        "chars": 304
+      },
+      {
+        "seg": "cs10",
+        "src": "public/audio/en/cyb2r-seg/cs10.mp3",
+        "dur": 25,
+        "hash": "07e4bd47546b",
+        "chars": 396
+      },
+      {
+        "seg": "cs11",
+        "src": "public/audio/en/cyb2r-seg/cs11.mp3",
+        "dur": 22,
+        "hash": "edfd11a3c4de",
+        "chars": 319
+      },
+      {
+        "seg": "cs13",
+        "src": "public/audio/en/cyb2r-seg/cs13.mp3",
+        "dur": 2,
+        "hash": "51cbada5f945",
+        "chars": 15
+      },
+      {
+        "seg": "cs14",
+        "src": "public/audio/en/cyb2r-seg/cs14.mp3",
+        "dur": 11,
+        "hash": "42d7d1278a59",
+        "chars": 174
+      },
+      {
+        "seg": "cs15",
+        "src": "public/audio/en/cyb2r-seg/cs15.mp3",
+        "dur": 35,
+        "hash": "53d8e4865f14",
+        "chars": 527
+      },
+      {
+        "seg": "cs16",
+        "src": "public/audio/en/cyb2r-seg/cs16.mp3",
+        "dur": 29,
+        "hash": "cc85f0fc07e7",
+        "chars": 452
+      },
+      {
+        "seg": "cs17",
+        "src": "public/audio/en/cyb2r-seg/cs17.mp3",
+        "dur": 11,
+        "hash": "05892736c1d9",
+        "chars": 170
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/cyb2r-seg/b33.mp3",
+        "dur": 1,
+        "hash": "f3d174ad26ab",
+        "chars": 5
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/cyb2r-seg/b34.mp3",
+        "dur": 26,
+        "hash": "a355eb5976d4",
+        "chars": 407
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/cyb2r-seg/b35.mp3",
+        "dur": 7,
+        "hash": "58a3a9adc22f",
+        "chars": 119
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/cyb2r-seg/b36.mp3",
+        "dur": 28,
+        "hash": "c157c15eae53",
+        "chars": 453
+      },
+      {
+        "seg": "cs19",
+        "src": "public/audio/en/cyb2r-seg/cs19.mp3",
+        "dur": 19,
+        "hash": "1223112cd60a",
+        "chars": 279
+      },
+      {
+        "seg": "cs20",
+        "src": "public/audio/en/cyb2r-seg/cs20.mp3",
+        "dur": 32,
+        "hash": "e27f535d7aff",
+        "chars": 463
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/cyb2r-seg/b39.mp3",
+        "dur": 26,
+        "hash": "0b1adc804277",
+        "chars": 429
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/cyb2r-seg/b41.mp3",
+        "dur": 10,
+        "hash": "da7dc0997025",
+        "chars": 164
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/cyb2r-seg/b42.mp3",
+        "dur": 2,
+        "hash": "533c887203d8",
+        "chars": 23
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/cyb2r-seg/b43.mp3",
+        "dur": 22,
+        "hash": "098b26a2dfd0",
+        "chars": 379
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/cyb2r-seg/b44.mp3",
+        "dur": 12,
+        "hash": "757f55103285",
+        "chars": 178
+      },
+      {
+        "seg": "cs22",
+        "src": "public/audio/en/cyb2r-seg/cs22.mp3",
+        "dur": 30,
+        "hash": "518df5f9a906",
+        "chars": 483
+      },
+      {
+        "seg": "cs23",
+        "src": "public/audio/en/cyb2r-seg/cs23.mp3",
+        "dur": 15,
+        "hash": "f847bffb4ec1",
+        "chars": 246
+      },
+      {
+        "seg": "cs24",
+        "src": "public/audio/en/cyb2r-seg/cs24.mp3",
+        "dur": 20,
+        "hash": "3e9e3766f410",
+        "chars": 250
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/cyb2r-seg/b45.mp3",
+        "dur": 14,
+        "hash": "3a49d4e7714e",
+        "chars": 217
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/cyb2r-seg/b46.mp3",
+        "dur": 1,
+        "hash": "83f502168a73",
+        "chars": 8
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/cyb2r-seg/b47.mp3",
+        "dur": 14,
+        "hash": "a8ea7f71fdfc",
+        "chars": 211
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/cyb2r-seg/b48.mp3",
+        "dur": 8,
+        "hash": "912840bc31af",
+        "chars": 127
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/en/cyb2r-seg/b49.mp3",
+        "dur": 23,
+        "hash": "2900f9a3d884",
+        "chars": 367
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/cyb2r-seg/b51.mp3",
+        "dur": 1,
+        "hash": "8f2553bf7912",
+        "chars": 11
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/cyb2r-seg/b52.mp3",
+        "dur": 13,
+        "hash": "134bb649ca53",
+        "chars": 208
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/cyb2r-seg/b53.mp3",
+        "dur": 35,
+        "hash": "431ed19eb223",
+        "chars": 531
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/en/cyb2r-seg/b55.mp3",
+        "dur": 15,
+        "hash": "16181e3faaa9",
+        "chars": 227
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/cyb2r-seg/b56.mp3",
+        "dur": 24,
+        "hash": "cd595dcc4ce2",
+        "chars": 385
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/en/cyb2r-seg/b57.mp3",
+        "dur": 2,
+        "hash": "77999335c72f",
+        "chars": 24
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/en/cyb2r-seg/b58.mp3",
+        "dur": 21,
+        "hash": "83da6ad3d1d0",
+        "chars": 347
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/en/cyb2r-seg/b59.mp3",
+        "dur": 24,
+        "hash": "d377b49c081b",
+        "chars": 356
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/en/cyb2r-seg/b60.mp3",
+        "dur": 13,
+        "hash": "9ab4299242b4",
+        "chars": 202
+      },
+      {
+        "seg": "b61",
+        "src": "public/audio/en/cyb2r-seg/b61.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/cyb2r-seg/b62.mp3",
+        "dur": 6,
+        "hash": "6723b53a969f",
+        "chars": 78
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/en/cyb2r-seg/b63.mp3",
+        "dur": 14,
+        "hash": "b0011b9726a8",
+        "chars": 225
+      },
+      {
+        "seg": "b64",
+        "src": "public/audio/en/cyb2r-seg/b64.mp3",
+        "dur": 13,
+        "hash": "eda9e822f61a",
+        "chars": 226
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/cyb2r-seg/b65.mp3",
+        "dur": 11,
+        "hash": "ed7ca5eab2b0",
+        "chars": 183
+      }
+    ],
+    "duration_sec": 1309
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title"
+    ],
+    "num_override": "27",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  },
+  "field_edits": {
+    "text": {
+      "dirty": true,
+      "edit_count": 2,
+      "last_edited": "2026-12-06T14:29:53.159Z"
+    }
+  }
+}

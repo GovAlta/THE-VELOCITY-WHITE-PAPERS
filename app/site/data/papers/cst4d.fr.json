@@ -1,0 +1,1281 @@
+{
+  "id": "cst4d",
+  "num": "35",
+  "sequence": "35 sur 38",
+  "volume": 2,
+  "tier": "Policy & People",
+  "title": "Établir le coût de la livraison par l’IA",
+  "subtitle": "Ce que coûte une fonctionnalité lorsqu’elle est livrée par des équipes traditionnelles et lorsqu’elle est livrée par des agents d’IA, et comment l’argent consacré au maintien en service peut financer la refonte des systèmes hérités.",
+  "track": "Factory 2.0",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "costing",
+    "sustainment",
+    "technical-debt",
+    "tokens",
+    "budget"
+  ],
+  "repo": null,
+  "abstract": "Le gouvernement de l’Alberta mesure ce qu’il en coûte pour livrer une fonctionnalité d’application, que ce soit par les équipes traditionnelles ou par des agents d’IA. Nous avons examiné une décennie de billets, de dépôts de code et de dossiers de projet pour établir un point de référence de la livraison traditionnelle. Nous avons aussi mesuré la consommation de jetons dans plusieurs projets afin d’établir un coût comparable pour les agents. Nous utilisons ces deux chiffres pour éclairer les budgets, chiffrer les travaux en cours d’exercice et modéliser comment les sommes consacrées au maintien en service peuvent financer la refonte des systèmes hérités.",
+  "hero_image": {
+    "src": "public/images/cst4d/fr/hero.jpg",
+    "alt": "Illustration d’une balance en laiton posée sur un bureau en bois à côté d’un grand livre ouvert. Le plateau de gauche, qui penche vers le bas, porte une haute pile de cartables de projet. Le plateau de droite porte un petit tas de jetons métalliques ronds. Derrière le bureau, des rangées de chaises de bureau vides s’étendent dans un espace à aire ouverte.",
+    "image_prompt": "An editorial cover illustration of a brass balance scale standing on a long wooden office desk beside an open accounting ledger: on the left pan a tall heavy stack of bound project binders and timesheets, on the right pan a small neat pile of plain round metal tokens, with rows of empty office chairs receding into the background of a quiet open-plan floor. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "cst4d-tldr",
+    "title": "Établir le coût de la livraison par l’IA",
+    "locale": "fr",
+    "owner_id": "cst4d",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Établir le coût de la livraison par l’IA",
+        "visual": "image",
+        "caption": "Livre blanc 35 · Établir le coût de la livraison par l’IA",
+        "subcaption": "L’argent doit bien venir de quelque part.",
+        "image": {
+          "src": "public/images/cst4d/fr/hero.jpg",
+          "alt": "Illustration d’une balance en laiton posée sur un bureau en bois à côté d’un grand livre ouvert. Le plateau de gauche, qui penche vers le bas, porte une haute pile de cartables de projet. Le plateau de droite porte un petit tas de jetons métalliques ronds. Derrière le bureau, des rangées de chaises de bureau vides s’étendent dans un espace à aire ouverte.",
+          "image_prompt": "An editorial cover illustration of a brass balance scale standing on a long wooden office desk beside an open accounting ledger: on the left pan a tall heavy stack of bound project binders and timesheets, on the right pan a small neat pile of plain round metal tokens, with rows of empty office chairs receding into the background of a quiet open-plan floor. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+          "style_kind": "cover"
+        },
+        "text": "Établir le coût de la livraison par l’IA. L’IA représente un nouveau coût pour le gouvernement, et l’argent doit bien venir de quelque part. La plus grande enveloppe disponible est celle du maintien en service des applications.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Coût par fonctionnalité",
+        "visual": "stat",
+        "caption": "Équipes traditionnelles",
+        "visual_config": {
+          "stat_value": "$125,000 to $150,000",
+          "stat_label": "pour une fonctionnalité livrée de bout en bout par des équipes traditionnelles"
+        },
+        "text": "Une fonctionnalité livrée de bout en bout par des équipes traditionnelles coûte environ 125 000 à 150 000 dollars. Les chiffres sont indicatifs.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Avec la livraison par l’IA",
+        "visual": "stat",
+        "caption": "Livraison par l’IA",
+        "visual_config": {
+          "stat_value": "Environ 3 000 dollars américains",
+          "stat_label": "une fonctionnalité, en tenant compte du temps humain et de la supervision"
+        },
+        "text": "En tenant compte du temps humain et de la supervision, nous estimons le coût à 3 000 dollars par fonctionnalité, soit 42 à 50 fois moins que la livraison traditionnelle.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Mesurez votre écart",
+        "visual": "stat",
+        "caption": "Conseils du Trésor",
+        "visual_config": {
+          "stat_value": "1 semaine",
+          "stat_label": "pour qu’une équipe de trois personnes établisse le coût de l’unité actuelle"
+        },
+        "text": "Nous recommandons que chaque gouvernement mesure son propre écart, et que les Conseils du Trésor demandent cette analyse.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Résumé"
+    },
+    {
+      "n": "02",
+      "title": "Les dépenses de maintien en service"
+    },
+    {
+      "n": "03",
+      "title": "Coût par fonctionnalité"
+    },
+    {
+      "n": "04",
+      "title": "L’échange de la refonte"
+    },
+    {
+      "n": "05",
+      "title": "Les données sombres"
+    },
+    {
+      "n": "06",
+      "title": "La vérité terrain"
+    },
+    {
+      "n": "07",
+      "title": "Budgets et licences"
+    },
+    {
+      "n": "08",
+      "title": "Analyse du Conseil du Trésor"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Résumé",
+      "bid": "n1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "n2",
+      "text": "L’IA représente un nouveau coût pour le gouvernement, et cet argent doit venir de quelque part. La plus grande enveloppe est le maintien en service des applications, qui accapare habituellement 80 % du budget technologique et ne laisse que 20 % pour la transformation. Aucun des indicateurs de maintien en service n’est encourageant : les systèmes ne deviennent ni moins coûteux, ni plus sécuritaires, ni plus faciles à utiliser, ni mieux alignés sur la loi."
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons cherché à répondre à une question : combien coûte la construction d’une application? Nous avons retenu la fonctionnalité comme unité de mesure. Nous avons analysé une dizaine d’années de dossiers de nos équipes de produit, et nous avons mesuré l’utilisation de jetons dans l’ensemble des projets d’agents afin d’obtenir un coût par heure-agent.",
+      "author_verbatim": true,
+      "bid": "n3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les chiffres sont indicatifs. Une fonctionnalité livrée de bout en bout par des équipes traditionnelles coûte environ 125 000 $ à 150 000 $. Une heure-agent coûte environ 32 $. Mesurée uniquement sur le code, une fonctionnalité construite par des agents coûte jusqu’à 3 000 fois moins cher. En tenant compte du temps humain et de la supervision, nous estimons le coût à 3 000 $ par fonctionnalité, soit 42 à 50 fois moins que la livraison traditionnelle. À cet écart, la refonte d’une application héritée peut coûter moins qu’une seule année de son maintien en service, et le maintien en service après la refonte coûte encore moins.",
+      "author_verbatim": true,
+      "bid": "n4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Trois problèmes subsistent. Nos systèmes de référence sont incohérents et incomplets. Nous devons donc reconstruire la vérité terrain à partir des premiers principes. Des décennies d’intégrations relient chaque système à plusieurs autres. Chaque fonctionnalité exige une personne qui la maîtrise pour l’approuver, et approuver plutôt la méthodologie est un problème d’ingénierie que nous n’avons pas encore résolu.",
+      "author_verbatim": true,
+      "bid": "n5"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous recommandons que chaque gouvernement mesure sa propre dispersion, et que les conseils du Trésor demandent cette analyse.",
+      "author_verbatim": true,
+      "bid": "n6"
+    },
+    {
+      "type": "keystat",
+      "label": "COÛT D’UNE FONCTIONNALITÉ",
+      "value": "147 000 $ contre 3 000 $",
+      "body": "Pour la refonte d’un grand système hérité, une fonctionnalité livrée de bout en bout par les équipes traditionnelles coûtait environ 147 000 $. Avec la livraison par l’IA, et en tenant compte du temps humain et de la supervision, nous estimons ce coût à environ 3 000 $. Ces chiffres sont indicatifs.",
+      "bid": "n7"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Les dépenses de maintien en service",
+      "bid": "n8"
+    },
+    {
+      "type": "paragraph",
+      "text": "On nous demande souvent pourquoi l’Alberta investit autant dans l’IA. Nous parlons de choses importantes : la cybersécurité, la dette technique, l’autonomisation du personnel, le fait de rester à jour, et la protection et la sécurité de nos systèmes. Il y a aussi un volet financier. L’IA coûte de l’argent. C’est un nouveau coût, une dépense que nous n’avions pas auparavant, comme un nouveau service public. Saisir les occasions entraîne beaucoup de nouvelle consommation, et cet argent doit venir de quelque part.",
+      "author_verbatim": true,
+      "bid": "n9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le premier endroit à examiner, c’est où nous dépensons aujourd’hui, et où nous tirons la plus grande et la plus faible valeur de cet argent. Une large part de notre budget sert à maintenir nos applications. C’est logique. Nous ne pouvons pas simplement laisser ces systèmes cesser de fonctionner. Faire en sorte que ces systèmes continuent de bien fonctionner est littéralement la raison d’être du ministère.",
+      "author_verbatim": true,
+      "bid": "n10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le problème, ce sont les indicateurs utilisés pour évaluer la réussite de ce travail. Aucun de ces indicateurs n’est bon. Les systèmes deviennent-ils moins coûteux ? Non. Selon Statistique Canada, le coût des technologies de l’information augmente à un rythme près de trois fois supérieur à l’inflation des prix à la consommation. Les systèmes deviennent-ils plus sécuritaires ? Non. Nous constatons une explosion du nombre de vulnérabilités de cybersécurité dans notre code. Les systèmes deviennent-ils plus faciles à utiliser ? Pas vraiment. Ils se dégradent. Ils ne suivent pas les nouveaux systèmes d’exploitation ni les nouveaux navigateurs, ils ne fonctionnent pas sur votre téléphone, et ils ne fonctionnent pas comme les gens s’y attendent. Sont-ils au moins alignés sur la loi ? Pas vraiment. Les lois changent, et les systèmes prennent plus de temps à changer que les lois.",
+      "author_verbatim": true,
+      "bid": "n11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Statistique Canada rapporte que le prix des logiciels et des licences logicielles a augmenté de 6,0 % en 2025, et que le prix du traitement des données et de l’hébergement a augmenté de 6,3 % ([indices des prix des services professionnels d’informatique](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810013801)). L’indice des prix à la consommation a augmenté de 2,1 % la même année ([portail de l’Indice des prix à la consommation](https://www.statcan.gc.ca/en/subjects-start/prices_and_price_indexes/consumer_price_indexes)). [Cyber 2.0](/paper/cyb2r) (livre blanc 27) décrit la hausse des vulnérabilités.",
+      "bid": "n12"
+    },
+    {
+      "type": "paragraph",
+      "text": "Selon tout indicateur de succès raisonnable, le maintien en service des applications va dans la mauvaise direction. Pourtant, ce ministère engage des centaines de millions de dollars par année pour soutenir les systèmes informatiques du gouvernement. Une partie provient de notre budget de base, et une grande partie est recouvrée auprès de nos ministères partenaires, qui doivent payer pour soutenir leurs propres systèmes.",
+      "author_verbatim": true,
+      "bid": "n13"
+    },
+    {
+      "type": "paragraph",
+      "text": "Presque personne n’est satisfait de la situation. La vaste majorité de ces systèmes est soutenue par des fournisseurs sous contrat, et ces fournisseurs ne sont pas enchantés non plus. Il devient de plus en plus difficile de trouver des personnes qui veulent travailler sur des systèmes vieillissants. Les gens veulent travailler sur du nouveau et avoir des compétences actuelles. La demande croît à mesure que les systèmes deviennent plus fragiles, et les systèmes critiques exigent un soutien 24 heures sur 24. Il y a donc là une occasion économique pour les fournisseurs. C’est une façon de gagner de l’argent, mais ce n’est pas le meilleur usage possible du temps humain. Beaucoup des fournisseurs que nous rencontrons et qui soutiennent nos systèmes souhaitent vivement travailler sur les nouvelles possibilités émergentes. Collectivement, nous sommes toutes et tous freinés par le poids de la dette technique.",
+      "author_verbatim": true,
+      "bid": "n14"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le maintien en service devient une priorité pour deux raisons. C’est un secteur d’insatisfaction évident pour toutes les parties, et sur le plan économique, il n’est pas avantageux pour les contribuables. C’est aussi la plus grande occasion d’économies, la plus grande enveloppe dans laquelle puiser. Dans un budget, il arrive généralement que 80 % des sommes soient consacrées au maintien en service et peut‑être 20 % à la transformation. Notre travail comme dirigeants consiste à voir comment renverser ce ratio autant que possible et à stimuler le plus possible les dépenses en innovation.",
+      "author_verbatim": true,
+      "bid": "n15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le Government Accountability Office des États‑Unis rapporte la même répartition : les organismes fédéraux consacrent habituellement environ 80 % de leur budget des TI à l’exploitation et à l’entretien des systèmes existants ([GAO‑25‑107795](https://www.gao.gov/products/gao-25-107795)).",
+      "bid": "n16"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sur le plan pratique et financier, le maintien en service est le mécanisme le plus probable pour financer la transformation et l’innovation, à condition d’innover d’abord dans ce secteur. La dette technique s’impose alors au premier plan comme un domaine d’application de l’IA et, par les gains d’efficacité, comme un moyen de financer l’IA.",
+      "author_verbatim": true,
+      "bid": "n17"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Coût par fonctionnalité",
+      "bid": "n18"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’un des objectifs que nous nous sommes donnés cette année est de déterminer combien il en coûte pour construire une application. C’est une question difficile, car une application n’est pas une seule chose. Ce n’est pas que du code. C’est l’infrastructure, la formation, la cybersécurité, la gestion du changement, les analystes et la base de données, les rapports et les redditions de comptes, ainsi que les intégrations avec d’autres systèmes.",
+      "author_verbatim": true,
+      "bid": "n19"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’industrie nous fournit des termes comme l’épopée et la fonctionnalité. Nous multiplions la complexité d’une fonctionnalité par sa taille — petite, moyenne, grande et très grande — pour obtenir une unité que nous appelons point de capacité. Une fonctionnalité volumineuse et complexe vaut plus de points de capacité qu’une fonctionnalité simple, même si chacune compte pour une fonctionnalité. Dans le présent document, nous utilisons le terme fonctionnalité.",
+      "author_verbatim": true,
+      "bid": "n20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Heureusement, nous disposons d’un long historique provenant de nos équipes produit actuelles. Au cours des dix dernières années environ, près de 8 000 membres du personnel et personnes contractuelles ont participé, à un titre ou à un autre, au développement et au soutien de diverses solutions de TI. Nous avons les centaines de milliers de billets rattachés à ces travaux, ainsi que l’ensemble des historiques et des dépôts GitHub. Nous pouvons mettre au point des méthodes heuristiques pour analyser cet historique et établir des points de référence raisonnables qui mesurent le coût d’une fonctionnalité livrée de bout en bout par des équipes traditionnelles.",
+      "author_verbatim": true,
+      "bid": "n21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le livre blanc [Git Insights](/paper/bbkac) (livre blanc 3) décrit comment nous avons analysé les dépôts et ce que nous y avons observé.",
+      "bid": "n22"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il n’existe aucun moyen de répondre à cette question de manière définitive. À titre indicatif, selon la meilleure mesure que nous avons établie à ce jour, une fonctionnalité livrée de bout en bout dans un système coûte environ 125 000 $ à 150 000 $ canadiens. Nous avons pu mesurer cela sur des dizaines de millions de dollars de projets auxquels ont participé des dizaines d’équipes. Nous pouvons mesurer la durée médiane entre l’ouverture d’un billet et sa fermeture. Nous pouvons mesurer la reprise de travail. Nous pouvons mesurer la taxe de temps entre les équipes qui travaillent en parallèle sur une même initiative.",
+      "author_verbatim": true,
+      "bid": "n23"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le chiffre bas correspond à notre estimation initiale, rapportée dans [Le maximaliste](/paper/jslrf) (livre blanc 23). Le chiffre haut est un point de référence tiré de la refonte d’un grand système hérité. Nous avons classé chaque billet de ses équipes produit traditionnelles en fonctionnalités et en autres travaux, comme les corrections, l’exploration, les essais et le soutien. Les équipes ont réalisé 285 fonctionnalités en 2,5 ans, et une fonctionnalité type a pris 142 jours entre le moment de sa création et celui de son achèvement. Les dépenses sur cette période se sont élevées à 42 millions de dollars canadiens pour l’ensemble des contributeurs, soit environ 147 000 $ par fonctionnalité achevée.",
+      "bid": "n24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le même historique révèle la taxe de temps. Un billet ouvert et fermé à l’intérieur d’une même équipe a pris en médiane 17 jours. Un billet qui dépendait d’une autre équipe a pris en médiane 99 jours.",
+      "bid": "n25"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.1",
+      "title": "Temps pour fermer un billet, à l’intérieur d’une équipe et entre équipes",
+      "caption": "Jours médians : 16,9 pour un billet à l’intérieur d’une même équipe; 26,9 pour un billet soulevé par un membre d’une autre équipe; 99 pour un billet qui dépend d’une autre équipe; 198,5 jours d’attente pour les blocages intervenant entre équipes toujours ouverts en septembre 2026. Dans la refonte livrée par l’IA, une demande entre deux agents a été résolue en 1,6 minute en médiane.",
+      "image": {
+        "src": "public/images/cst4d/fr/fig-31-3.jpg",
+        "alt": "Cinq barres horizontales tracées à l’échelle en jours. Billet à l’intérieur d’une même équipe, médiane de 16,9 jours. Billet soulevé par une autre équipe, médiane de 26,9 jours. Billet qui dépend d’une autre équipe, médiane de 99 jours. Blocage entre équipes toujours ouvert, médiane de 198,5 jours d’attente, la plus longue barre. Demande entre deux agents, médiane de 1,6 minute, en rouille, une barre trop courte pour être vue au-delà d’un mince trait.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-hours-bars.mjs. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "n26"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans l’espace agentique, nous pouvons examiner la question de deux façons pour arriver à un chiffre comparable. D’abord, en mesurant la consommation de jetons et le nombre d’agents dans de nombreux projets sur une fenêtre de temps, nous pouvons établir le coût en dollars par heure par agent : l’heure-agent. À notre plus récente vérification, une heure-agent coûte environ 32 dollars. Il s’agit du coût des jetons qu’un agent consomme, après mise en cache, selon le rapport entrée-sortie des principaux modèles de pointe au monde, en l’occurrence un mélange d’Opus 5.5 et de Fable 5.2 avec Gemini 4 Neon. Comparativement à un contractuel humain, c’est environ le cinquième du coût horaire, et la capacité dans cette heure est beaucoup, beaucoup plus élevée.",
+      "author_verbatim": true,
+      "bid": "n27"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons chiffré une semaine de travail d’agents dans 25 projets, réponse par réponse, aux prix de liste publiés par les fournisseurs de modèles en dollars américains. Un prix de liste n’est pas le montant payé. La médiane s’établissait à environ 32 dollars l’heure-agent, et la moitié centrale des projets variait d’environ 20 à 42 dollars. Une heure-agent ne compte ici que le temps pendant lequel un agent était actif, ce qui explique pourquoi le chiffre est plus élevé que le coût d’une heure-agent dans Le maximaliste.",
+      "bid": "n28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ensuite, nous examinons le coût d’une fonctionnalité. Mesuré uniquement au niveau du code, le coût d’une fonctionnalité est jusqu’à 3 000 fois inférieur au coût humain par fonctionnalité. Le chiffre de l’IA ne comprend pas les autres travaux humains de gestion du changement, de recherche, de conception et de communication. L’IA effectue la conception dans le cadre de son travail de codage, et elle est capable de mener la gestion du changement, mais ce sont des heures-agents supplémentaires. Si le code est la mesure retenue, ligne pour ligne et à qualité équivalente ou supérieure, les agents sont environ 3 000 fois moins coûteux.",
+      "author_verbatim": true,
+      "bid": "n29"
+    },
+    {
+      "type": "paragraph",
+      "text": "En une semaine de refonte du même grand système hérité, un élément de travail dont le code a été fusionné a coûté environ 43,50 dollars en jetons aux prix de liste. Comparativement à environ 147 000 dollars pour une fonctionnalité, l’écart est de plus de 3 000 fois. Les deux chiffres mesurent des choses différentes. Le chiffre traditionnel paie pour tout un programme, avec sa découverte, sa conception, sa gestion du changement et le soutien d’un service en production. Une fonctionnalité est une unité plus grande qu’un élément de travail. Les éléments de travail de la refonte ont du code fusionné et ne sont pas encore acceptés, et la refonte s’appuie sur ce que le premier programme avait déjà trouvé et écrit.",
+      "bid": "n30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lorsque nous majorons ce chiffre pour tenir compte du temps humain consacré au travail et à la supervision, nous nous sommes arrêtés à un montant plus près de 3 000 dollars par fonctionnalité. Ce chiffre prévoit une certaine marge pour les autres éléments humains, et nous sommes à l’aise de l’ajuster s’il s’avère trop faible dans l’ensemble.",
+      "author_verbatim": true,
+      "bid": "n31"
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est une coïncidence malheureuse que le chiffre 3 000 soit apparu dans ces deux scénarios. L’écart de coût réel par fonctionnalité que nous utilisons à des fins d’estimation est de 125 000 dollars divisés par 3 000, en laissant de côté toutes les autres activités qui ne sont pas centrées sur l’IA, et en maintenant équivalents les coûts de licences et d’infrastructure entre les deux.",
+      "author_verbatim": true,
+      "bid": "n32"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cela représente environ 42 fois à 125 000 dollars la fonctionnalité et 50 fois à 150 000 dollars.",
+      "bid": "n33"
+    },
+    {
+      "type": "table",
+      "title": "Trois chiffres sur trois bases",
+      "columns": [
+        "Chiffre",
+        "Ce que cela mesure"
+      ],
+      "rows": [
+        [
+          "Environ 125 000 $ à 150 000 $",
+          "Une fonctionnalité livrée de bout en bout par des équipes traditionnelles, chaque personne contributrice étant comptée. Le point de repère tiré de la refonte d’un grand système hérité est d’environ 147 000 $."
+        ],
+        [
+          "Environ 3 000 $",
+          "Une fonctionnalité livrée par l’IA, avec une provision pour le temps et la supervision humaine. C’est le chiffre que nous utilisons pour l’estimation."
+        ],
+        [
+          "Environ 43,50 $",
+          "Un élément de travail dans la refonte, uniquement les jetons d’agent, au prix affiché en dollars américains."
+        ]
+      ],
+      "caption": "Le premier chiffre comparé au deuxième représente un écart de 42 à 50 fois. Le premier comparé au troisième représente un écart de plus de 3 000 fois, au seul niveau du code.",
+      "bid": "n34"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.2",
+      "title": "Le coût d’une unité de livraison",
+      "caption": "Environ 147 000 $ pour une fonctionnalité livrée par des équipes traditionnelles dans la refonte d’un grand système hérité; environ 3 000 $ pour une fonctionnalité livrée par l’IA en incluant les personnes; environ 43,50 $ en jetons pour un élément de travail.",
+      "image": {
+        "src": "public/images/cst4d/fr/fig-feature-cost.jpg",
+        "alt": "Trois barres horizontales dessinées à l’échelle. Une fonctionnalité, équipes traditionnelles, environ 147 000 $, remplit toute la largeur. Une fonctionnalité, livraison par l’IA en incluant les personnes, environ 3 000 $, en rouille, forme une mince bande. Un élément de travail, uniquement les jetons d’agent, environ 43,50 $, forme un trait très fin.",
+        "image_prompt": "Dessiné par code (scripts/draw-hours-bars.mjs), sans modèle d’image. Trois barres horizontales dessinées à l’échelle. Une fonctionnalité, équipes traditionnelles, environ 147 000 $, remplit toute la largeur. Une fonctionnalité, livraison par l’IA en incluant les personnes, environ 3 000 $, en rouille, forme une mince bande. Un élément de travail, uniquement les jetons d’agent, environ 43,50 $, forme un trait très fin. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "n35"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons aussi établi des repères pour la reprise de travail. La reprise par les agents se situe entre 10 % et 20 %, et celle des humains est plus élevée. Plusieurs activités humaines demeurent manuelles, ce qui entraîne une taxe disproportionnée sur le temps. Cette taxe n’est pas le coût de l’agent. C’est le coût en temps des humains qui attendent. Si dix experts aident à concevoir une application et que ces experts doivent attendre deux semaines pour accéder à l’environnement de test utilisateur à cause d’un autre retard dans la chaîne, au lieu d’attendre une heure, le projet assume le coût de ce retard et devient plus coûteux.",
+      "author_verbatim": true,
+      "bid": "n36"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans l’historique des billets des équipes traditionnelles, les correctifs ajoutent de 28 % à 47 % au travail sur les fonctionnalités. [La méthode de l’escalade et l’auto-amélioration récursive](/paper/spd47) (livre blanc 25) décrit comment nous mesurons la reprise de travail des agents, et Le maximaliste décrit la taxe en temps des activités manuelles.",
+      "bid": "n37"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "L’échange de la refonte",
+      "bid": "n38"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cela ouvre une occasion formidable. Regardons comment nous traitons la dette technique. Une façon consiste à faire du maintien en service, simplement garder les systèmes en marche. L’IA en est tout à fait capable. De l’avis de l’auteur, l’IA est plus compétente comme mainteneur que comme bâtisseur, parce qu’elle travaille à l’intérieur d’un cadre existant où elle n’apporte que des changements marginaux et progressifs, et qu’un cadre de test et de qualité est vraisemblablement déjà intégré au code.",
+      "author_verbatim": true,
+      "bid": "n39"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si nous considérons l’argent consacré au maintien en service comme un montant que nous pouvons libérer pour le développement d’applications, nous disposons soudainement d’une capacité alléchante. Supposons que les applications que nous maintenons totalisent mille fonctionnalités, et que nous dépensons 10 millions de dollars par année pour les maintenir. Si ces fonctionnalités ne coûtent que 3 000 $ chacune à remplacer, la refonte coûte 3 millions de dollars.",
+      "author_verbatim": true,
+      "bid": "n40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons débloqué deux choses. Nous avons dégagé des économies, parce que la refonte coûte désormais moins cher que l’entretien. Nous avons aussi ouvert la voie à des économies à plus long terme. Les coûts de maintien en aval seront, disons, 50 fois moindres à mesure que l’IA prendra aussi en charge le maintien de ces applications. Divisons 10 millions de dollars par année par 50 et nous obtenons 200 000 $ par année. La refonte constitue une dépense en capital, et nous payons pour maintenir les anciennes applications pendant la refonte.",
+      "author_verbatim": true,
+      "bid": "n41"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Les applications autoréparatrices et l’avenir du maintien en service](/paper/sh3al) (livre blanc 33) décrit comment l’IA prend en charge le maintien en service après une refonte.",
+      "bid": "n42"
+    },
+    {
+      "type": "table",
+      "title": "L’échange de la refonte, une illustration",
+      "columns": [
+        "Élément",
+        "Trajectoire actuelle",
+        "Trajectoire de refonte"
+      ],
+      "rows": [
+        [
+          "Taille de l’application",
+          "1 000 fonctionnalités",
+          "1 000 fonctionnalités"
+        ],
+        [
+          "Maintien en service par année",
+          "10 millions de dollars",
+          "200 000 dollars après la refonte"
+        ],
+        [
+          "Coût de la refonte",
+          "Aucun",
+          "3 millions de dollars (1 000 fonctionnalités à 3 000 dollars)"
+        ],
+        [
+          "Première année",
+          "10 millions de dollars",
+          "13 millions de dollars (la refonte et une année de l’ancien maintien en service)"
+        ],
+        [
+          "Quatre ans",
+          "40 millions de dollars",
+          "13,6 millions de dollars"
+        ],
+        [
+          "Cinq ans",
+          "50 millions de dollars",
+          "13,8 millions de dollars"
+        ]
+      ],
+      "caption": "Les chiffres sont illustratifs et ne correspondent pas à des résultats mesurés. L’illustration suppose que la refonte prend un an. La voie de la refonte coûte 3 millions de dollars de plus la première année, et permet d’économiser environ 26 millions de dollars sur quatre ans et environ 36 millions de dollars sur cinq ans.",
+      "bid": "n43"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.3",
+      "title": "Le compromis de la refonte sur cinq ans",
+      "caption": "Chiffres illustratifs pour 1 000 fonctionnalités. La voie actuelle coûte 10 millions de dollars la première année et 50 millions de dollars sur cinq ans. La voie de la refonte coûte 13 millions de dollars la première année et 13,8 millions de dollars sur cinq ans.",
+      "image": {
+        "src": "public/images/cst4d/fr/fig-rebuild-trade.jpg",
+        "alt": "Quatre barres horizontales dessinées à l’échelle. Voie actuelle, première année, 10 millions de dollars. Voie de la refonte, première année, 13 millions de dollars. Voie actuelle, cinq ans, 50 millions de dollars, la plus longue. Voie de la refonte, cinq ans, 13,8 millions de dollars, en rouille.",
+        "image_prompt": "Drawn by code (scripts/draw-hours-bars.mjs), with no image model. Four horizontal bars drawn to scale. Voie actuelle, première année, 10 millions de dollars. Voie de la refonte, première année, 13 millions de dollars. Voie actuelle, cinq ans, 50 millions de dollars, la plus longue. Voie de la refonte, cinq ans, 13,8 millions de dollars, en rouille. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "n44"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Les données sombres",
+      "bid": "n45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce travail d’établissement des coûts est fondamental. Si le gouvernement ne peut pas énoncer clairement combien les choses coûtent, nous ne pouvons pas bien planifier, bien bâtir, bien cadrer ni bien doter en ressources. Nous avons des décennies d’information qui dorment dans des données sombres, sous-utilisées. Ces centaines de milliers de billets, ces centaines de millions de lignes de code et ces dizaines de milliers de demandes de tirage racontent tous l’histoire de ce que les choses coûtent.",
+      "author_verbatim": true,
+      "bid": "n46"
+    },
+    {
+      "type": "paragraph",
+      "text": "La seule façon de lire ce récit et de le comprendre, c’est avec l’IA. Étudier la forme des données, apprendre les heuristiques pour mesurer ces éléments et répertorier les cas atypiques, comme les petites licences ou les systèmes de verrouillage qui nous freinent : voilà le domaine de l’IA.",
+      "author_verbatim": true,
+      "bid": "n47"
+    },
+    {
+      "type": "pullquote",
+      "text": "Si le gouvernement n’est pas en mesure d’énoncer clairement le coût des choses, nous ne pouvons pas planifier correctement.",
+      "cite": "Livre blanc 35 · Établir le coût de la livraison par l’IA",
+      "author_verbatim": true,
+      "bid": "n48"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cela ne demande pas beaucoup de temps. Nous estimons qu’une équipe des finances raisonnable et une personne qui connaît bien les systèmes essentiels, soit une équipe de trois personnes, mettrait environ une semaine, dans toute organisation dont la tenue de dossiers est raisonnable, pour établir le coût de l’unité actuelle. Le coût de l’unité par l’IA, lui, demeure une cible mouvante.",
+      "author_verbatim": true,
+      "bid": "n49"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’écart est si important que toute organisation qui ne s’y intéresse pas s’expose à une situation d’arbitrage. Si le coût par fonctionnalité pour nous est de 3 000 dollars, le coût pour votre fournisseur est aussi de 3 000 dollars. Or, il se peut qu’il vous le vende plutôt autour de 150 000 dollars. C’est un écart assez considérable sur le plan de la rentabilité.",
+      "author_verbatim": true,
+      "bid": "n50"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il y a beaucoup d’éléments sur mesure dans la façon dont l’Alberta en est arrivée là, mais rien qui ne puisse être reproduit en suivant l’Académie de l’IA de l’Alberta et ces livres blancs.",
+      "author_verbatim": true,
+      "bid": "n51"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "La vérité terrain",
+      "bid": "n52"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ces chiffres sont indicatifs. Ils supposent que nous arrivons à réaménager le processus suffisamment pour que l’IA puisse mener une grande partie de ce travail. L’établissement des coûts restera, d’une certaine manière, impossible à énoncer de façon définitive.",
+      "author_verbatim": true,
+      "bid": "n53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le plus gros problème que nous avons constaté, c’est que nos systèmes de dossiers ne permettent pas de tirer des conclusions définitives. Des décennies d’informations sont incohérentes et incomplètes. C’est là que le garage et le carrefour Git Insights sont si fondamentaux pour toute organisation qui veut faire cet exercice, parce qu’il faut rebâtir la vérité terrain.",
+      "author_verbatim": true,
+      "bid": "n54"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Le garage d’IA 2.0](/paper/gr4ge) (livre blanc 28) décrit ce travail, et une leçon de l’Académie de l’IA de l’Alberta, Cartographier un ministère entier, présente le balayage d’un ministère au complet.",
+      "bid": "n55"
+    },
+    {
+      "type": "paragraph",
+      "text": "On dit qu’il faut corriger ses données avant de travailler avec l’IA. C’est vrai. En même temps, l’IA est la seule chose qui soit capable de corriger vos données, alors on se retrouve dans une impasse. Il faut partir de données en désordre et cheminer vers des données raffinées et de grande qualité. On y parvient en corrigeant sa méthodologie, et non son information : on revient aux principes premiers et on en tire la vérité. Sans principes premiers, il est fondamentalement impossible de réconcilier l’information erronée de nos systèmes actuels, et on se retrouve perdu dans les détails, avec une clarté moins que parfaite.",
+      "author_verbatim": true,
+      "bid": "n56"
+    },
+    {
+      "type": "pullquote",
+      "text": "L’IA est la seule chose qui soit capable de corriger vos données.",
+      "cite": "Livre blanc 35 · Établir le coût de la livraison par l’IA",
+      "author_verbatim": true,
+      "bid": "n57"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’autre défi, c’est l’ampleur de la transformation. Disons que nous prévoyons remplacer un millier de fonctionnalités dans l’année, et que l’année compte 250 jours ouvrables. Cela signifie remplacer quatre fonctionnalités par jour, de bout en bout. L’IA en est capable, à condition que les spécifications soient correctes et exactes, et que l’IA puisse construire selon une norme. Il faut aussi que chaque fonctionnalité soit en quelque sorte autonome et ne dépende pas d’une autre.",
+      "author_verbatim": true,
+      "bid": "n58"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le véritable problème, c’est que les applications ont été rafistolées ensemble de façon si incohérente au fil des décennies que tous les protocoles imaginables, ou du moins praticables, des 30 dernières années sont présents dans notre environnement. Chaque transaction FTP, chaque transaction directe en base de données, chaque transaction SOAP, chaque téléchargement de données, chaque fichier CSV et chaque courriel se dresse entre nous et une mise en œuvre propre. Chaque système gouvernemental a été rafistolé à chaque autre système gouvernemental de manière limitée, souvent avec des restrictions législatives sur les champs précis qui peuvent être partagés, ou au moyen de protocoles d’entente ou d’ententes communes de partage de données. Résultat : les contrats qui régissent le transfert de données entre systèmes sont eux aussi incohérents.",
+      "author_verbatim": true,
+      "bid": "n59"
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est comme ouvrir le capot de sa voiture et constater que chaque élément a été rafistolé à chaque autre élément. Ou, pire encore, c’est comme ouvrir le mur de sa maison et y trouver tous les voltages et tous les types de fils, de câbles de données, de cuivre et d’aluminium, tous mêlés les uns aux autres. D’une certaine façon, la seule voie possible consiste à arracher toutes les cloisons sèches, à retirer tout le câblage et à recommencer à partir d’une norme neuve. D’ici là, il subsiste toujours un certain risque d’incendie.",
+      "author_verbatim": true,
+      "bid": "n60"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.4",
+      "title": "Derrière le mur",
+      "caption": "Tous les voltages et tous les types de fils, mêlés au fil des décennies. La seule voie possible consiste à retirer le câblage et à recommencer à partir d’une norme neuve.",
+      "image": {
+        "src": "public/images/cst4d/fr/fig-wall.jpg",
+        "alt": "Illustration d’un mur de maison dont la cloison sèche a été arrachée. Entre les montants de bois se trouve un enchevêtrement dense de fils, de câbles et de boîtes de jonction anciens et récents de toutes sortes. Un électricien vu de dos éclaire l’ouverture avec une lampe de poche et tient une pince coupante. Un rouleau bien ordonné de câble neuf est posé sur le sol.",
+        "image_prompt": "An editorial illustration of the inside of a house wall with the drywall cut away in a large ragged opening. Behind the wall is a dense tangle of every kind of wiring from many decades, all intermixed: old cloth-covered wires, copper and aluminum cables, telephone wire, coaxial cable, ribbon cable and data cables, spliced and twisted together in knots between the wooden studs, with mismatched junction boxes. One electrician in plain work clothes, seen from behind, stands before the opening holding a flashlight and a pair of cutters, and beside them on the floor lies one neat new coil of a single standard cable. Muted Alberta cream palette, deep navy line work, rust accents on the tangled wires, archival print quality. Wide aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "cover"
+      },
+      "bid": "n61"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le plus grand défi n’est donc pas de savoir si l’IA peut construire la chose. Le défi, c’est de déterminer jusqu’où nous pouvons remettre en cause nos présupposés sur la façon dont le gouvernement doit interagir, tout en maintenant le fonctionnement quotidien du gouvernement. C’est le problème dans lequel les organisations se sont enfermées. Il s’agit en partie du problème de la compression décrit dans [Compression 2.0](/paper/cmp2x) (livre blanc 29).",
+      "author_verbatim": true,
+      "bid": "n62"
+    },
+    {
+      "type": "paragraph",
+      "text": "D’une certaine façon, il faut presque rebâtir un gouvernement neuf, à partir de zéro, à côté de l’ancien. C’est un peu comme dans le roman Old Man’s War de John Scalzi, où, pour créer une nouvelle génération de super-soldats, on transplante la conscience de personnes âgées dans un corps entièrement neuf. À toutes fins pratiques, c’est bien elles. Mais en réalité, ce n’est aucunement elles : c’est un corps tout neuf, un jeune super-soldat en pleine forme. Nous devons trouver comment faire la même chose ici. Nous ne pouvons pas ramener ce patient à l’âge de 20 ans un organe et une chirurgie à la fois. Il faut transférer la conscience et laisser l’ancien corps derrière.",
+      "author_verbatim": true,
+      "bid": "n63"
+    },
+    {
+      "type": "paragraph",
+      "text": "C’est un véritable saut en avant. Les pays qui se démarquent par leur transformation numérique sont tous des pays qui se sont démarrés au cours des 50 ou 60 dernières années à partir de pratiquement rien : l’Estonie après la période soviétique, les Émirats arabes unis depuis la fondation du pays et Singapour depuis sa fondation. La vitesse à laquelle une organisation peut se délester de l’ancienne manière de faire, ou s’en détacher, sera l’indicateur de la cadence qu’elle peut atteindre.",
+      "author_verbatim": true,
+      "bid": "n64"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quatre fonctionnalités par jour suppose aussi que des personnes suffisamment au fait de chaque fonctionnalité soient disponibles pour l’approuver une fois terminée. Il existe une autre façon de travailler. Si nous nous entendons sur les protocoles juridiques, les normes réglementaires et les autres normes à respecter, qu’il s’agisse d’accessibilité, de sécurité ou de légalité — ce sont précisément les critères sur lesquels les personnes se fonderaient pour donner leur accord —, alors on peut soutenir qu’il n’est pas nécessaire que des personnes fassent cette vérification. Si les personnes ne faisaient que mesurer la fonctionnalité au regard du recueil de règles, et que l’IA est capable de mesurer la fonctionnalité au regard du recueil de règles, alors les personnes passent à un niveau d’abstraction supérieur. Elles autorisent la méthodologie par laquelle une personne raisonnable approuverait le système, et cela devient leur principal moyen d’approbation. Cette approche remplace un flux de tests utilisateurs fonctionnalité par fonctionnalité, consistant à cliquer sur des boutons dans des navigateurs, ce qui constitue sans doute l’utilisation du temps la moins optimisée pour des spécialistes du domaine.",
+      "author_verbatim": true,
+      "bid": "n65"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous commençons à envisager cette approche comme un moyen de gérer ces projets de plus grande envergure, et la refonte d’un grand système hérité commence à en poser les bases. Nous n’avons aucunement résolu ce problème. Il s’agit de l’un des derniers défis d’ingénierie à relever avant qu’une optimisation à grande échelle de ce type soit réalisable.",
+      "author_verbatim": true,
+      "bid": "n66"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les éléments de travail de cette refonte ne sont pas encore acceptés. D’autres systèmes bâtis avec des agents sont en production, notamment [Atlas et le destin numérique](/paper/at1as) (livre blanc 38), [ABC : les machines simples de l’intelligence](/paper/abc5m) (livre blanc 32) et le service MVAI décrit dans [La mise en récit à l’ère de l’IA](/paper/mv2ai) (livre blanc 37).",
+      "bid": "n67"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Budgets et licences",
+      "bid": "n68"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous utilisons déjà cette méthodologie pour orienter la budgétisation future. Nous nous en servons pour éclairer l’établissement des coûts en cours d’exercice et pour modéliser notre allocation maximale actuelle : combien pouvons-nous accomplir de plus à moindre coût? Au lieu de parler d’économies de coûts, nous parlons d’optimisation des coûts et de maximisation de la cadence. Le coût en capital de la construction d’un système se déplace, et de nouvelles mesures sont nécessaires pour suivre la dépense en jetons et les autres coûts d’infrastructure connexes qui seraient autrement comptabilisés en charges d’exploitation. Il y a du travail à faire à ce chapitre.",
+      "author_verbatim": true,
+      "bid": "n69"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le point de référence de la refonte d’un grand système hérité, avec ses 42 millions de dollars sur 2,5 ans, fait l’objet d’une leçon de l’Académie de l’IA de l’Alberta intitulée « Estimer le coût en jetons par fonctionnalité ».",
+      "bid": "n70"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il ne s’agit pas simplement de remplacer le temps et les matériaux fournis par des partenaires fournisseurs. Bon nombre de ces systèmes hérités reposent sur un assemblage de licences héritées. De petites composantes se sont retrouvées au cœur des opérations gouvernementales et se sont intégrées à bon nombre de nos applications héritées, d’une manière qui rend impossible notre sortie de ces contrats. Nous devenons dépendants d’un fournisseur unique. Nous devenons redevables envers ces entreprises, et elles s’enracinent dans nos opérations, ce qui n’est pas toujours la meilleure relation pour l’une ou l’autre des parties.",
+      "author_verbatim": true,
+      "bid": "n71"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ces entreprises sont passées à autre chose et ont bâti des produits plus novateurs, mais la nature héritée de nos systèmes nous oblige à continuer d’utiliser l’ancien produit, et les oblige à continuer de soutenir un produit qu’elles ne veulent plus prendre en charge. C’est en partie ce qui fait grimper les coûts. Nous ne pouvons pas migrer vers les produits les plus récents et les mieux optimisés, et elles doivent maintenir plusieurs suites en parallèle, ce qui représente aussi un facteur de coût pour elles, même si l’on peut soutenir que l’application de l’IA devrait réduire cela avec le temps.",
+      "author_verbatim": true,
+      "bid": "n72"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette méthodologie ouvre une brèche dans ce poste de coût. La plupart de ces produits effectuent une forme de transformation de données en arrière-plan, ou constituent une sorte de tableau de bord superposé. Une bonne partie de cela se remplace aisément par du code open source développé par l’IA, puis partagé largement avec une communauté plus vaste, y compris la communauté des fournisseurs lorsque le code est codéveloppé avec nous. Tout notre code est, par politique, sous licence MIT.",
+      "author_verbatim": true,
+      "bid": "n73"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cyber 2.0 décrit la Politique sur le code open source.",
+      "bid": "n74"
+    },
+    {
+      "type": "paragraph",
+      "text": "Certains de ces produits coûtent entre 100 000 et 1 million de dollars par année en licences et sont en place depuis des décennies. L’IA est tout à fait capable de moderniser et de remplacer la fonctionnalité de ces produits par un remplacement prêt à l’emploi. Cela fait partie de ce que nous devons faire pour nous moderniser et nous affranchir de cette dette technique.",
+      "author_verbatim": true,
+      "bid": "n75"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Analyse du Conseil du Trésor",
+      "bid": "n76"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous obtiendrons l’approbation de la méthodologie, bâtirons les nouvelles mesures pour la dépense en jetons et les coûts d’infrastructure, et ajusterons le montant de 3 000 $ par fonctionnalité s’il s’avère trop faible dans l’ensemble.",
+      "author_verbatim": true,
+      "bid": "n77"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous soutenons qu’il est impossible de satisfaire aux exigences du Conseil du Trésor en matière de diligence raisonnable financière si vous ne mesurez pas efficacement l’écart pour vous et vos équipes, et si vous ne commencez pas à utiliser en production des outils comme le garage d’IA et l’usine d’IA.",
+      "author_verbatim": true,
+      "bid": "n78"
+    },
+    {
+      "type": "paragraph",
+      "text": "[L’usine d’IA : orchestration et observation (Nexus)](/paper/uwpxr) (livre blanc 9) décrit la mise en production au moyen de l’usine d’IA.",
+      "bid": "n79"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous recommandons fortement à tout autre gouvernement d’agir de façon responsable sur le plan financier. Nous recommandons que les conseils du Trésor partout au Canada exigent le type d’analyse que nous décrivons. Ils devraient appuyer les projets qui ont fait une diligence raisonnable suffisante en amont pour trouver ces économies d’exploitation et d’immobilisations, et qui en fournissent les preuves dans le corps de leur soumission.",
+      "author_verbatim": true,
+      "bid": "n80"
+    },
+    {
+      "type": "table",
+      "title": "Documents connexes",
+      "columns": [
+        "Document",
+        "Pourquoi il est pertinent"
+      ],
+      "rows": [
+        [
+          "[Git Insights](/paper/bbkac) (livre blanc 3)",
+          "Comment nous avons analysé les dépôts et ce que nous y avons observé"
+        ],
+        [
+          "[L’usine d’IA : orchestration et observation (Nexus)](/paper/uwpxr) (livre blanc 9)",
+          "La mise en production au moyen de l’usine d’IA"
+        ],
+        [
+          "[Le maximaliste](/paper/jslrf) (livre blanc 23)",
+          "L’estimation initiale du coût par fonctionnalité et le coût en temps des activités manuelles"
+        ],
+        [
+          "[Le garage d’IA 2.0](/paper/gr4ge) (livre blanc 28)",
+          "Rebâtir la vérité terrain"
+        ],
+        [
+          "[Compression 2.0](/paper/cmp2x) (livre blanc 29)",
+          "Le problème de la compression"
+        ],
+        [
+          "[Les applications autoréparatrices et l’avenir du maintien en service](/paper/sh3al) (livre blanc 33)",
+          "L’IA prend en charge le maintien en service après une refonte"
+        ]
+      ],
+      "bid": "n81"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "costing",
+        "sustainment",
+        "technical-debt",
+        "tokens",
+        "budget"
+      ],
+      "bid": "n82"
+    },
+    {
+      "type": "related",
+      "bid": "n83"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "bbkac",
+    "uwpxr",
+    "jslrf",
+    "gr4ge",
+    "cmp2x",
+    "sh3al"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "num_override": "35",
+    "written_by": "Ministry of Technology and Innovation",
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "1739132532",
+  "audio": {
+    "src": "public/audio/fr/cst4d.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/fr/cst4d-seg/title.mp3",
+        "dur": 4,
+        "hash": "e830a14b241c",
+        "chars": 49
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/fr/cst4d-seg/subtitle.mp3",
+        "dur": 12,
+        "hash": "fc76cdaf257b",
+        "chars": 232
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/fr/cst4d-seg/abstract.mp3",
+        "dur": 36,
+        "hash": "fa913044c4a3",
+        "chars": 670
+      },
+      {
+        "seg": "n1",
+        "src": "public/audio/fr/cst4d-seg/n1.mp3",
+        "dur": 1,
+        "hash": "993afc78a370",
+        "chars": 7
+      },
+      {
+        "seg": "n2",
+        "src": "public/audio/fr/cst4d-seg/n2.mp3",
+        "dur": 25,
+        "hash": "6ba96c72d8bd",
+        "chars": 458
+      },
+      {
+        "seg": "n3",
+        "src": "public/audio/fr/cst4d-seg/n3.mp3",
+        "dur": 19,
+        "hash": "a292a5bf551d",
+        "chars": 355
+      },
+      {
+        "seg": "n4",
+        "src": "public/audio/fr/cst4d-seg/n4.mp3",
+        "dur": 38,
+        "hash": "906ece74c0fd",
+        "chars": 632
+      },
+      {
+        "seg": "n5",
+        "src": "public/audio/fr/cst4d-seg/n5.mp3",
+        "dur": 23,
+        "hash": "5e4d4feaba27",
+        "chars": 414
+      },
+      {
+        "seg": "n6",
+        "src": "public/audio/fr/cst4d-seg/n6.mp3",
+        "dur": 7,
+        "hash": "4610ecb67d81",
+        "chars": 125
+      },
+      {
+        "seg": "n8",
+        "src": "public/audio/fr/cst4d-seg/n8.mp3",
+        "dur": 2,
+        "hash": "7580f7b22934",
+        "chars": 36
+      },
+      {
+        "seg": "n9",
+        "src": "public/audio/fr/cst4d-seg/n9.mp3",
+        "dur": 30,
+        "hash": "63c4174adc50",
+        "chars": 516
+      },
+      {
+        "seg": "n10",
+        "src": "public/audio/fr/cst4d-seg/n10.mp3",
+        "dur": 22,
+        "hash": "069f7a9fd96c",
+        "chars": 408
+      },
+      {
+        "seg": "n11",
+        "src": "public/audio/fr/cst4d-seg/n11.mp3",
+        "dur": 49,
+        "hash": "a8f2045038d0",
+        "chars": 883
+      },
+      {
+        "seg": "n12",
+        "src": "public/audio/fr/cst4d-seg/n12.mp3",
+        "dur": 30,
+        "hash": "7e5ff9e20c2d",
+        "chars": 617
+      },
+      {
+        "seg": "n13",
+        "src": "public/audio/fr/cst4d-seg/n13.mp3",
+        "dur": 23,
+        "hash": "95bc01a90001",
+        "chars": 424
+      },
+      {
+        "seg": "n14",
+        "src": "public/audio/fr/cst4d-seg/n14.mp3",
+        "dur": 48,
+        "hash": "c3fdf25c18e3",
+        "chars": 914
+      },
+      {
+        "seg": "n15",
+        "src": "public/audio/fr/cst4d-seg/n15.mp3",
+        "dur": 32,
+        "hash": "47d090d68695",
+        "chars": 592
+      },
+      {
+        "seg": "n16",
+        "src": "public/audio/fr/cst4d-seg/n16.mp3",
+        "dur": 18,
+        "hash": "bfd7f91e5f47",
+        "chars": 286
+      },
+      {
+        "seg": "n17",
+        "src": "public/audio/fr/cst4d-seg/n17.mp3",
+        "dur": 19,
+        "hash": "0b06746778fa",
+        "chars": 341
+      },
+      {
+        "seg": "n18",
+        "src": "public/audio/fr/cst4d-seg/n18.mp3",
+        "dur": 2,
+        "hash": "2c1cd7426943",
+        "chars": 24
+      },
+      {
+        "seg": "n19",
+        "src": "public/audio/fr/cst4d-seg/n19.mp3",
+        "dur": 24,
+        "hash": "80bb63ea14df",
+        "chars": 445
+      },
+      {
+        "seg": "n20",
+        "src": "public/audio/fr/cst4d-seg/n20.mp3",
+        "dur": 27,
+        "hash": "58e4bdb16d71",
+        "chars": 460
+      },
+      {
+        "seg": "n21",
+        "src": "public/audio/fr/cst4d-seg/n21.mp3",
+        "dur": 35,
+        "hash": "fd958fd30b84",
+        "chars": 662
+      },
+      {
+        "seg": "n22",
+        "src": "public/audio/fr/cst4d-seg/n22.mp3",
+        "dur": 8,
+        "hash": "ef4838059042",
+        "chars": 136
+      },
+      {
+        "seg": "n23",
+        "src": "public/audio/fr/cst4d-seg/n23.mp3",
+        "dur": 35,
+        "hash": "5fe154f84f52",
+        "chars": 623
+      },
+      {
+        "seg": "n24",
+        "src": "public/audio/fr/cst4d-seg/n24.mp3",
+        "dur": 43,
+        "hash": "5c655e2ee587",
+        "chars": 709
+      },
+      {
+        "seg": "n25",
+        "src": "public/audio/fr/cst4d-seg/n25.mp3",
+        "dur": 13,
+        "hash": "af5b9a5e717a",
+        "chars": 200
+      },
+      {
+        "seg": "n27",
+        "src": "public/audio/fr/cst4d-seg/n27.mp3",
+        "dur": 44,
+        "hash": "869938efb0ed",
+        "chars": 758
+      },
+      {
+        "seg": "n28",
+        "src": "public/audio/fr/cst4d-seg/n28.mp3",
+        "dur": 30,
+        "hash": "49af0d41e7af",
+        "chars": 525
+      },
+      {
+        "seg": "n29",
+        "src": "public/audio/fr/cst4d-seg/n29.mp3",
+        "dur": 37,
+        "hash": "cd94a32ba1fb",
+        "chars": 636
+      },
+      {
+        "seg": "n30",
+        "src": "public/audio/fr/cst4d-seg/n30.mp3",
+        "dur": 42,
+        "hash": "5899d9a0e417",
+        "chars": 717
+      },
+      {
+        "seg": "n31",
+        "src": "public/audio/fr/cst4d-seg/n31.mp3",
+        "dur": 17,
+        "hash": "937a12536ef1",
+        "chars": 343
+      },
+      {
+        "seg": "n32",
+        "src": "public/audio/fr/cst4d-seg/n32.mp3",
+        "dur": 20,
+        "hash": "14cf3ca79db2",
+        "chars": 386
+      },
+      {
+        "seg": "n33",
+        "src": "public/audio/fr/cst4d-seg/n33.mp3",
+        "dur": 8,
+        "hash": "4f85057bb1fd",
+        "chars": 97
+      },
+      {
+        "seg": "n36",
+        "src": "public/audio/fr/cst4d-seg/n36.mp3",
+        "dur": 36,
+        "hash": "d098f364247a",
+        "chars": 639
+      },
+      {
+        "seg": "n37",
+        "src": "public/audio/fr/cst4d-seg/n37.mp3",
+        "dur": 20,
+        "hash": "17196fddcc01",
+        "chars": 354
+      },
+      {
+        "seg": "n38",
+        "src": "public/audio/fr/cst4d-seg/n38.mp3",
+        "dur": 2,
+        "hash": "9e3a6ac5d33e",
+        "chars": 24
+      },
+      {
+        "seg": "n39",
+        "src": "public/audio/fr/cst4d-seg/n39.mp3",
+        "dur": 27,
+        "hash": "72dbfc45bbd6",
+        "chars": 502
+      },
+      {
+        "seg": "n40",
+        "src": "public/audio/fr/cst4d-seg/n40.mp3",
+        "dur": 24,
+        "hash": "b289855f9bb3",
+        "chars": 462
+      },
+      {
+        "seg": "n41",
+        "src": "public/audio/fr/cst4d-seg/n41.mp3",
+        "dur": 30,
+        "hash": "cd81e8af12cb",
+        "chars": 544
+      },
+      {
+        "seg": "n42",
+        "src": "public/audio/fr/cst4d-seg/n42.mp3",
+        "dur": 10,
+        "hash": "e8415bd92597",
+        "chars": 179
+      },
+      {
+        "seg": "n45",
+        "src": "public/audio/fr/cst4d-seg/n45.mp3",
+        "dur": 2,
+        "hash": "11d219c84064",
+        "chars": 20
+      },
+      {
+        "seg": "n46",
+        "src": "public/audio/fr/cst4d-seg/n46.mp3",
+        "dur": 28,
+        "hash": "54e0b4e8e0b9",
+        "chars": 501
+      },
+      {
+        "seg": "n47",
+        "src": "public/audio/fr/cst4d-seg/n47.mp3",
+        "dur": 16,
+        "hash": "df27308761f8",
+        "chars": 291
+      },
+      {
+        "seg": "n49",
+        "src": "public/audio/fr/cst4d-seg/n49.mp3",
+        "dur": 20,
+        "hash": "fc750e29ad89",
+        "chars": 386
+      },
+      {
+        "seg": "n50",
+        "src": "public/audio/fr/cst4d-seg/n50.mp3",
+        "dur": 21,
+        "hash": "cc159e030a05",
+        "chars": 365
+      },
+      {
+        "seg": "n51",
+        "src": "public/audio/fr/cst4d-seg/n51.mp3",
+        "dur": 10,
+        "hash": "9d49637e0c52",
+        "chars": 189
+      },
+      {
+        "seg": "n52",
+        "src": "public/audio/fr/cst4d-seg/n52.mp3",
+        "dur": 2,
+        "hash": "77777886a22b",
+        "chars": 18
+      },
+      {
+        "seg": "n53",
+        "src": "public/audio/fr/cst4d-seg/n53.mp3",
+        "dur": 14,
+        "hash": "fa6a24984e80",
+        "chars": 261
+      },
+      {
+        "seg": "n54",
+        "src": "public/audio/fr/cst4d-seg/n54.mp3",
+        "dur": 20,
+        "hash": "b7f52e952d4e",
+        "chars": 370
+      },
+      {
+        "seg": "n55",
+        "src": "public/audio/fr/cst4d-seg/n55.mp3",
+        "dur": 7,
+        "hash": "d3078d194cad",
+        "chars": 202
+      },
+      {
+        "seg": "n56",
+        "src": "public/audio/fr/cst4d-seg/n56.mp3",
+        "dur": 35,
+        "hash": "dda19cbc2803",
+        "chars": 629
+      },
+      {
+        "seg": "n58",
+        "src": "public/audio/fr/cst4d-seg/n58.mp3",
+        "dur": 27,
+        "hash": "f659c80a6f91",
+        "chars": 482
+      },
+      {
+        "seg": "n59",
+        "src": "public/audio/fr/cst4d-seg/n59.mp3",
+        "dur": 48,
+        "hash": "8871506f36aa",
+        "chars": 850
+      },
+      {
+        "seg": "n60",
+        "src": "public/audio/fr/cst4d-seg/n60.mp3",
+        "dur": 31,
+        "hash": "efc838edd085",
+        "chars": 531
+      },
+      {
+        "seg": "n62",
+        "src": "public/audio/fr/cst4d-seg/n62.mp3",
+        "dur": 25,
+        "hash": "1f3c56f18236",
+        "chars": 455
+      },
+      {
+        "seg": "n63",
+        "src": "public/audio/fr/cst4d-seg/n63.mp3",
+        "dur": 38,
+        "hash": "8332bcabca1c",
+        "chars": 675
+      },
+      {
+        "seg": "n64",
+        "src": "public/audio/fr/cst4d-seg/n64.mp3",
+        "dur": 27,
+        "hash": "7f285278a54b",
+        "chars": 492
+      },
+      {
+        "seg": "n65",
+        "src": "public/audio/fr/cst4d-seg/n65.mp3",
+        "dur": 64,
+        "hash": "4502821eebf0",
+        "chars": 1220
+      },
+      {
+        "seg": "n66",
+        "src": "public/audio/fr/cst4d-seg/n66.mp3",
+        "dur": 19,
+        "hash": "4cd3c44a004a",
+        "chars": 350
+      },
+      {
+        "seg": "n67",
+        "src": "public/audio/fr/cst4d-seg/n67.mp3",
+        "dur": 22,
+        "hash": "d88db0f7ff8a",
+        "chars": 378
+      },
+      {
+        "seg": "n68",
+        "src": "public/audio/fr/cst4d-seg/n68.mp3",
+        "dur": 2,
+        "hash": "63602c8871d8",
+        "chars": 20
+      },
+      {
+        "seg": "n69",
+        "src": "public/audio/fr/cst4d-seg/n69.mp3",
+        "dur": 37,
+        "hash": "8799c98eb983",
+        "chars": 668
+      },
+      {
+        "seg": "n70",
+        "src": "public/audio/fr/cst4d-seg/n70.mp3",
+        "dur": 14,
+        "hash": "74cecbc89b4a",
+        "chars": 227
+      },
+      {
+        "seg": "n71",
+        "src": "public/audio/fr/cst4d-seg/n71.mp3",
+        "dur": 32,
+        "hash": "fbd8aee4023e",
+        "chars": 627
+      },
+      {
+        "seg": "n72",
+        "src": "public/audio/fr/cst4d-seg/n72.mp3",
+        "dur": 30,
+        "hash": "b9fbf696cee2",
+        "chars": 603
+      },
+      {
+        "seg": "n73",
+        "src": "public/audio/fr/cst4d-seg/n73.mp3",
+        "dur": 28,
+        "hash": "f60b59166453",
+        "chars": 490
+      },
+      {
+        "seg": "n74",
+        "src": "public/audio/fr/cst4d-seg/n74.mp3",
+        "dur": 4,
+        "hash": "1c42829eb76d",
+        "chars": 54
+      },
+      {
+        "seg": "n75",
+        "src": "public/audio/fr/cst4d-seg/n75.mp3",
+        "dur": 19,
+        "hash": "94f953075a6b",
+        "chars": 372
+      },
+      {
+        "seg": "n76",
+        "src": "public/audio/fr/cst4d-seg/n76.mp3",
+        "dur": 2,
+        "hash": "af2599bfcb5a",
+        "chars": 29
+      },
+      {
+        "seg": "n77",
+        "src": "public/audio/fr/cst4d-seg/n77.mp3",
+        "dur": 12,
+        "hash": "73a872530279",
+        "chars": 235
+      },
+      {
+        "seg": "n78",
+        "src": "public/audio/fr/cst4d-seg/n78.mp3",
+        "dur": 17,
+        "hash": "e1f8f239225a",
+        "chars": 303
+      },
+      {
+        "seg": "n79",
+        "src": "public/audio/fr/cst4d-seg/n79.mp3",
+        "dur": 9,
+        "hash": "d874d751287b",
+        "chars": 138
+      },
+      {
+        "seg": "n80",
+        "src": "public/audio/fr/cst4d-seg/n80.mp3",
+        "dur": 23,
+        "hash": "7e24880bbb3f",
+        "chars": 438
+      }
+    ],
+    "duration_sec": 1673
+  },
+  "reading_min": 28
+}

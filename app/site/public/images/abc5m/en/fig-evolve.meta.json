@@ -1,0 +1,128 @@
+{
+  "paper_id": "abc5m",
+  "locale": "en",
+  "slot": "fig-evolve",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/abc5m/en/fig-evolve.jpg",
+    "height": 640,
+    "lanes": [
+      {
+        "x": 30,
+        "y": 30,
+        "w": 750,
+        "h": 520,
+        "label": "EVOLVING FROM THE INSIDE"
+      },
+      {
+        "x": 820,
+        "y": 30,
+        "w": 750,
+        "h": 520,
+        "label": "EVOLVING FROM THE OUTSIDE"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "w1",
+        "x": 205,
+        "y": 110,
+        "w": 400,
+        "h": 130,
+        "title": "The workflow",
+        "lines": [
+          "reads its last run, modifies itself,",
+          "runs again and saves the results"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "db",
+        "x": 205,
+        "y": 380,
+        "w": 400,
+        "h": 120,
+        "title": "A database",
+        "lines": [
+          "successes, failures and feedback",
+          "kept for the next generation"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "ag",
+        "x": 995,
+        "y": 110,
+        "w": 400,
+        "h": 130,
+        "title": "An agent on the outside",
+        "lines": [
+          "observes each run and",
+          "selects the most beneficial traits"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "w2",
+        "x": 995,
+        "y": 380,
+        "w": 400,
+        "h": 120,
+        "title": "The workflow",
+        "lines": [
+          "its body is changed",
+          "between runs"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "db",
+        "to": "w1",
+        "fromSide": "t",
+        "toSide": "b",
+        "shift": -90,
+        "label": "reads",
+        "labelDx": -50,
+        "labelDy": 4
+      },
+      {
+        "from": "w1",
+        "to": "db",
+        "fromSide": "b",
+        "toSide": "t",
+        "shift": 90,
+        "label": "saves",
+        "labelDx": 50,
+        "labelDy": 4
+      },
+      {
+        "from": "w2",
+        "to": "ag",
+        "fromSide": "t",
+        "toSide": "b",
+        "shift": -90,
+        "label": "observes",
+        "labelDx": -62,
+        "labelDy": 4
+      },
+      {
+        "from": "ag",
+        "to": "w2",
+        "fromSide": "b",
+        "toSide": "t",
+        "shift": 90,
+        "label": "modifies, through\nthe MCP server",
+        "labelDx": 100,
+        "labelDy": -4,
+        "tone": "rust"
+      }
+    ],
+    "note": "ONE HUNDRED RUNS ARE ONE HUNDRED GENERATIONS."
+  },
+  "generated_at": "2026-11-30T22:37:47.118Z",
+  "bytes_jpg": 85328,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

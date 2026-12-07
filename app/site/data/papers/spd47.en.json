@@ -1,0 +1,1172 @@
+{
+  "id": "spd47",
+  "num": "25",
+  "sequence": "25 of 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "Hill Climbing and RSI",
+  "subtitle": "AI is imperfect, and every out-of-the-box implementation is weak. Hill climbing is how we measure its mistakes, build robust harnesses, and decide when good enough is good enough.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 21,
+  "status": "Published",
+  "tags": [
+    "hill-climbing",
+    "evaluation",
+    "quality",
+    "harness",
+    "contact-centre"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta is under no illusions that AI gets it right all the time. Every implementation of AI out of the box is a weak implementation, and we have run several thousand tests to model how imperfect AI is, where it makes mistakes and how those mistakes compare with the mistakes people make. We do not train models. We use hill climbing: the recursive refinement of the harness, the skills, the tools and the knowledge an agent works with, tested against a golden record until the output is consistent and matches or surpasses human workers in the same domain. This paper describes how we hill climb, what we learned about instructions and data, and the measurements from a contact centre agent that we compared with human agents.",
+  "hero_image": {
+    "src": "public/images/spd47/en/hero.jpg",
+    "alt": "A line of small climbers working up a steep hill in switchbacks, planting a marker flag at each ledge, with a measuring staff held against the slope and the summit lost in cloud.",
+    "image_prompt": "An editorial cover illustration of a steep hill seen from the side, its summit hidden in a band of cloud. A path of switchbacks climbs the slope. A small party of climbers works up the path; at each ledge they have planted a small marker flag, and the flags form a rising line. One climber at the front tests the next step with a pole. Beside the hill stands a tall surveyor's measuring staff marked in even divisions, with a second small figure reading the height against it. At the foot of the hill lies an open ledger. Prairie and foothills in the distance. Muted Alberta cream palette, deep navy line work, rust accents on the flags, archival print quality.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "spd47-tldr",
+    "title": "Hill Climbing and RSI",
+    "locale": "en",
+    "owner_id": "spd47",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Hill Climbing and RSI",
+        "visual": "image",
+        "caption": "Paper 25 · Hill Climbing and RSI",
+        "subcaption": "Measuring quality.",
+        "image": {
+          "src": "public/images/spd47/en/hero.jpg",
+          "alt": "A line of small climbers working up a steep hill in switchbacks, planting a marker flag at each ledge, with a measuring staff held against the slope and the summit lost in cloud.",
+          "image_prompt": "An editorial cover illustration of a steep hill seen from the side, its summit hidden in a band of cloud. A path of switchbacks climbs the slope. A small party of climbers works up the path; at each ledge they have planted a small marker flag, and the flags form a rising line. One climber at the front tests the next step with a pole. Beside the hill stands a tall surveyor's measuring staff marked in even divisions, with a second small figure reading the height against it. At the foot of the hill lies an open ledger. Prairie and foothills in the distance. Muted Alberta cream palette, deep navy line work, rust accents on the flags, archival print quality.",
+          "style_kind": "cover"
+        },
+        "text": "Hill Climbing and RSI. We are under no illusions in Alberta that AI gets it right all the time. Every implementation of AI out of the box is a weak implementation, and a poorly prompted AI is a poor companion indeed.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/en/spd47-tldr/01.mp3"
+      },
+      {
+        "id": "02",
+        "title": "We do not train models",
+        "visual": "compare",
+        "caption": "Two terms",
+        "visual_config": {
+          "left": {
+            "label": "Recursive self-improvement",
+            "body": "Models capable enough to research and develop the next generation of models. Conflated with model training."
+          },
+          "right": {
+            "label": "Hill climbing",
+            "body": "The recursive refinement of the harness, the skills, the tools and the knowledge, tested against a golden record."
+          }
+        },
+        "text": "We do not train models. Hill climbing is the recursive refinement of the harness, the skills, the tools and the knowledge, tested against a golden record, to produce a high quality output consistently over thousands of tries.",
+        "audio_file": "public/audio/en/spd47-tldr/02.mp3"
+      },
+      {
+        "id": "03",
+        "title": "Curate, do not cleanse",
+        "visual": "quote",
+        "visual_config": {
+          "text": "Your time is better spent being a curator of a library of data and building the card catalogue of reasoning and rationale.",
+          "cite": "Paper 25 · Hill Climbing and RSI"
+        },
+        "text": "You will never perfect your data, because perfect is contextual. Your time is better spent being a curator of a library of data and building the card catalogue of reasoning and rationale.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/en/spd47-tldr/03.mp3"
+      },
+      {
+        "id": "04",
+        "title": "Mistakes that cost little",
+        "visual": "list",
+        "caption": "What lowers the rate of mistakes",
+        "visual_config": {
+          "items": [
+            {
+              "label": "A detailed prompt",
+              "desc": "Context, subject matter, sources, pitfalls and formats."
+            },
+            {
+              "label": "A sandbox with logical tools",
+              "desc": "Queries, scripts and logic-based tests."
+            },
+            {
+              "label": "A template and a harness",
+              "desc": "Mistakes are measured and captured rapidly."
+            }
+          ]
+        },
+        "text": "A detailed prompt eliminates most of the egregious mistakes. An agent in a sandbox can apply logical tools, queries, scripts and tests. Templates allow mistakes to be measured and captured rapidly, so the mistake and the rework are not a significant additional cost.",
+        "audio_file": "public/audio/en/spd47-tldr/04.mp3"
+      },
+      {
+        "id": "05",
+        "title": "AI agent and staff, same calls",
+        "visual": "compare",
+        "caption": "Contact centre case",
+        "visual_config": {
+          "left": {
+            "label": "AI agent",
+            "body": "Correct information on 95.5% of calls."
+          },
+          "right": {
+            "label": "Staff",
+            "body": "Correct information on 83.6% of the same calls."
+          }
+        },
+        "text": "In a contact centre exercise we compared an AI agent with human agents on the same calls. The AI agent gave correct information on 95.5% of calls, and staff on 83.6%. The mistakes were different in nature.",
+        "audio_file": "public/audio/en/spd47-tldr/05.mp3"
+      },
+      {
+        "id": "06",
+        "title": "The missing yardstick",
+        "visual": "quote",
+        "visual_config": {
+          "text": "The biggest gap is a lack of human benchmarking. Because of that, we have no yardstick of acceptability for AI.",
+          "cite": "Paper 25 · Hill Climbing and RSI"
+        },
+        "text": "No AI tool should be considered unless it goes through a robust hill-climbing exercise. The biggest gap is a lack of human benchmarking. Because of that, we have no yardstick of acceptability for AI.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/en/spd47-tldr/06.mp3"
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "Imperfect AI"
+    },
+    {
+      "n": "03",
+      "title": "Ambiguous Instructions"
+    },
+    {
+      "n": "04",
+      "title": "Perfect Data"
+    },
+    {
+      "n": "05",
+      "title": "Prompting and Sandboxes"
+    },
+    {
+      "n": "06",
+      "title": "Error Severity and Rework"
+    },
+    {
+      "n": "07",
+      "title": "Contact Centre Case"
+    },
+    {
+      "n": "08",
+      "title": "Good Enough"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "text": "As we start to apply these tools, we are under no illusions in Alberta that AI gets it right all the time. AI is imperfect, and we have been doing a tremendous amount of work to model out exactly how imperfect it is, what makes it so, where AI makes mistakes, how you catch and overcome them, and how AI compares to humans.",
+      "author_verbatim": true,
+      "bid": "b2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every implementation of AI out of the box is a weak implementation. If you take an AI model and apply it to a simple task with a simple prompt, you will get mistakes as much as one fifth of the time. In our test of three enterprise AI tools, short and weak prompts gave an answer with an error in 20 of 96 runs, which is 20.8%, on the same tasks in Claude Code and Copilot Chat.",
+      "bid": "b3",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T23:20:51.423Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "We do not train models, so we do not use the term recursive self-improvement. We use the term hill climbing: an agent writes tests, evaluates other agents against a golden record, and we refine the harness, the skills, the tools and the knowledge until the output is consistently high quality over thousands of tries.",
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Effective prompting, a sandbox with logical tools, and deterministic tools such as retrieval over properly indexed data each lower the rate of mistakes. In a contact centre exercise, the AI agent gave correct information on 95.5% of calls against 83.6% for human agents on the same calls.",
+      "bid": "b5",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T23:21:02.921Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest gap we see in governments is a lack of human benchmarking. Without a measure of how people perform, there is no yardstick of acceptability for AI.",
+      "bid": "b6"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Imperfect AI",
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "What we found is that every implementation of AI, out of the box, is a weak implementation. If you simply take an AI model and apply it towards a simple task with a simple prompt, you will get mistakes as much as one fifth of the time. We have all of the evidence to prove that. We have run several thousand tests now, from voice models through to financial analysis, language, agent orchestration, tool calling and decisions, and a poorly prompted AI is a poor companion indeed. So, we needed to develop strategies of measuring and refining the output of AI, so that it achieves the kind of quality that we are seeking.",
+      "author_verbatim": true,
+      "bid": "b9",
+      "edit_count": 3,
+      "last_edited": "2026-12-05T23:23:38.212Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "In order to do that, we have had to take on a process of building our agents to undertake recursive self-improvement. That term is typically used for models which, when trained, are capable enough to research and develop the next generation of models. In our case, in government, we are not training models. We don't have the compute capacity to do this, nor do we feel that it is a good use of government time and money, because it takes billions of dollars of computers to train a model. Yes, we have done fine-tuning, and we have done some exploration in this space, but we use primarily open and frontier models. For most of the work here, we continue to use Anthropic's Claude, Gemini, and others as the basis.",
+      "author_verbatim": true,
+      "bid": "b15",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T23:24:42.139Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "That gets us to hill climbing: the recursive refinement of the actual harness, the skills and the tools, as well as the associated knowledge, to produce a high quality output consistently over thousands of tries and various scenarios. Instead of recursive self-improvement, which is the correct term but is conflated with actual model training, we are using the term hill climbing. An agent like Claude Code, in an environment, can create tests and evaluate other agents, and identify within these tests the level of performance and the quality of the answers, through having a golden record and evaluating AI against that record.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 25.1",
+      "title": "One round of hill climbing",
+      "caption": "The loop we repeat until the output stops improving. A change is kept only when the measure improves.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Build a golden record",
+            "desc": "A set of questions or tasks with answers that people accept as correct."
+          },
+          {
+            "title": "Run the agent",
+            "desc": "The agent under test works through the set in its harness, with its skills, tools and knowledge."
+          },
+          {
+            "title": "Grade against the record",
+            "desc": "A second agent, such as Claude Code, grades each answer and records the level of performance."
+          },
+          {
+            "title": "Change one thing",
+            "desc": "We refine the harness, a skill, a tool or the knowledge."
+          },
+          {
+            "title": "Run again and compare",
+            "desc": "We keep the change if the measure improved, and discard it if it did not."
+          }
+        ]
+      },
+      "bid": "b17"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 25.2",
+      "title": "The climb",
+      "caption": "Each round ends with a measurement against the golden record. A change that raises the measure is kept and becomes the new footing. A change that does not is discarded.",
+      "image": {
+        "src": "public/images/spd47/en/fig-25-2.jpg",
+        "alt": "A diagram of a hill drawn as a rising staircase of ledges. A loop of five labelled stations circles the foot of the hill: GOLDEN RECORD, RUN THE AGENT, GRADE, CHANGE ONE THING, COMPARE. From COMPARE an arrow labelled KEEP climbs to the next ledge and an arrow labelled DISCARD returns to the loop.",
+        "image_prompt": "A diagram in two parts. On the left, a closed loop of exactly five oval stations joined clockwise by curved arrows, labelled in order \"GOLDEN RECORD\", \"RUN THE AGENT\", \"GRADE\", \"CHANGE ONE THING\", \"COMPARE\", with the arrow from \"COMPARE\" returning to \"RUN THE AGENT\". On the right, a hill drawn in profile as a rising staircase of five ledges, with a small flag on each ledge. Exactly two extra arrows leave the station labelled \"COMPARE\" and no other station: one arrow labelled \"KEEP\" runs from \"COMPARE\" up to the lowest ledge of the hill; the other, labelled \"DISCARD\", is a short arrow from \"COMPARE\" that loops back to \"CHANGE ONE THING\". No arrow leaves \"GRADE\" except the one to \"CHANGE ONE THING\". The only words in the image are: GOLDEN RECORD, RUN THE AGENT, GRADE, CHANGE ONE THING, COMPARE, KEEP, DISCARD.",
+        "style_kind": "diagram"
+      },
+      "bid": "b83"
+    },
+    {
+      "type": "paragraph",
+      "text": "Since the release of Volume One, a large amount of our fixation, through the Maximalist program and through the AI Factory and the AI Garage and many of the other things we will check in on in the subsequent papers, has been around hill climbing certain problems: cybersecurity, to reliably purge vulnerabilities from code without breaking the code; developing outputs that are accurate across a range of deep analysis; and developing solutions that are aligned to government standards from the get-go.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "table",
+      "title": "Hill climbs since Volume One",
+      "columns": [
+        "Problem",
+        "What we measured"
+      ],
+      "rows": [
+        [
+          "Cybersecurity (AI Garage)",
+          "About 2,278 vulnerabilities closed and merged, with no red build merged. In a 100-repository evaluation, 77 repositories drove their critical and high advisories to zero with the fixes verified, and the run added 160 rules to the rulebook of mistakes never to repeat."
+        ],
+        [
+          "Deep analysis (Prototype Lab)",
+          "The privacy impact assessment writer went from 8 of 39 (21%) on its first held-out test to 716 of 747 (95.9%) on a sealed interview set."
+        ],
+        [
+          "Assured answers (Prototype Lab)",
+          "After the AI Assurance Standard was adopted on September 26, 2026: 327 golden cases, 0 wrong and 0 failed."
+        ],
+        [
+          "Government standards (application template)",
+          "Across 46 trial builds in 15 rounds, the minutes each round lost to template bugs fell from 38 in round 1 to 0 in rounds 9, 10, 14 and 15."
+        ]
+      ],
+      "caption": "Each row is one hill-climbing exercise with its own test set. Compare results within a row, not across rows.",
+      "source": "AI Garage after-action reports; Prototype Lab evaluation records; application template refinement record, October 2026.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hill climbing becomes this recursive self-improvement of the test harness and the data set, as well as the code, to achieve and surpass the quality of human workers in the same domain, and to reach as close to perfection as possible within the confines of the model and the harness and the task that is given, and the data available to represent ground truth.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Ambiguous Instructions",
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest gap is often the way that we give the AI the problem. Human language is an illogical and often confounding way of communicating a concept. We don't speak in mathematics. We don't speak in pure logic symbols. We speak in inexact language, and as a result there is ambiguity in how we task the AI, then there is ambiguity in how it interprets the task, and then that same ambiguity in language translates into the model's own weights as well.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "So we are dealing with a system where there is a lot of play in the tightness of the concepts. This is the fundamental problem: language itself lacks the measured fidelity of a rules-based system, and requires context to ground the user's intent within a set of precepts. Frankly, most people are not well enough equipped to set that argument forward, and the AI does a lot of heavy lifting to fill in the blanks and make inference around what that person was in fact referring to. In there seep a lot of mistakes.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Compression Problem](/paper/eujjc) (Paper 15) introduced the term hydration: a small amount of information, such as a vision statement, is expanded and contextualized until it is relevant to each contributor. When an AI hydrates a short requirement into a full plan, the AI must infer details that were never specified. Overhydration is where those inferences go beyond the original intent, and where AI slop and inconsistencies enter the implementation.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Getting to a golden rule set is actually quite challenging.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Perfect Data",
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "People do talk about getting your data right. We think this is a mistake most governments make around the adoption of AI. They are seeking a perfect cleansing of their data, to the point where they feel they can unleash AI and get that quality answer every time. We believe that is impossible, because perfect is contextual. There is no single way to structure and format your information for one task that will be at all applicable or appropriate for the next task.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is better to invest in the mapping of your data, however imprecise, and then allow AI to gather it and undertake a hill-climbing exercise where humans, instead of cleaning the data, are developing measurements around what a good response looks like, and then using AI to recursively curate and cleanse the information down to a set of core precepts and principles that the human can approve and that are grounded. Think of it as the highest level of a knowledge graph: the highest-level nodes are the domain of the person, and the AI can then link those things together.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "You will never perfect your data. The best you can do is hope to catalogue it and to use it contextually, and to add, let's call them shims for lack of a better word: little patches to the data, little pieces of context that will enable the user or the agent to better understand where and when you would use one piece of data or one formula over another. Without that context it is easy for AIs to draw false inference. It is not at all fair, if one chooses to use that word for AI, to expect it to know on first principles everything about that piece of data without that context.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "pullquote",
+      "text": "Your time is better spent being a curator of a library of data and building the card catalogue of reasoning and rationale, rather than attempting to perfectly cleanse your data for all use cases, because it is impossible.",
+      "cite": "Paper 25 · Hill Climbing and RSI",
+      "author_verbatim": true,
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Shape of Data](/paper/wq3kd) (Paper 21) describes the pipeline that turns ordinary documents into structured, searchable and auditable knowledge, and makes the point that human experts must curate the content. The curator of a library builds on that point.",
+      "bid": "b31"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Prompting and Sandboxes",
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prompting principles that we introduced in the Alberta AI Academy really matter. A detailed prompt, where you lay down all of your expectations and drive the reader, in this case an AI, to understand your context, your subject matter, your sources, your pitfalls and your formats, all of those things that we train through Level One, really does apply. We have the measurements that demonstrate that this eliminates most of the egregious mistakes from an AI, and that most models are in fact quite good.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The AI Academy: Investing in People](/paper/dt725) (Paper 13) describes Level One, which teaches prompting and the habit of verifying AI output. Our tests for the Academy measured the effect of a detailed prompt. On eight tasks asked both ways, errors fell from 37 in 207 runs with a short prompt to 12 in 145 runs with a detailed prompt, and on one task the share of fully correct answers rose from 45% to 97.5%.",
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "But not all models are the same, and not all platforms are the same. You really do need to get to know your tools.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "We gave the same tasks, with the same files and the same prompts, to three products, and checked each answer against the files. Of 354 first answers, 313 were correct or had a minor departure: 93 of 99 in Microsoft 365 Copilot, 99 of 116 in Google Gemini and 121 of 139 in Claude Code.",
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "The best implementation is an agent working inside of a sandbox environment, where it can apply logical tools, queries, scripts and logic-based tests to build confidence in what it is doing. That is the unlock that people using Claude Code have over people using desktop and browser-based tools like Copilot and Gemini Enterprise, where those tools lack the ability to provision the kind of rules-based system, like a database, or a mathematical library, or a set of logical evals, to allow an AI to do high quality work.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same test gives a measurement. On the tasks that ask for a sum, an average or a variance, Claude Code, which can write and run code, gave no wrong figure in 54 first answers. Copilot gave a wrong figure in 1 of 40 first answers and Gemini in 6 of 44. On one task, a line that tells the tool to write and run code to check its answer took fully correct answers from 97.5% to 100%. The test compares products, so the result includes the difference between the products as well as the effect of the sandbox.",
+      "bid": "b39"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Error Severity and Rework",
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "In terms of severity, from a coding perspective we haven't been able to get below AI making mistakes about 10% of the time. What we have been able to do is provide templates that allow those mistakes to be measured and captured rapidly, and we have been able to collapse down the time wasted from 40 or 50% down to 5 to 10%.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "That means that even though it does make mistakes, it has the methodology to identify those mistakes through tests, and the severity of the mistakes, because it is following a harness, is minimized to the point where the mistake and the rework are in fact not a significant additional penalty and cost. That has been where the latest models have really flourished.",
+      "author_verbatim": true,
+      "bid": "b42"
+    },
+    {
+      "type": "table",
+      "title": "Two templates, 28 rounds, 88 builds",
+      "columns": [
+        "Measure",
+        "Heavier template",
+        "Lightweight template"
+      ],
+      "rows": [
+        [
+          "Rounds, builds and releases",
+          "13 rounds, 42 builds, 16 releases",
+          "15 rounds, 46 trials, 18 releases"
+        ],
+        [
+          "Build time lost to the template itself",
+          "From 26% to 10.3%, against a target of 10%",
+          "From about 46% in round 1 to 2.5% and 7.6% in rounds 14 and 15"
+        ],
+        [
+          "The builder's own mistakes",
+          "About 3% to 5% of build time at the end",
+          "About 10 minutes a build, 20% to 25% of a build"
+        ],
+        [
+          "All rework",
+          "From 45% to 16.5% of build time",
+          "23% to 37% of build time in the last two rounds"
+        ],
+        [
+          "Mistakes caught by the template's checks",
+          "49% caught by the two fastest tiers of checks, against a target of 80%",
+          "All of the builders' own rework caught by the checks within minutes"
+        ]
+      ],
+      "caption": "We built two templates for the same Angular, .NET and SQL stack, one heavier and one lightweight. Separate AI agents built applications from each template and noted every lost minute by cause, and fixes that would help any application went into the next release. The minutes are the builders' honest estimates, not stopwatch readings.",
+      "source": "Template build-trial reports, October 23 to 27, 2026.",
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "author_verbatim": true,
+      "text": "There is a distinction to draw. The template improved, and it stopped the rework that the template itself caused. There was still rework for a percentage of the time. The tests were under an hour for those rapid builds, so the rework was about 25% of the time. We do not know the quantity of the rework.",
+      "bid": "b85"
+    },
+    {
+      "type": "paragraph",
+      "text": "We measured the quantity. Across all 41 application builds on the lightweight template, the AI builders wrote 99,496 lines of code, and 1,478 of those lines, 1.5%, were changed or thrown away before the build was finished. For one build that is about 2,400 lines written and about 30 reworked. The same builds lost 21% of their minutes to the builders' own mistakes. About a fifth of the time went on about one line in 67, which suggests that the faults are small and the time goes on finding them. Individual fixes were not timed. A reworked line is any line the builder changed, whatever the cause, so 1.5% is an upper bound on faulty code. The heavier template could not be measured, because its trial applications were not kept.",
+      "bid": "b86"
+    },
+    {
+      "type": "keystat",
+      "label": "OF THE CODE THE AI WROTE WAS REWORKED",
+      "value": "1.5%",
+      "body": "1,478 of 99,496 lines across 41 builds on the lightweight template. The same builds spent about a fifth of their time on that rework.",
+      "bid": "b87"
+    },
+    {
+      "type": "paragraph",
+      "text": "The fall from 40% or 50% to 5% to 10% is the lightweight template's own measure: the share of a build lost to the template fell from about 46% to between 2% and 8%, which beat the 10% target the heavier template ended on.",
+      "bid": "b44",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T23:27:53.607Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you go back into the early digital era of computer development and data science, what you will find is that humans were benchmarked at about 40 to 50% of unnecessary rework in the technical domain. There is probably more literature as to the severity and nature of those mistakes, and whether they be by error or omission.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "The benchmark is Boehm and Basili, \"Software Defect Reduction Top 10 List\", IEEE Computer 34(1), 2001, which puts avoidable rework at about 40% to 50% of the effort on a software project. That figure is a share of project effort, so the comparison with build minutes is indicative.",
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are able to see that not only is AI a faster tool, it is able to reduce the amount of mistakes made, minimize the severity of those mistakes, and cover them in a way that any egregious or obvious mistakes are mitigated through the process of development from the get-go. That has been quite a powerful observation: to know that the floor remains roughly 10%.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Contact Centre Case",
+      "bid": "b48"
+    },
+    {
+      "type": "paragraph",
+      "text": "When we mix AI tools with deterministic tools, such as retrieval over properly indexed data, the floor falls even lower. We compared human contact centre agents with AI, because we are trying to build some reprieve and support for those staff.",
+      "author_verbatim": true,
+      "bid": "cc1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Only about 39% of the people who call the Government of Alberta get through on their first try, and contact centres are open only during business hours. Roughly 770,000 calls a year ask for open, standard information that is found on the alberta.ca website, in published forms, or in legislation, regulation and policy. Those questions can be answered without any access to a person's case file or private information.",
+      "author_verbatim": true,
+      "bid": "cc2"
+    },
+    {
+      "type": "paragraph",
+      "text": "The ministry undertook a hill-climbing exercise. We indexed more than 6,000 alberta.ca pages, summarized more than 1,500 forms and gathered the current acts, regulations and policies. AI rewrote real questions, and the answers that staff gave, with the personal information removed. The agent then attempted to answer the same questions.",
+      "author_verbatim": true,
+      "bid": "cc3"
+    },
+    {
+      "type": "paragraph",
+      "text": "There was no policy for what good looks like. We felt that Albertans would only be comfortable using the agent, and we would only be comfortable making it public facing, if we could prove a superior customer experience: more reliable than the humans, faster, available 24/7, multilingual and privacy protecting.",
+      "author_verbatim": true,
+      "bid": "cc4"
+    },
+    {
+      "type": "paragraph",
+      "text": "We started from a low benchmark, in the low 40% range. Through more than 4,000 tests we recursively enhanced the retrieval and the curation of knowledge, and we developed a multi-part mind for the AI that separates its listening, its thinking and its speaking. A code check requires every dollar amount, phone number, form number and date in an answer to appear in the sources.",
+      "author_verbatim": true,
+      "bid": "cc5"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 25.3",
+      "title": "Listening, thinking and speaking",
+      "caption": "A caller's question passes through listening, thinking and speaking. A fast part answers at once while a slower part writes the answer from the sources, and a code check confirms every figure before the voice speaks.",
+      "image": {
+        "src": "public/images/spd47/en/fig-25-3.jpg",
+        "alt": "A flow diagram from left to right: a caller, then boxes labelled HEARING, FAST TALKER, SEARCH, SLOW THINKER, ADJUDICATOR and VOICE, and back to the caller. HEARING is grouped under LISTENING; FAST TALKER, SEARCH, SLOW THINKER and ADJUDICATOR under THINKING; VOICE under SPEAKING.",
+        "image_prompt": "A flow diagram read from left to right. At the far left a simple figure of a person holding a phone. Then six boxes joined by arrows, labelled in order \"HEARING\", \"FAST TALKER\", \"SEARCH\", \"SLOW THINKER\", \"ADJUDICATOR\", \"VOICE\", and a final arrow curving back to the person. A second, shorter arrow runs directly from \"FAST TALKER\" to \"VOICE\". Above the boxes, three brackets group them: the first bracket over \"HEARING\" is labelled \"LISTENING\"; the second bracket over \"FAST TALKER\", \"SEARCH\", \"SLOW THINKER\" and \"ADJUDICATOR\" is labelled \"THINKING\"; the third bracket over \"VOICE\" is labelled \"SPEAKING\". A small shelf of documents sits under \"SEARCH\". The only words in the image are: HEARING, FAST TALKER, SEARCH, SLOW THINKER, ADJUDICATOR, VOICE, LISTENING, THINKING, SPEAKING.",
+        "style_kind": "diagram"
+      },
+      "bid": "b84"
+    },
+    {
+      "type": "paragraph",
+      "text": "The final result was 95.5% accuracy for the AI and 83.6% for the human agents on the same calls. About 1 call in 22 had an error from the AI, against about 1 call in 6 from staff.",
+      "author_verbatim": true,
+      "bid": "cc6"
+    },
+    {
+      "type": "table",
+      "title": "AI agent and staff on the same calls",
+      "columns": [
+        "Measure",
+        "AI agent",
+        "Staff"
+      ],
+      "rows": [
+        [
+          "Calls answered with no error",
+          "95.5%",
+          "83.6%"
+        ],
+        [
+          "Statements that were wrong",
+          "0.6%",
+          "4.6%"
+        ],
+        [
+          "Answers that passed a blind review",
+          "98.5%",
+          "76.1%"
+        ]
+      ],
+      "caption": "The same 336 real calls, held back from the agent while we built it. A model did the grading, and people have not yet reviewed a sample. Staff answers were graded from summaries with the personal information removed, which can make a staff answer look less complete.",
+      "source": "Contact Alberta results, November 10, 2026.",
+      "bid": "b62"
+    },
+    {
+      "type": "keystat",
+      "label": "WRONG STATEMENTS",
+      "value": "8 times fewer",
+      "body": "On the same calls, 0.6% of what the AI agent said was wrong, against 4.6% of what staff said.",
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "When mistakes were made, they were different in nature. AI rarely made a transposition error, such as reading back a phone number or a form number wrong, and it rarely gave information that was out of date, where humans would recite, without checking, information that had been replaced on the authoritative source. Humans sometimes gave incorrect advice about sensitive data, such as \"just put it in an email\". AI followed a privacy-protecting principle and never made a similar recommendation. Overall, AI was one eighth as likely as a human to make a mistake.",
+      "author_verbatim": true,
+      "bid": "cc7"
+    },
+    {
+      "type": "paragraph",
+      "text": "The humans did better at understanding and context. When a person says \"How can I renew my card?\" there is ambiguity, and AI would sometimes fail to ask for clarity and simply answer for the most likely card. Staff knew which ministry's contact centre they worked in, so the subject of a call was predictable. Staff also had playbooks that the AI did not have: the manuals and guidebooks that each ministry has developed as a shorthand for procedures that are not in official government documentation.",
+      "author_verbatim": true,
+      "bid": "cc8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Where staff gave the better answer, about half of the time the answer came from one of those unpublished procedures, and about a third of the time the agent had made its own error.",
+      "bid": "cc9"
+    },
+    {
+      "type": "paragraph",
+      "text": "That is the future growth: each ministry can add its internal guidance to the knowledge of the agent. In the blind review, a model passed 98.5% of the AI's answers and 76.1% of the staff answers. We see the humour and the irony of an AI preferring the AI.",
+      "author_verbatim": true,
+      "bid": "cc10"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Good Enough",
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "We continue to do hill climbing across everything that we undertake. These are just some examples. Hill climbing is essential. You should not trust your harness. You should not trust your template. You should not trust your application or your model until you develop the strategies of recursively checking it and finding those errors.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of that is human oversight. Some of that is putting a model in a sandbox where logical tools can mathematically prove mistakes. And some of it is understanding when good enough is good enough. In some scenarios, you don't want to land a plane 97% of the time. You don't want to successfully stop at a crosswalk 97% of the time. You have to do that 100% of the time.",
+      "author_verbatim": true,
+      "bid": "b74"
+    },
+    {
+      "type": "paragraph",
+      "text": "At the same time, in terms of implementation, all things being considered, a reasonable person needs to look at the entirety of the offering and understand whether the trade-offs of enhanced quality without perfection, with reduced cost and increased speed and increased accuracy, are reasonable trade-offs to overcome what concerns we may have in adopting these technologies in supporting a public-facing human environment.",
+      "author_verbatim": true,
+      "bid": "b75"
+    },
+    {
+      "type": "pullquote",
+      "text": "No AI tool should be evaluated or considered, internally or externally, unless it goes through a robust hill-climbing exercise.",
+      "cite": "Paper 25 · Hill Climbing and RSI",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest gap, in terms of governments expressing the use of AI to their stakeholders or trusting AI themselves, is a lack of human benchmarking. Because of that, we have no yardstick of acceptability for AI, because we are often expecting perfection in the face of an imperfect world, in an imperfect linguistic protocol, and often trying to answer questions for people who might not know what the question even is in the first place. AI is then moving in this area of ambiguity.",
+      "author_verbatim": true,
+      "bid": "b77"
+    },
+    {
+      "type": "paragraph",
+      "text": "We can achieve the outcomes we are after if we also take the time to measure people, and as leaders decide whether we can express and communicate accurately the benefits and trade-offs that incorporating agentic AI systems or AI tools into our operating environment may deliver.",
+      "author_verbatim": true,
+      "bid": "b78"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[The AI Academy: Investing in People](/paper/dt725) (Paper 13)",
+          "Level One prompting principles"
+        ],
+        [
+          "[The Shape of Data](/paper/wq3kd) (Paper 21)",
+          "Curation over cleansing; experts must curate the content"
+        ],
+        [
+          "[Measuring Failure and Success](/paper/yu5k9) (Paper 16)",
+          "How Alberta measures results"
+        ],
+        [
+          "[Technical: The Anti-Drift Harness](/paper/of1cj) (Paper 18)",
+          "Catching drift and errors"
+        ],
+        [
+          "[Mass Agent Orchestration](/paper/ilfkw) (Paper 24)",
+          "Evaluating agent crews"
+        ],
+        [
+          "Contact Alberta",
+          "The full contact centre case, which may take over that section"
+        ]
+      ],
+      "caption": "",
+      "bid": "b80"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "hill-climbing",
+        "evaluation",
+        "quality",
+        "contact-centre"
+      ],
+      "bid": "b81"
+    },
+    {
+      "type": "related",
+      "bid": "b82"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "yu5k9",
+    "dt725",
+    "wq3kd",
+    "of1cj",
+    "ilfkw"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title"
+    ],
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "num_override": "25"
+  },
+  "audio": {
+    "src": "public/audio/en/spd47.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/spd47-seg/title.mp3",
+        "dur": 3,
+        "hash": "7c12e7038f41",
+        "chars": 30
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/spd47-seg/subtitle.mp3",
+        "dur": 12,
+        "hash": "d92c02e733c7",
+        "chars": 179
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/spd47-seg/abstract.mp3",
+        "dur": 47,
+        "hash": "9d3470083ca1",
+        "chars": 755
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/spd47-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/spd47-seg/b2.mp3",
+        "dur": 22,
+        "hash": "c9c8fc92c9a3",
+        "chars": 323
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/spd47-seg/b3.mp3",
+        "dur": 26,
+        "hash": "9d447b73bd72",
+        "chars": 378
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/spd47-seg/b4.mp3",
+        "dur": 21,
+        "hash": "49e40b3dea61",
+        "chars": 317
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/en/spd47-seg/b5.mp3",
+        "dur": 22,
+        "hash": "6f433b6a1684",
+        "chars": 288
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/spd47-seg/b6.mp3",
+        "dur": 10,
+        "hash": "e6a9f0f3c646",
+        "chars": 158
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/spd47-seg/b7.mp3",
+        "dur": 2,
+        "hash": "8b3ffa372cae",
+        "chars": 13
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/spd47-seg/b9.mp3",
+        "dur": 39,
+        "hash": "e70c6033e573",
+        "chars": 620
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/spd47-seg/b15.mp3",
+        "dur": 44,
+        "hash": "25bc07812357",
+        "chars": 715
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/spd47-seg/b16.mp3",
+        "dur": 39,
+        "hash": "d6e04a2a9c5e",
+        "chars": 630
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/spd47-seg/b18.mp3",
+        "dur": 30,
+        "hash": "72a69f16f76f",
+        "chars": 502
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/spd47-seg/b20.mp3",
+        "dur": 21,
+        "hash": "0dcc8772406a",
+        "chars": 359
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/spd47-seg/b21.mp3",
+        "dur": 2,
+        "hash": "2fb2f09ba92c",
+        "chars": 23
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/spd47-seg/b22.mp3",
+        "dur": 29,
+        "hash": "ec8243d2f8c4",
+        "chars": 452
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/spd47-seg/b23.mp3",
+        "dur": 31,
+        "hash": "0edc31fbf512",
+        "chars": 514
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/spd47-seg/b24.mp3",
+        "dur": 30,
+        "hash": "4f176e75ac1b",
+        "chars": 459
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/en/spd47-seg/b25.mp3",
+        "dur": 4,
+        "hash": "d4b9753ce738",
+        "chars": 59
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/spd47-seg/b26.mp3",
+        "dur": 1,
+        "hash": "40e610fc7bf2",
+        "chars": 13
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/spd47-seg/b27.mp3",
+        "dur": 29,
+        "hash": "64bc2be6f4cd",
+        "chars": 466
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/spd47-seg/b28.mp3",
+        "dur": 35,
+        "hash": "e132a40aa4d4",
+        "chars": 573
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/spd47-seg/b29.mp3",
+        "dur": 37,
+        "hash": "52d23198ca65",
+        "chars": 582
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/spd47-seg/b31.mp3",
+        "dur": 16,
+        "hash": "cffa60624da3",
+        "chars": 261
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/spd47-seg/b32.mp3",
+        "dur": 2,
+        "hash": "3d3433dfd106",
+        "chars": 24
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/spd47-seg/b33.mp3",
+        "dur": 31,
+        "hash": "4f5005b72d33",
+        "chars": 507
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/spd47-seg/b34.mp3",
+        "dur": 33,
+        "hash": "ed5d883aa67a",
+        "chars": 414
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/spd47-seg/b35.mp3",
+        "dur": 7,
+        "hash": "0d1c4be61999",
+        "chars": 114
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/spd47-seg/b36.mp3",
+        "dur": 27,
+        "hash": "48c0f1cf4b72",
+        "chars": 285
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/spd47-seg/b38.mp3",
+        "dur": 33,
+        "hash": "79698fc752c6",
+        "chars": 521
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/spd47-seg/b39.mp3",
+        "dur": 37,
+        "hash": "3624bf847e43",
+        "chars": 508
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/spd47-seg/b40.mp3",
+        "dur": 2,
+        "hash": "ab4a88bd9de5",
+        "chars": 26
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/spd47-seg/b41.mp3",
+        "dur": 21,
+        "hash": "3131d9a9ad5d",
+        "chars": 324
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/spd47-seg/b42.mp3",
+        "dur": 21,
+        "hash": "3d6ef77c32e7",
+        "chars": 364
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/en/spd47-seg/b85.mp3",
+        "dur": 18,
+        "hash": "249aa818ddd2",
+        "chars": 303
+      },
+      {
+        "seg": "b86",
+        "src": "public/audio/en/spd47-seg/b86.mp3",
+        "dur": 54,
+        "hash": "f3201cebfe9e",
+        "chars": 732
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/spd47-seg/b44.mp3",
+        "dur": 18,
+        "hash": "5a71a903a5f9",
+        "chars": 221
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/spd47-seg/b45.mp3",
+        "dur": 20,
+        "hash": "bc3a03c0dc59",
+        "chars": 325
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/spd47-seg/b46.mp3",
+        "dur": 21,
+        "hash": "7d7c32b27070",
+        "chars": 281
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/spd47-seg/b47.mp3",
+        "dur": 23,
+        "hash": "95273827acfc",
+        "chars": 361
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/spd47-seg/b48.mp3",
+        "dur": 2,
+        "hash": "af9434904c99",
+        "chars": 20
+      },
+      {
+        "seg": "cc1",
+        "src": "public/audio/en/spd47-seg/cc1.mp3",
+        "dur": 15,
+        "hash": "31d6ff546a97",
+        "chars": 243
+      },
+      {
+        "seg": "cc2",
+        "src": "public/audio/en/spd47-seg/cc2.mp3",
+        "dur": 28,
+        "hash": "1ac3911c4961",
+        "chars": 418
+      },
+      {
+        "seg": "cc3",
+        "src": "public/audio/en/spd47-seg/cc3.mp3",
+        "dur": 23,
+        "hash": "ff80d7f5e86a",
+        "chars": 337
+      },
+      {
+        "seg": "cc4",
+        "src": "public/audio/en/spd47-seg/cc4.mp3",
+        "dur": 20,
+        "hash": "5bb5cd258549",
+        "chars": 311
+      },
+      {
+        "seg": "cc5",
+        "src": "public/audio/en/spd47-seg/cc5.mp3",
+        "dur": 25,
+        "hash": "fdc668dca081",
+        "chars": 377
+      },
+      {
+        "seg": "cc6",
+        "src": "public/audio/en/spd47-seg/cc6.mp3",
+        "dur": 16,
+        "hash": "75e46264b969",
+        "chars": 179
+      },
+      {
+        "seg": "cc7",
+        "src": "public/audio/en/spd47-seg/cc7.mp3",
+        "dur": 35,
+        "hash": "73460535fce2",
+        "chars": 562
+      },
+      {
+        "seg": "cc8",
+        "src": "public/audio/en/spd47-seg/cc8.mp3",
+        "dur": 31,
+        "hash": "277ad81c8074",
+        "chars": 501
+      },
+      {
+        "seg": "cc9",
+        "src": "public/audio/en/spd47-seg/cc9.mp3",
+        "dur": 10,
+        "hash": "c07abc6beba3",
+        "chars": 180
+      },
+      {
+        "seg": "cc10",
+        "src": "public/audio/en/spd47-seg/cc10.mp3",
+        "dur": 19,
+        "hash": "f548b37594ad",
+        "chars": 255
+      },
+      {
+        "seg": "b72",
+        "src": "public/audio/en/spd47-seg/b72.mp3",
+        "dur": 1,
+        "hash": "6baf8f3a7027",
+        "chars": 12
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/en/spd47-seg/b73.mp3",
+        "dur": 20,
+        "hash": "fff20476c3cb",
+        "chars": 335
+      },
+      {
+        "seg": "b74",
+        "src": "public/audio/en/spd47-seg/b74.mp3",
+        "dur": 25,
+        "hash": "ddcb7cbbf772",
+        "chars": 370
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/en/spd47-seg/b75.mp3",
+        "dur": 25,
+        "hash": "0b08439e0616",
+        "chars": 424
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/en/spd47-seg/b77.mp3",
+        "dur": 31,
+        "hash": "42177d51d7e6",
+        "chars": 482
+      },
+      {
+        "seg": "b78",
+        "src": "public/audio/en/spd47-seg/b78.mp3",
+        "dur": 18,
+        "hash": "6e58de0345d6",
+        "chars": 278
+      }
+    ],
+    "duration_sec": 1266
+  },
+  "field_edits": {
+    "subtitle": {
+      "edit_count": 1,
+      "last_edited": "2026-12-05T23:19:53.975Z"
+    }
+  }
+}

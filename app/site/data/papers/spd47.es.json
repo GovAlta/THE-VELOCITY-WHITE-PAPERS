@@ -1,0 +1,1163 @@
+{
+  "id": "spd47",
+  "num": "25",
+  "sequence": "25 de 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "El ascenso de colina y la automejora recursiva",
+  "subtitle": "La IA es imperfecta y toda implementación lista para usar es débil. El ascenso de colina es la forma en que medimos sus errores, construimos arneses robustos y decidimos cuándo lo suficientemente bueno es suficientemente bueno.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "hill-climbing",
+    "evaluation",
+    "quality",
+    "harness",
+    "contact-centre"
+  ],
+  "repo": null,
+  "abstract": "El Gobierno de Alberta no se hace ilusiones de que la IA acierte siempre. Toda implementación de IA lista para usar es una implementación débil, y hemos realizado varios miles de pruebas para modelar hasta qué punto es imperfecta la IA, dónde comete errores y cómo se comparan esos errores con los que cometen las personas. No entrenamos modelos. Usamos el ascenso de colina: el perfeccionamiento recursivo del arnés, las habilidades, las herramientas y el conocimiento con los que trabaja un agente, probado contra un conjunto de referencia hasta que el resultado sea coherente e iguale o supere a los trabajadores humanos en el mismo ámbito. Este libro blanco describe cómo hacemos el ascenso de colina, lo que aprendimos sobre las instrucciones y los datos, y las mediciones de un agente de centro de contacto que comparamos con agentes humanos.",
+  "hero_image": {
+    "src": "public/images/spd47/es/hero.jpg",
+    "alt": "Una hilera de pequeños escaladores asciende por una colina empinada en zigzag, plantando un banderín en cada repisa, con una mira de medición apoyada contra la pendiente y la cumbre perdida entre las nubes.",
+    "image_prompt": "An editorial cover illustration of a steep hill seen from the side, its summit hidden in a band of cloud. A path of switchbacks climbs the slope. A small party of climbers works up the path; at each ledge they have planted a small marker flag, and the flags form a rising line. One climber at the front tests the next step with a pole. Beside the hill stands a tall surveyor's measuring staff marked in even divisions, with a second small figure reading the height against it. At the foot of the hill lies an open ledger. Prairie and foothills in the distance. Muted Alberta cream palette, deep navy line work, rust accents on the flags, archival print quality. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "spd47-tldr",
+    "title": "El ascenso de colina y la automejora recursiva",
+    "locale": "es",
+    "owner_id": "spd47",
+    "slides": [
+      {
+        "id": "01",
+        "title": "El ascenso de colina y la automejora recursiva",
+        "visual": "image",
+        "caption": "Libro blanco 25 · El ascenso de colina y la automejora recursiva",
+        "subcaption": "Medir la calidad.",
+        "image": {
+          "src": "public/images/spd47/es/hero.jpg",
+          "alt": "Una hilera de pequeños escaladores asciende por una colina empinada en zigzag, plantando un banderín en cada repisa, con una mira de medición apoyada contra la pendiente y la cumbre perdida entre las nubes.",
+          "image_prompt": "An editorial cover illustration of a steep hill seen from the side, its summit hidden in a band of cloud. A path of switchbacks climbs the slope. A small party of climbers works up the path; at each ledge they have planted a small marker flag, and the flags form a rising line. One climber at the front tests the next step with a pole. Beside the hill stands a tall surveyor's measuring staff marked in even divisions, with a second small figure reading the height against it. At the foot of the hill lies an open ledger. Prairie and foothills in the distance. Muted Alberta cream palette, deep navy line work, rust accents on the flags, archival print quality. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+          "style_kind": "cover"
+        },
+        "text": "El ascenso de colina y la automejora recursiva. En Alberta no nos hacemos ilusiones de que la IA acierte siempre. Toda implementación de IA lista para usar es una implementación débil, y una IA con malas instrucciones es, en verdad, una mala compañera.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/es/spd47-tldr/01.mp3"
+      },
+      {
+        "id": "02",
+        "title": "No entrenamos modelos",
+        "visual": "compare",
+        "caption": "Dos términos",
+        "visual_config": {
+          "left": {
+            "label": "Automejora recursiva",
+            "body": "Modelos lo suficientemente capaces como para investigar y desarrollar la próxima generación de modelos. Se confunde con el entrenamiento de modelos."
+          },
+          "right": {
+            "label": "Ascenso de colina",
+            "body": "El refinamiento recursivo del arnés, las habilidades, las herramientas y el conocimiento, puesto a prueba frente a un registro de referencia."
+          }
+        },
+        "text": "No entrenamos modelos. El ascenso de colina es el refinamiento recursivo del arnés, las habilidades, las herramientas y el conocimiento, puesto a prueba frente a un registro de referencia, para producir un resultado de alta calidad de forma constante a lo largo de miles de intentos.",
+        "audio_file": "public/audio/es/spd47-tldr/02.mp3"
+      },
+      {
+        "id": "03",
+        "title": "Curar, no depurar",
+        "visual": "quote",
+        "visual_config": {
+          "text": "Aprovechará mejor su tiempo siendo el curador de una biblioteca de datos y construyendo el catálogo de fichas del razonamiento y la justificación.",
+          "cite": "Libro blanco 25 · El ascenso de colina y la automejora recursiva"
+        },
+        "text": "Nunca logrará perfeccionar sus datos, porque lo perfecto es contextual. Aprovechará mejor su tiempo siendo el curador de una biblioteca de datos y construyendo el catálogo de fichas del razonamiento y la justificación.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/es/spd47-tldr/03.mp3"
+      },
+      {
+        "id": "04",
+        "title": "Errores que cuestan poco",
+        "visual": "list",
+        "caption": "Lo que reduce la tasa de errores",
+        "visual_config": {
+          "items": [
+            {
+              "label": "Una instrucción detallada",
+              "desc": "Contexto, tema, fuentes, riesgos y formatos."
+            },
+            {
+              "label": "Un entorno aislado con herramientas lógicas",
+              "desc": "Consultas, scripts y pruebas basadas en lógica."
+            },
+            {
+              "label": "Una plantilla y un arnés",
+              "desc": "Los errores se miden y se detectan con rapidez."
+            }
+          ]
+        },
+        "text": "Una instrucción detallada elimina la mayoría de los errores graves. Un agente en un entorno aislado puede aplicar herramientas lógicas, consultas, scripts y pruebas. Las plantillas permiten medir y detectar los errores con rapidez, de modo que el error y el retrabajo no suponen un costo adicional significativo.",
+        "audio_file": "public/audio/es/spd47-tldr/04.mp3"
+      },
+      {
+        "id": "05",
+        "title": "Un agente de IA y el personal, las mismas llamadas",
+        "visual": "compare",
+        "caption": "Caso del centro de contacto",
+        "visual_config": {
+          "left": {
+            "label": "Agente de IA",
+            "body": "Información correcta en el 95,5 % de las llamadas."
+          },
+          "right": {
+            "label": "Personal",
+            "body": "Información correcta en el 83,6 % de las mismas llamadas."
+          }
+        },
+        "text": "En un ejercicio en un centro de atención telefónica comparamos un agente de IA con agentes humanos en las mismas llamadas. El agente de IA dio información correcta en el 95,5 % de las llamadas, y el personal en el 83,6 %. Los errores fueron de distinta naturaleza.",
+        "audio_file": "public/audio/es/spd47-tldr/05.mp3"
+      },
+      {
+        "id": "06",
+        "title": "La vara de medir que falta",
+        "visual": "quote",
+        "visual_config": {
+          "text": "La mayor brecha es la falta de evaluación comparativa con el desempeño humano. Por eso no tenemos una vara de medir la aceptabilidad de la IA.",
+          "cite": "Libro blanco 25 · El ascenso de colina y la automejora recursiva"
+        },
+        "text": "Ninguna herramienta de IA debe considerarse si no se somete a un ejercicio sólido de ascenso de colina. La mayor brecha es la falta de evaluación comparativa con el desempeño humano. Por eso no tenemos una vara de medir la aceptabilidad de la IA.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/es/spd47-tldr/06.mp3"
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Resumen ejecutivo"
+    },
+    {
+      "n": "02",
+      "title": "Una IA imperfecta"
+    },
+    {
+      "n": "03",
+      "title": "Instrucciones ambiguas"
+    },
+    {
+      "n": "04",
+      "title": "Datos perfectos"
+    },
+    {
+      "n": "05",
+      "title": "Instrucciones y entornos de prueba"
+    },
+    {
+      "n": "06",
+      "title": "Gravedad de los errores y retrabajo"
+    },
+    {
+      "n": "07",
+      "title": "Caso del centro de contacto"
+    },
+    {
+      "n": "08",
+      "title": "Suficientemente bueno"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Resumen ejecutivo",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "text": "A medida que comenzamos a aplicar estas herramientas, en Alberta no nos hacemos ilusiones: la IA no siempre acierta. La IA es imperfecta, y hemos realizado un enorme trabajo para modelar con precisión hasta qué punto lo es, qué la hace así, dónde comete errores, cómo detectarlos y superarlos, y cómo se compara con las personas.",
+      "author_verbatim": true,
+      "bid": "b2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Toda implementación de IA lista para usar es una implementación débil. Si toma un modelo de IA y lo aplica a una tarea sencilla con una instrucción sencilla, obtendrá errores hasta en una quinta parte de los casos. En nuestra prueba de tres herramientas empresariales de IA, las instrucciones cortas y débiles dieron una respuesta con error en 20 de 96 ejecuciones, es decir, un 20,8 %, sobre las mismas tareas en Claude Code y Copilot Chat.",
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "No entrenamos modelos, por lo que no usamos el término automejora recursiva. Usamos el término ascenso de colina (hill climbing): un agente escribe pruebas, evalúa a otros agentes frente a un conjunto de referencia y refinamos el arnés, las habilidades, las herramientas y el conocimiento hasta que la salida es de alta calidad de forma constante tras miles de intentos.",
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una creación de instrucciones (prompts) eficaz, un entorno aislado (sandbox) con herramientas lógicas y herramientas deterministas como la recuperación sobre datos correctamente indexados reducen, cada una, la tasa de errores. En un ejercicio de centro de contacto, el agente de IA dio información correcta en el 95,5 % de las llamadas, frente al 83,6 % de los agentes humanos en las mismas llamadas.",
+      "bid": "b5"
+    },
+    {
+      "type": "paragraph",
+      "text": "La mayor brecha que observamos en los gobiernos es la falta de referencias de desempeño humano. Sin una medida de cómo rinden las personas, no existe una vara para juzgar la aceptabilidad de la IA.",
+      "bid": "b6"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Una IA imperfecta",
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lo que hemos comprobado es que toda implementación de IA, lista para usar, es una implementación débil. Si se limita a tomar un modelo de IA y aplicarlo a una tarea sencilla con una instrucción sencilla, obtendrá errores hasta en una quinta parte de los casos. Tenemos todas las evidencias para demostrarlo. Hemos realizado ya varios miles de pruebas, desde modelos de voz hasta análisis financiero, lenguaje, orquestación de agentes, llamadas a herramientas y toma de decisiones, y una IA con malas instrucciones es, en efecto, una mala acompañante. Por eso necesitábamos desarrollar estrategias para medir y refinar la salida de la IA, de modo que alcance el tipo de calidad que buscamos.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para lograrlo, hemos tenido que emprender un proceso de construir nuestros agentes para que acometan una automejora recursiva. Ese término se usa habitualmente para modelos que, una vez entrenados, son lo bastante capaces para investigar y desarrollar la siguiente generación de modelos. En nuestro caso, en el gobierno, no entrenamos modelos. No tenemos la capacidad de cómputo para hacerlo, ni consideramos que sea un buen uso del tiempo y del dinero públicos, porque entrenar un modelo cuesta miles de millones de dólares en equipos. Sí, hemos hecho ajuste fino (fine-tuning) y hemos hecho algo de exploración en este ámbito, pero utilizamos principalmente modelos abiertos y modelos de frontera. Para la mayor parte del trabajo aquí, seguimos usando como base Claude de Anthropic, Gemini y otros.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Esto nos lleva al ascenso de colina (hill climbing): el refinamiento recursivo del propio arnés, de las habilidades y las herramientas, así como del conocimiento asociado, para producir de forma consistente un resultado de alta calidad a lo largo de miles de intentos y de diversos escenarios. En lugar de hablar de automejora recursiva, que es el término correcto pero que se confunde con el entrenamiento real de modelos, utilizamos el término ascenso de colina (hill climbing). Un agente como Claude Code, en un entorno, puede crear pruebas y evaluar a otros agentes, e identificar dentro de esas pruebas el nivel de desempeño y la calidad de las respuestas, al disponer de un conjunto de referencia y evaluar a la IA contra ese registro.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 25.1",
+      "title": "Una ronda de ascenso de colina",
+      "caption": "El ciclo que repetimos hasta que el resultado deja de mejorar. Un cambio solo se conserva cuando la medida mejora.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Construir un conjunto de referencia",
+            "desc": "Un conjunto de preguntas o tareas con respuestas que las personas aceptan como correctas."
+          },
+          {
+            "title": "Ejecutar el agente",
+            "desc": "El agente en evaluación trabaja a través del conjunto dentro de su arnés, con sus habilidades, herramientas y conocimiento."
+          },
+          {
+            "title": "Calificar contra el conjunto de referencia",
+            "desc": "Un segundo agente, como Claude Code, califica cada respuesta y registra el nivel de desempeño."
+          },
+          {
+            "title": "Cambiar una sola cosa",
+            "desc": "Refinamos el arnés, una habilidad, una herramienta o el conocimiento."
+          },
+          {
+            "title": "Ejecutar de nuevo y comparar",
+            "desc": "Conservamos el cambio si la medición mejoró y lo descartamos si no."
+          }
+        ]
+      },
+      "bid": "b17"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 25.2",
+      "title": "La ascensión",
+      "caption": "Cada ronda termina con una medición frente al registro de referencia. Un cambio que eleva la medición se conserva y se convierte en el nuevo apoyo. Un cambio que no lo hace se descarta.",
+      "image": {
+        "src": "public/images/spd47/es/fig-25-2.jpg",
+        "alt": "Un diagrama de una colina dibujada como una escalera ascendente de salientes. Un bucle de cinco estaciones etiquetadas rodea el pie de la colina: REGISTRO DE REFERENCIA, EJECUTAR EL AGENTE, CALIFICAR, CAMBIAR UNA COSA, COMPARAR. Desde COMPARAR, una flecha etiquetada CONSERVAR asciende al siguiente saliente y una flecha etiquetada DESCARTAR regresa al bucle.",
+        "image_prompt": "A diagram in two parts. On the left, a closed loop of exactly five oval stations joined clockwise by curved arrows, labelled in order \"REGISTRO DE REFERENCIA\", \"EJECUTAR EL AGENTE\", \"CALIFICAR\", \"CAMBIAR UNA COSA\", \"COMPARAR\", with the arrow from \"COMPARAR\" returning to \"EJECUTAR EL AGENTE\". On the right, a hill drawn in profile as a rising staircase of five ledges, with a small flag on each ledge. Exactly two extra arrows leave the station labelled \"COMPARAR\" and no other station: one arrow labelled \"CONSERVAR\" runs from \"COMPARAR\" up to the lowest ledge of the hill; the other, labelled \"DESCARTAR\", is a short arrow from \"COMPARAR\" that loops back to \"CAMBIAR UNA COSA\". No arrow leaves \"CALIFICAR\" except the one to \"CAMBIAR UNA COSA\". The only words in the image are: REGISTRO DE REFERENCIA, EJECUTAR EL AGENTE, CALIFICAR, CAMBIAR UNA COSA, COMPARAR, CONSERVAR, DESCARTAR. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram"
+      },
+      "bid": "b83"
+    },
+    {
+      "type": "paragraph",
+      "text": "Desde la publicación del volumen uno, gran parte de nuestra atención, a través del programa Maximalista, de la fábrica de IA, del garaje de IA y de muchas de las otras iniciativas que revisaremos en los libros blancos siguientes, se ha centrado en el ascenso de colina de ciertos problemas: la ciberseguridad, para depurar de forma fiable las vulnerabilidades del código sin romperlo; el desarrollo de resultados precisos en un conjunto de análisis profundos; y el desarrollo de soluciones alineadas con los estándares del gobierno desde el principio.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "table",
+      "title": "Ascensos de colina desde el volumen uno",
+      "columns": [
+        "Problema",
+        "Lo que medimos"
+      ],
+      "rows": [
+        [
+          "Ciberseguridad (garaje de IA)",
+          "Alrededor de 2278 vulnerabilidades cerradas e integradas, sin que se integrara ninguna compilación en rojo. En una evaluación de 100 repositorios, 77 repositorios llevaron a cero sus avisos críticos y altos con las correcciones verificadas, y la ejecución añadió 160 reglas al manual de errores que no se deben repetir."
+        ],
+        [
+          "Análisis profundo (laboratorio de prototipos)",
+          "El redactor de evaluaciones de impacto sobre la privacidad pasó de 8 de 39 (21 %) en su primera prueba reservada a 716 de 747 (95,9 %) en un conjunto de entrevistas sellado."
+        ],
+        [
+          "Respuestas aseguradas (laboratorio de prototipos)",
+          "Tras la adopción de la Norma de Aseguramiento de IA el 26 de septiembre de 2026: 327 casos de referencia, 0 errados y 0 fallidos."
+        ],
+        [
+          "Normas gubernamentales (plantilla de aplicación)",
+          "En 46 compilaciones de prueba a lo largo de 15 rondas, los minutos que cada ronda perdía por errores de la plantilla bajaron de 38 en la ronda 1 a 0 en las rondas 9, 10, 14 y 15."
+        ]
+      ],
+      "caption": "Cada fila corresponde a un ejercicio de ascenso de colina con su propio conjunto de pruebas. Compare los resultados dentro de una fila, no entre filas.",
+      "source": "Informes posteriores a la acción del garaje de IA; registros de evaluación del laboratorio de prototipos; registro de perfeccionamiento de la plantilla de aplicación, octubre de 2026.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "El ascenso de colina se convierte en esta automejora recursiva del arnés de pruebas y del conjunto de datos, además del código, para alcanzar y superar la calidad del trabajo humano en el mismo ámbito, y acercarse lo más posible a la perfección dentro de los límites del modelo, del arnés, de la tarea encomendada y de los datos disponibles para representar la verdad fundamental.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Instrucciones ambiguas",
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "La mayor brecha suele estar en la forma en que le planteamos el problema a la IA. El lenguaje humano es una manera ilógica y a menudo desconcertante de comunicar un concepto. No hablamos en matemáticas. No hablamos en símbolos lógicos puros. Hablamos con un lenguaje inexacto, y como resultado hay ambigüedad en cómo le asignamos la tarea a la IA, luego hay ambigüedad en cómo ella interpreta la tarea, y después esa misma ambigüedad del lenguaje se traslada también a los propios pesos del modelo.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "Así que estamos tratando con un sistema en el que hay mucho juego en la precisión de los conceptos. Este es el problema fundamental: el lenguaje mismo carece de la fidelidad medida de un sistema basado en reglas, y requiere contexto para anclar la intención del usuario dentro de un conjunto de preceptos. Francamente, la mayoría de las personas no están lo suficientemente preparadas para plantear ese argumento, y la IA hace mucho trabajo pesado para rellenar los huecos y hacer inferencias sobre a qué se refería esa persona en realidad. Ahí se cuelan muchos errores.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "[El problema de la compresión](/paper/eujjc) (libro blanco 15) introdujo el término hidratación: una pequeña cantidad de información, como una declaración de visión, se amplía y se contextualiza hasta que resulta pertinente para cada colaborador. Cuando una IA hidrata un requisito breve y lo convierte en un plan completo, la IA debe inferir detalles que nunca se especificaron. La sobrehidratación es cuando esas inferencias van más allá de la intención original, y es ahí donde el contenido basura (slop) de la IA y las inconsistencias se cuelan en la implementación.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Llegar a un conjunto de reglas de referencia resulta, en realidad, bastante difícil.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Datos perfectos",
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se habla mucho de poner en orden los datos. Creemos que este es uno de los errores que la mayoría de los gobiernos cometen en la adopción de la IA. Buscan una depuración perfecta de sus datos, hasta el punto de sentir que pueden liberar la IA y obtener una respuesta de calidad en todos los casos. Creemos que eso es imposible, porque lo perfecto es contextual. No existe una única forma de estructurar y formatear la información para una tarea que resulte en absoluto aplicable o adecuada para la siguiente.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es mejor invertir en el mapeo de los datos, por impreciso que sea, y después dejar que la IA los recopile y emprenda un ejercicio de ascenso de colina (hill climbing) en el que las personas, en lugar de limpiar los datos, elaboren medidas sobre cómo luce una buena respuesta, y luego utilicen la IA para curar y depurar la información de forma recursiva hasta un conjunto de preceptos y principios fundamentales que la persona pueda aprobar y que estén bien fundamentados. Piénselo como el nivel más alto de un grafo de conocimiento: los nodos de mayor nivel son el dominio de la persona, y la IA puede entonces enlazar esas cosas entre sí.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Usted nunca perfeccionará sus datos. Lo mejor que puede hacer es catalogarlos y utilizarlos de forma contextual, y añadir, llamémosles cuñas a falta de una palabra mejor: pequeños parches a los datos, pequeñas piezas de contexto que permitan al usuario o al agente comprender mejor dónde y cuándo se utilizaría un dato o una fórmula en lugar de otra. Sin ese contexto, es fácil que las IA extraigan inferencias falsas. No es en absoluto justo, si uno decide emplear esa palabra para la IA, esperar que sepa por principios primeros todo sobre ese dato sin disponer de ese contexto.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "pullquote",
+      "text": "Su tiempo se aprovecha mejor actuando como curador de una biblioteca de datos y construyendo el catálogo de fichas con los razonamientos y las justificaciones, en lugar de intentar depurar a la perfección sus datos para todos los casos de uso, porque es imposible.",
+      "cite": "Libro blanco 25 · El ascenso de colina y la automejora recursiva",
+      "author_verbatim": true,
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "[La forma de los datos](/paper/wq3kd) (libro blanco 21) describe la cadena que transforma documentos ordinarios en conocimiento estructurado, consultable y auditable, y sostiene que las personas expertas deben curar el contenido. La figura del curador de una biblioteca se apoya en esa idea.",
+      "bid": "b31"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Instrucciones y entornos de prueba",
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los principios para la creación de instrucciones (prompts) que introdujimos en la Academia de IA de Alberta importan de verdad. Una instrucción detallada, en la que usted establece todas sus expectativas y guía al lector, en este caso una IA, para que comprenda su contexto, su materia, sus fuentes, sus escollos y sus formatos, todo eso que enseñamos en el Nivel Uno, se aplica realmente. Contamos con las mediciones que demuestran que esto elimina la mayoría de los errores graves de una IA y que la mayoría de los modelos son, de hecho, bastante buenos.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "[La Academia de IA: invertir en las personas](/paper/dt725) (libro blanco 13) describe el Nivel Uno, que enseña la creación de instrucciones y el hábito de verificar la salida de la IA. Nuestras pruebas para la Academia midieron el efecto de una instrucción detallada. En ocho tareas planteadas de ambas formas, los errores pasaron de 37 en 207 ejecuciones con una instrucción breve a 12 en 145 ejecuciones con una instrucción detallada, y en una tarea la proporción de respuestas totalmente correctas pasó del 45 % al 97,5 %.",
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pero no todos los modelos son iguales, ni todas las plataformas lo son. Realmente necesita llegar a conocer sus herramientas.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dimos las mismas tareas, con los mismos archivos y las mismas instrucciones, a tres productos, y cotejamos cada respuesta con los archivos. De 354 primeras respuestas, 313 fueron correctas o tuvieron una desviación menor: 93 de 99 en Microsoft 365 Copilot, 99 de 116 en Google Gemini y 121 de 139 en Claude Code.",
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "La mejor implementación es un agente que trabaja dentro de un entorno aislado (sandbox), donde puede aplicar herramientas lógicas, consultas, scripts y pruebas basadas en lógica para generar confianza en lo que hace. Esa es la ventaja que tienen las personas que usan Claude Code sobre las personas que usan herramientas de escritorio y de navegador como Copilot y Gemini Enterprise, ya que estas carecen de la capacidad de aprovisionar el tipo de sistema basado en reglas — como una base de datos, una biblioteca matemática o un conjunto de evaluaciones lógicas — que permita a una IA realizar un trabajo de alta calidad.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "La misma prueba ofrece una medición. En las tareas que piden una suma, un promedio o una varianza, Claude Code, que puede escribir y ejecutar código, no dio ninguna cifra errónea en 54 primeras respuestas. Copilot dio una cifra errónea en 1 de 40 primeras respuestas y Gemini en 6 de 44. En una de las tareas, una línea que indica a la herramienta que escriba y ejecute código para verificar su respuesta elevó las respuestas totalmente correctas del 97,5 % al 100 %. La prueba compara productos, de modo que el resultado incluye tanto la diferencia entre los productos como el efecto del sandbox.",
+      "bid": "b39"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Gravedad de los errores y retrabajo",
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "En cuanto a la gravedad, desde una perspectiva de programación, no hemos logrado bajar del umbral en el que la IA comete errores aproximadamente el 10 % de las veces. Lo que sí hemos conseguido es proporcionar plantillas que permiten medir y detectar esos errores con rapidez, y hemos podido reducir el tiempo perdido del 40 o 50 % al 5 o 10 %.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "Eso significa que, aunque sí comete errores, dispone de la metodología para identificarlos mediante pruebas, y la gravedad de esos errores, al seguir un arnés, se minimiza hasta el punto de que el error y el retrabajo no suponen en realidad una penalización ni un costo adicional significativos. Ahí es donde los modelos más recientes han florecido de verdad.",
+      "author_verbatim": true,
+      "bid": "b42"
+    },
+    {
+      "type": "table",
+      "title": "Dos plantillas, 28 rondas, 88 compilaciones",
+      "columns": [
+        "Medida",
+        "Plantilla más pesada",
+        "Plantilla ligera"
+      ],
+      "rows": [
+        [
+          "Rondas, compilaciones y versiones publicadas",
+          "13 rondas, 42 compilaciones, 16 versiones publicadas",
+          "15 rondas, 46 pruebas, 18 versiones"
+        ],
+        [
+          "Tiempo de construcción perdido por la propia plantilla",
+          "Del 26 % al 10,3 %, frente a un objetivo del 10 %",
+          "De cerca del 46 % en la ronda 1 al 2,5 % y 7,6 % en las rondas 14 y 15"
+        ],
+        [
+          "Los propios errores del creador",
+          "Alrededor del 3 % al 5 % del tiempo de construcción al final",
+          "Unos 10 minutos por construcción, del 20 % al 25 % de una construcción"
+        ],
+        [
+          "Todas las retomas",
+          "Del 45 % al 16,5 % del tiempo de construcción",
+          "Del 23 % al 37 % del tiempo de construcción en las dos últimas rondas"
+        ],
+        [
+          "Errores detectados por los controles de la plantilla",
+          "49 % detectados por los dos niveles de controles más rápidos, frente a un objetivo del 80 %",
+          "Todo el retrabajo propio de los creadores detectado por las verificaciones en cuestión de minutos"
+        ]
+      ],
+      "caption": "Construimos dos plantillas para el mismo stack de Angular, .NET y SQL, una más pesada y otra ligera. Agentes de IA independientes construyeron aplicaciones a partir de cada plantilla y registraron cada minuto perdido por causa, y las correcciones que beneficiaran a cualquier aplicación se incorporaron a la siguiente versión. Los minutos son estimaciones honestas de los creadores, no mediciones con cronómetro.",
+      "source": "Informes de ensayos de construcción con plantillas, del 23 al 27 de octubre de 2026.",
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "author_verbatim": true,
+      "text": "Conviene establecer una distinción. La plantilla mejoró y se detuvo el retrabajo que la propia plantilla provocaba. Aun así, hubo retrabajo durante un porcentaje del tiempo. Las pruebas duraban menos de una hora en esas construcciones rápidas, por lo que el retrabajo representó alrededor del 25 % del tiempo. No conocemos la cantidad del retrabajo.",
+      "bid": "b85"
+    },
+    {
+      "type": "paragraph",
+      "text": "Medimos la cantidad. En las 41 construcciones de aplicaciones con la plantilla ligera, los creadores de IA escribieron 99 496 líneas de código, y 1478 de esas líneas, el 1,5 %, se modificaron o descartaron antes de finalizar la construcción. Para una construcción, eso equivale a unas 2400 líneas escritas y unas 30 reelaboradas. Esas mismas construcciones perdieron el 21 % de sus minutos por errores propios de los creadores. Alrededor de una quinta parte del tiempo se dedicó a aproximadamente una línea de cada 67, lo que indica que las fallas son pequeñas y que el tiempo se va en encontrarlas. Las correcciones individuales no se cronometraron. Una línea reelaborada es cualquier línea que el creador modificó, sea cual sea la causa, por lo que el 1,5 % es un límite superior del código defectuoso. La plantilla más pesada no pudo medirse, porque sus aplicaciones de ensayo no se conservaron.",
+      "bid": "b86"
+    },
+    {
+      "type": "keystat",
+      "label": "DEL CÓDIGO QUE ESCRIBIÓ LA IA FUE REELABORADO",
+      "value": "1,5 %",
+      "body": "1478 de 99 496 líneas en 41 construcciones con la plantilla ligera. Esas mismas construcciones dedicaron aproximadamente una quinta parte de su tiempo a ese retrabajo.",
+      "bid": "b87"
+    },
+    {
+      "type": "paragraph",
+      "text": "La caída del 40 % o 50 % al 5 % o 10 % es la propia medida de la plantilla ligera: la proporción de una construcción perdida por culpa de la plantilla bajó de alrededor del 46 % a entre el 2 % y el 8 %, cifra que superó el objetivo del 10 % con el que terminó la plantilla más pesada.",
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si uno se remonta a la era digital temprana del desarrollo informático y la ciencia de datos, lo que encontrará es que los humanos quedaban situados como referencia en torno al 40 % o 50 % de retrabajo innecesario en el ámbito técnico. Probablemente exista más literatura sobre la gravedad y la naturaleza de esos errores, y sobre si se deben a equivocación o a omisión.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "La referencia es Boehm y Basili, «Software Defect Reduction Top 10 List», IEEE Computer 34(1), 2001, que sitúa el retrabajo evitable en torno al 40 % o 50 % del esfuerzo de un proyecto de software. Esa cifra es una proporción del esfuerzo del proyecto, por lo que la comparación con los minutos de construcción es indicativa.",
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Podemos comprobar que la IA no solo es una herramienta más rápida, sino que es capaz de reducir la cantidad de errores cometidos, minimizar la gravedad de esos errores y cubrirlos de modo que cualquier error flagrante u obvio se mitigue mediante el proceso de desarrollo desde el principio. Esa ha sido una observación bastante poderosa: saber que el piso se mantiene en torno al 10 %.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Caso del centro de contacto",
+      "bid": "b48"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando combinamos herramientas de IA con herramientas deterministas, como la recuperación sobre datos correctamente indexados, el mínimo baja aún más. Comparamos a los agentes humanos del centro de contacto con la IA, porque buscamos ofrecer algún alivio y apoyo a ese personal.",
+      "author_verbatim": true,
+      "bid": "cc1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Solo cerca del 39 % de las personas que llaman al Gobierno de Alberta consiguen comunicarse en su primer intento, y los centros de contacto solo atienden en horario laboral. Alrededor de 770 000 llamadas al año piden información pública y estándar que se encuentra en el sitio alberta.ca, en formularios publicados o en leyes, reglamentos y políticas. Esas preguntas pueden responderse sin ningún acceso al expediente ni a la información privada de la persona.",
+      "author_verbatim": true,
+      "bid": "cc2"
+    },
+    {
+      "type": "paragraph",
+      "text": "El ministerio emprendió un ejercicio de ascenso de colina. Indexamos más de 6000 páginas de alberta.ca, resumimos más de 1500 formularios y reunimos las leyes, reglamentos y políticas vigentes. La IA reescribió preguntas reales, y las respuestas que daba el personal, con la información personal eliminada. Luego el agente intentaba responder las mismas preguntas.",
+      "author_verbatim": true,
+      "bid": "cc3"
+    },
+    {
+      "type": "paragraph",
+      "text": "No existía una política sobre qué debía considerarse bueno. Consideramos que los habitantes de Alberta solo se sentirían cómodos usando el agente, y nosotros solo nos sentiríamos cómodos haciéndolo público, si podíamos demostrar una experiencia superior para el cliente: más fiable que la de las personas, más rápida, disponible 24/7, multilingüe y respetuosa de la privacidad.",
+      "author_verbatim": true,
+      "bid": "cc4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Partimos de un punto de referencia bajo, en torno al 40 %. A lo largo de más de 4000 pruebas mejoramos de forma recursiva la recuperación y la curaduría del conocimiento, y desarrollamos una mente de varias partes para la IA que separa la escucha, el pensamiento y el habla. Una verificación por código exige que cada importe en dólares, número de teléfono, número de formulario y fecha de una respuesta aparezca en las fuentes.",
+      "author_verbatim": true,
+      "bid": "cc5"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 25.3",
+      "title": "Escuchar, pensar y hablar",
+      "caption": "La pregunta de quien llama pasa por la escucha, el pensamiento y el habla. Una parte rápida responde de inmediato mientras una parte más lenta redacta la respuesta a partir de las fuentes, y una verificación por código confirma cada cifra antes de que hable la voz.",
+      "image": {
+        "src": "public/images/spd47/es/fig-25-3.jpg",
+        "alt": "Un diagrama de flujo de izquierda a derecha: una persona que llama, luego cuadros etiquetados ESCUCHA, HABLANTE RÁPIDO, BÚSQUEDA, PENSADOR LENTO, ADJUDICADOR y VOZ, y de vuelta a la persona. ESCUCHA se agrupa bajo ESCUCHAR; HABLANTE RÁPIDO, BÚSQUEDA, PENSADOR LENTO y ADJUDICADOR bajo PENSAR; VOZ bajo HABLAR.",
+        "image_prompt": "A flow diagram read from left to right. At the far left a simple figure of a person holding a phone. Then six boxes joined by arrows, labelled in order \"ESCUCHA\", \"HABLANTE RÁPIDO\", \"BÚSQUEDA\", \"PENSADOR LENTO\", \"ADJUDICADOR\", \"VOZ\", and a final arrow curving back to the person. A second, shorter arrow runs directly from \"HABLANTE RÁPIDO\" to \"VOZ\". Above the boxes, three brackets group them: the first bracket over \"ESCUCHA\" is labelled \"ESCUCHAR\"; the second bracket over \"HABLANTE RÁPIDO\", \"BÚSQUEDA\", \"PENSADOR LENTO\" and \"ADJUDICADOR\" is labelled \"PENSAR\"; the third bracket over \"VOZ\" is labelled \"HABLAR\". A small shelf of documents sits under \"BÚSQUEDA\". The only words in the image are: ESCUCHA, HABLANTE RÁPIDO, BÚSQUEDA, PENSADOR LENTO, ADJUDICADOR, VOZ, ESCUCHAR, PENSAR, HABLAR. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram"
+      },
+      "bid": "b84"
+    },
+    {
+      "type": "paragraph",
+      "text": "El resultado final fue una precisión del 95,5 % para la IA y del 83,6 % para los agentes humanos en las mismas llamadas. Alrededor de 1 llamada de cada 22 presentó un error de la IA, frente a cerca de 1 de cada 6 por parte del personal.",
+      "author_verbatim": true,
+      "bid": "cc6"
+    },
+    {
+      "type": "table",
+      "title": "Agente de IA y personal en las mismas llamadas",
+      "columns": [
+        "Medida",
+        "Agente de IA",
+        "Personal"
+      ],
+      "rows": [
+        [
+          "Llamadas atendidas sin error",
+          "95.5 %",
+          "83.6 %"
+        ],
+        [
+          "Afirmaciones que fueron erróneas",
+          "0.6 %",
+          "4.6 %"
+        ],
+        [
+          "Respuestas que superaron una revisión a ciegas",
+          "98.5 %",
+          "76.1 %"
+        ]
+      ],
+      "caption": "Las mismas 336 llamadas reales, apartadas del agente mientras lo construíamos. Un modelo hizo la calificación y las personas aún no han revisado una muestra. Las respuestas del personal se calificaron a partir de resúmenes con la información personal eliminada, lo que puede hacer que una respuesta del personal parezca menos completa.",
+      "source": "Resultados de Contact Alberta, 10 de noviembre de 2026.",
+      "bid": "b62"
+    },
+    {
+      "type": "keystat",
+      "label": "AFIRMACIONES ERRÓNEAS",
+      "value": "8 veces menos",
+      "body": "En las mismas llamadas, el 0,6 % de lo que dijo el agente de IA fue erróneo, frente al 4,6 % de lo que dijo el personal.",
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando se cometieron errores, fueron de distinta naturaleza. La IA rara vez cometió un error de transposición, como leer mal un número de teléfono o un número de formulario, y rara vez dio información desactualizada, mientras que las personas recitaban, sin comprobarlo, información que ya había sido reemplazada en la fuente autorizada. A veces las personas dieron consejos incorrectos sobre datos sensibles, como «simplemente póngalo en un correo electrónico». La IA siguió un principio de protección de la privacidad y nunca hizo una recomendación similar. En conjunto, la IA tenía una probabilidad de cometer un error ocho veces menor que la de una persona.",
+      "author_verbatim": true,
+      "bid": "cc7"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las personas lo hicieron mejor en comprensión y contexto. Cuando alguien dice «¿Cómo puedo renovar mi tarjeta?» hay ambigüedad, y la IA a veces no pedía aclaraciones y simplemente respondía por la tarjeta más probable. El personal sabía en qué centro de contacto ministerial trabajaba, por lo que el tema de una llamada era previsible. El personal también disponía de manuales de ejecución que la IA no tenía: los manuales y guías que cada ministerio ha desarrollado como atajo para procedimientos que no figuran en la documentación oficial del gobierno.",
+      "author_verbatim": true,
+      "bid": "cc8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando el personal dio la mejor respuesta, aproximadamente la mitad de las veces la respuesta provenía de uno de esos procedimientos no publicados, y aproximadamente un tercio de las veces el agente había cometido su propio error.",
+      "bid": "cc9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ahí está el crecimiento futuro: cada ministerio puede añadir su orientación interna al conocimiento del agente. En la revisión a ciegas, un modelo aprobó el 98,5 % de las respuestas de la IA y el 76,1 % de las respuestas del personal. Vemos el humor y la ironía de que una IA prefiera a la IA.",
+      "author_verbatim": true,
+      "bid": "cc10"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Suficientemente bueno",
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "Seguimos practicando el ascenso de colina en todo lo que emprendemos. Estos son solo algunos ejemplos. El ascenso de colina es esencial. No debe confiar en su arnés. No debe confiar en su plantilla. No debe confiar en su aplicación ni en su modelo hasta que desarrolle las estrategias para verificarlo de forma recursiva y encontrar esos errores.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "paragraph",
+      "text": "Parte de ello es la supervisión humana. Parte es colocar un modelo en un entorno aislado (sandbox) donde herramientas lógicas puedan demostrar matemáticamente los errores. Y parte es entender cuándo lo suficientemente bueno es suficientemente bueno. En algunos escenarios, no basta con aterrizar un avión el 97 % de las veces. No basta con detenerse correctamente en un paso de peatones el 97 % de las veces. Hay que hacerlo el 100 % de las veces.",
+      "author_verbatim": true,
+      "bid": "b74"
+    },
+    {
+      "type": "paragraph",
+      "text": "Al mismo tiempo, en términos de implementación, considerando todo, una persona razonable necesita mirar la totalidad de la propuesta y comprender si las contrapartidas de mayor calidad sin perfección, con menor costo, mayor velocidad y mayor precisión, son contrapartidas razonables para superar las inquietudes que podamos tener al adoptar estas tecnologías para apoyar un entorno humano de cara al público.",
+      "author_verbatim": true,
+      "bid": "b75"
+    },
+    {
+      "type": "pullquote",
+      "text": "Ninguna herramienta de IA debe ser evaluada o considerada, interna o externamente, a menos que pase por un ejercicio sólido de ascenso de colina.",
+      "cite": "Libro blanco 25 · El ascenso de colina y la automejora recursiva",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "La mayor brecha, en términos de que los gobiernos expresen el uso de la IA a sus partes interesadas o confíen ellos mismos en la IA, es la falta de referencias humanas (benchmarking). Debido a ello, no tenemos una vara de aceptabilidad para la IA, porque a menudo esperamos la perfección frente a un mundo imperfecto, en un protocolo lingüístico imperfecto, y a menudo intentando responder preguntas a personas que quizá ni siquiera sepan cuál es la pregunta en primer lugar. La IA se mueve entonces en esa zona de ambigüedad.",
+      "author_verbatim": true,
+      "bid": "b77"
+    },
+    {
+      "type": "paragraph",
+      "text": "Podemos lograr los resultados que buscamos si también nos tomamos el tiempo de medir a las personas, y como líderes decidimos si podemos expresar y comunicar con precisión los beneficios y contrapartidas que la incorporación de sistemas de IA agéntica o de herramientas de IA en nuestro entorno operativo puede ofrecer.",
+      "author_verbatim": true,
+      "bid": "b78"
+    },
+    {
+      "type": "table",
+      "title": "Libros blancos relacionados",
+      "columns": [
+        "Libro blanco",
+        "Por qué está relacionado"
+      ],
+      "rows": [
+        [
+          "[La Academia de IA: invertir en las personas](/paper/dt725) (libro blanco 13)",
+          "Principios de creación de instrucciones de nivel uno"
+        ],
+        [
+          "[La forma de los datos](/paper/wq3kd) (libro blanco 21)",
+          "Curaduría más que depuración; los expertos deben curar el contenido"
+        ],
+        [
+          "[Medir el fracaso y el éxito](/paper/yu5k9) (libro blanco 16)",
+          "Cómo mide los resultados Alberta"
+        ],
+        [
+          "[Técnico: El arnés anti-deriva](/paper/of1cj) (libro blanco 18)",
+          "Detectar la deriva y los errores"
+        ],
+        [
+          "[La orquestación masiva de agentes](/paper/ilfkw) (libro blanco 24)",
+          "Evaluar equipos de agentes"
+        ],
+        [
+          "Contactar con Alberta",
+          "El caso completo del centro de contacto, que podría abarcar toda esa sección"
+        ]
+      ],
+      "caption": "",
+      "bid": "b80"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "hill-climbing",
+        "evaluation",
+        "quality",
+        "contact-centre"
+      ],
+      "bid": "b81"
+    },
+    {
+      "type": "related",
+      "bid": "b82"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "yu5k9",
+    "dt725",
+    "wq3kd",
+    "of1cj",
+    "ilfkw"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title"
+    ],
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "num_override": "25",
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "294987709",
+  "audio": {
+    "src": "public/audio/es/spd47.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/es/spd47-seg/title.mp3",
+        "dur": 4,
+        "hash": "f4309418537a",
+        "chars": 56
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/es/spd47-seg/subtitle.mp3",
+        "dur": 16,
+        "hash": "71ba7d629b18",
+        "chars": 227
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/es/spd47-seg/abstract.mp3",
+        "dur": 53,
+        "hash": "9e131757a150",
+        "chars": 857
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/es/spd47-seg/b1.mp3",
+        "dur": 2,
+        "hash": "ac08388dba73",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/es/spd47-seg/b2.mp3",
+        "dur": 22,
+        "hash": "c49402e6cb31",
+        "chars": 329
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/es/spd47-seg/b3.mp3",
+        "dur": 30,
+        "hash": "41191251db0b",
+        "chars": 441
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/es/spd47-seg/b4.mp3",
+        "dur": 24,
+        "hash": "9915ed1518f0",
+        "chars": 370
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/es/spd47-seg/b5.mp3",
+        "dur": 30,
+        "hash": "4141b7b53cfa",
+        "chars": 400
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/es/spd47-seg/b6.mp3",
+        "dur": 12,
+        "hash": "95a938eebc2d",
+        "chars": 197
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/es/spd47-seg/b7.mp3",
+        "dur": 2,
+        "hash": "d03e7d62b648",
+        "chars": 18
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/es/spd47-seg/b9.mp3",
+        "dur": 44,
+        "hash": "2c8f8733a7e2",
+        "chars": 690
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/es/spd47-seg/b15.mp3",
+        "dur": 50,
+        "hash": "322e4ea57db1",
+        "chars": 800
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/es/spd47-seg/b16.mp3",
+        "dur": 45,
+        "hash": "fb7003a962c0",
+        "chars": 741
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/es/spd47-seg/b18.mp3",
+        "dur": 35,
+        "hash": "16340a468022",
+        "chars": 551
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/es/spd47-seg/b20.mp3",
+        "dur": 24,
+        "hash": "eac95b1ff4bc",
+        "chars": 380
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/es/spd47-seg/b21.mp3",
+        "dur": 2,
+        "hash": "2cf1f59d0df7",
+        "chars": 23
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/es/spd47-seg/b22.mp3",
+        "dur": 32,
+        "hash": "3544c22f7dce",
+        "chars": 498
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/es/spd47-seg/b23.mp3",
+        "dur": 36,
+        "hash": "8545732a86cc",
+        "chars": 570
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/es/spd47-seg/b24.mp3",
+        "dur": 37,
+        "hash": "5e7e0d3bfe7d",
+        "chars": 570
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/es/spd47-seg/b25.mp3",
+        "dur": 6,
+        "hash": "b20d1e4347d3",
+        "chars": 84
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/es/spd47-seg/b26.mp3",
+        "dur": 2,
+        "hash": "c202ec8b298c",
+        "chars": 16
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/es/spd47-seg/b27.mp3",
+        "dur": 32,
+        "hash": "a6ec2e0d9297",
+        "chars": 508
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/es/spd47-seg/b28.mp3",
+        "dur": 40,
+        "hash": "df755c746254",
+        "chars": 640
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/es/spd47-seg/b29.mp3",
+        "dur": 38,
+        "hash": "ab34da092416",
+        "chars": 580
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/es/spd47-seg/b31.mp3",
+        "dur": 18,
+        "hash": "76de9e40c6e9",
+        "chars": 291
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/es/spd47-seg/b32.mp3",
+        "dur": 3,
+        "hash": "66b8cc908fe4",
+        "chars": 35
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/es/spd47-seg/b33.mp3",
+        "dur": 35,
+        "hash": "1620f086bb29",
+        "chars": 556
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/es/spd47-seg/b34.mp3",
+        "dur": 38,
+        "hash": "c4e44a7eed7e",
+        "chars": 526
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/es/spd47-seg/b35.mp3",
+        "dur": 8,
+        "hash": "045286e4f560",
+        "chars": 125
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/es/spd47-seg/b36.mp3",
+        "dur": 28,
+        "hash": "b7db997e7bab",
+        "chars": 312
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/es/spd47-seg/b38.mp3",
+        "dur": 40,
+        "hash": "f01f129e5e91",
+        "chars": 622
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/es/spd47-seg/b39.mp3",
+        "dur": 44,
+        "hash": "a6395863e1cb",
+        "chars": 597
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/es/spd47-seg/b40.mp3",
+        "dur": 3,
+        "hash": "778dc3c52326",
+        "chars": 36
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/es/spd47-seg/b41.mp3",
+        "dur": 24,
+        "hash": "be65ed631674",
+        "chars": 344
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/es/spd47-seg/b42.mp3",
+        "dur": 23,
+        "hash": "09c4c076e0c5",
+        "chars": 359
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/es/spd47-seg/b85.mp3",
+        "dur": 23,
+        "hash": "cf25b733b4f0",
+        "chars": 349
+      },
+      {
+        "seg": "b86",
+        "src": "public/audio/es/spd47-seg/b86.mp3",
+        "dur": 66,
+        "hash": "37cc482a0739",
+        "chars": 898
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/es/spd47-seg/b44.mp3",
+        "dur": 23,
+        "hash": "90b3581f5833",
+        "chars": 284
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/es/spd47-seg/b45.mp3",
+        "dur": 24,
+        "hash": "39fe1763287d",
+        "chars": 370
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/es/spd47-seg/b46.mp3",
+        "dur": 24,
+        "hash": "d20260ec1094",
+        "chars": 325
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/es/spd47-seg/b47.mp3",
+        "dur": 25,
+        "hash": "2fd0f2ff041a",
+        "chars": 385
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/es/spd47-seg/b48.mp3",
+        "dur": 2,
+        "hash": "4264fbd87a10",
+        "chars": 28
+      },
+      {
+        "seg": "cc1",
+        "src": "public/audio/es/spd47-seg/cc1.mp3",
+        "dur": 17,
+        "hash": "e794b13ef096",
+        "chars": 278
+      },
+      {
+        "seg": "cc2",
+        "src": "public/audio/es/spd47-seg/cc2.mp3",
+        "dur": 30,
+        "hash": "fe36c1ac514e",
+        "chars": 460
+      },
+      {
+        "seg": "cc3",
+        "src": "public/audio/es/spd47-seg/cc3.mp3",
+        "dur": 25,
+        "hash": "b503b2a1dc8b",
+        "chars": 364
+      },
+      {
+        "seg": "cc4",
+        "src": "public/audio/es/spd47-seg/cc4.mp3",
+        "dur": 25,
+        "hash": "b4391c8bdff4",
+        "chars": 377
+      },
+      {
+        "seg": "cc5",
+        "src": "public/audio/es/spd47-seg/cc5.mp3",
+        "dur": 27,
+        "hash": "64d9875aff81",
+        "chars": 428
+      },
+      {
+        "seg": "cc6",
+        "src": "public/audio/es/spd47-seg/cc6.mp3",
+        "dur": 19,
+        "hash": "1fa2cd6d8308",
+        "chars": 236
+      },
+      {
+        "seg": "cc7",
+        "src": "public/audio/es/spd47-seg/cc7.mp3",
+        "dur": 42,
+        "hash": "33b660e6aaa1",
+        "chars": 661
+      },
+      {
+        "seg": "cc8",
+        "src": "public/audio/es/spd47-seg/cc8.mp3",
+        "dur": 35,
+        "hash": "0a80bedae6d4",
+        "chars": 554
+      },
+      {
+        "seg": "cc9",
+        "src": "public/audio/es/spd47-seg/cc9.mp3",
+        "dur": 14,
+        "hash": "b85f87d223a9",
+        "chars": 230
+      },
+      {
+        "seg": "cc10",
+        "src": "public/audio/es/spd47-seg/cc10.mp3",
+        "dur": 22,
+        "hash": "e08d81bbdf87",
+        "chars": 293
+      },
+      {
+        "seg": "b72",
+        "src": "public/audio/es/spd47-seg/b72.mp3",
+        "dur": 2,
+        "hash": "0f26c75e2011",
+        "chars": 22
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/es/spd47-seg/b73.mp3",
+        "dur": 23,
+        "hash": "1298b7e15ded",
+        "chars": 346
+      },
+      {
+        "seg": "b74",
+        "src": "public/audio/es/spd47-seg/b74.mp3",
+        "dur": 31,
+        "hash": "69c97475b63d",
+        "chars": 447
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/es/spd47-seg/b75.mp3",
+        "dur": 25,
+        "hash": "5c2d12ed8e10",
+        "chars": 408
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/es/spd47-seg/b77.mp3",
+        "dur": 34,
+        "hash": "9de2b93780a5",
+        "chars": 526
+      },
+      {
+        "seg": "b78",
+        "src": "public/audio/es/spd47-seg/b78.mp3",
+        "dur": 19,
+        "hash": "0784bc17873b",
+        "chars": 319
+      }
+    ],
+    "duration_sec": 1455
+  },
+  "reading_min": 24
+}

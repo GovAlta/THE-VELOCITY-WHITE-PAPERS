@@ -1,0 +1,82 @@
+{
+  "paper_id": "sh3al",
+  "locale": "fr",
+  "slot": "fig-30-3",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/sh3al/fr/fig-30-3.jpg",
+    "height": 640,
+    "nodes": [
+      {
+        "id": "app",
+        "x": 300,
+        "y": 40,
+        "w": 1000,
+        "h": 90,
+        "title": "L’application demandée par un client",
+        "lines": [
+          "flux de travail et processus, pilotés par le client"
+        ]
+      },
+      {
+        "id": "agent",
+        "x": 300,
+        "y": 200,
+        "w": 1000,
+        "h": 100,
+        "title": "La couche agentique",
+        "lines": [
+          "expérience utilisateur et intégration; construit, teste, déploie et corrige"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "plat",
+        "x": 300,
+        "y": 370,
+        "w": 1000,
+        "h": 100,
+        "title": "Plateformes que le gouvernement possède déjà",
+        "lines": [
+          "ServiceNow, SharePoint, Microsoft 365, authentification Alberta.ca et produits semblables"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "truth",
+        "x": 300,
+        "y": 520,
+        "w": 1000,
+        "h": 80,
+        "title": "Vérité de référence",
+        "lines": [
+          "lois, règlements et politiques"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "truth",
+        "to": "plat",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "plat",
+        "to": "agent",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "agent",
+        "to": "app",
+        "fromSide": "t",
+        "toSide": "b"
+      }
+    ]
+  },
+  "generated_at": "2026-12-07T05:37:20.041Z",
+  "bytes_jpg": 68268,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

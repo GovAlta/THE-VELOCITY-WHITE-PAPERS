@@ -1,0 +1,113 @@
+{
+  "paper_id": "abc5m",
+  "locale": "en",
+  "slot": "fig-workflow",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/abc5m/en/fig-workflow.jpg",
+    "height": 520,
+    "nodes": [
+      {
+        "id": "s",
+        "x": 40,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Web search",
+        "lines": [
+          "Brave or Perplexity",
+          "searches the internet"
+        ]
+      },
+      {
+        "id": "r",
+        "x": 440,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Reader agent",
+        "lines": [
+          "reads the results"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "st",
+        "x": 840,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Strategist agent",
+        "lines": [
+          "prepares a strategy"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "i",
+        "x": 1240,
+        "y": 70,
+        "w": 320,
+        "h": 120,
+        "title": "Image generation",
+        "lines": [
+          "creates an infographic"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "d",
+        "x": 440,
+        "y": 300,
+        "w": 330,
+        "h": 120,
+        "title": "Database retrieval",
+        "lines": [
+          "fetches the records"
+        ]
+      },
+      {
+        "id": "t",
+        "x": 840,
+        "y": 300,
+        "w": 330,
+        "h": 120,
+        "title": "Table",
+        "lines": [
+          "populated from the database"
+        ],
+        "tone": "navy"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "s",
+        "to": "r"
+      },
+      {
+        "from": "r",
+        "to": "st"
+      },
+      {
+        "from": "st",
+        "to": "i"
+      },
+      {
+        "from": "d",
+        "to": "t"
+      },
+      {
+        "from": "st",
+        "to": "t",
+        "fromSide": "b",
+        "toSide": "t",
+        "dashed": true
+      }
+    ],
+    "note": "EACH BLOCK IS ONE STEP. A PERSON CAN READ THE WORKFLOW LIKE A BLUEPRINT, RUN IT AGAIN AND SHARE IT."
+  },
+  "generated_at": "2026-11-30T22:37:46.894Z",
+  "bytes_jpg": 56780,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

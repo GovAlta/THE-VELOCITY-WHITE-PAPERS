@@ -1,0 +1,1343 @@
+{
+  "id": "sl4pe",
+  "num": "26",
+  "sequence": "26 of 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "Slop as the Enemy",
+  "subtitle": "Unvetted AI output, passed from person to AI and back, corrupts what an organization knows. Three single-sentence prompts give an analysis its provenance, its pedigree and a method that can be recreated.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 24,
+  "status": "Published",
+  "tags": [
+    "slop",
+    "provenance",
+    "methodology",
+    "prompting",
+    "records"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta treats slop, unvetted and unverifiable AI output, as the enemy, and teaches staff three single-sentence prompts that give every analysis provenance, pedigree and a recreatable methodology.",
+  "hero_image": {
+    "src": "public/images/sl4pe/en/hero.jpg",
+    "alt": "A long wall in a records room. At the left an original document sits under a glass dome on a plinth. A row of photocopies is pinned along the wall to its right, each paler and more blurred than the last, until the final sheets are nearly blank. An archivist with a lamp walks back along the row toward the original.",
+    "image_prompt": "An editorial cover illustration of a long wall in a government records room. At the left, one original document lies under a glass dome on a plinth, crisp and dark. To its right, a row of photocopies is pinned along the wall, each copy made from the one before it and each one paler and more blurred, until the last sheets at the far right are nearly blank. A single archivist walks back along the row toward the original, carrying a lamp. Tall shelves of file boxes in the background. Muted Alberta cream palette, deep navy line work, rust accents on the glass dome's base and the pins, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "sl4pe-tldr",
+    "title": "Slop as the Enemy",
+    "locale": "en",
+    "owner_id": "sl4pe",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Slop as the Enemy",
+        "visual": "image",
+        "caption": "Paper 26 · Slop as the Enemy",
+        "subcaption": "You can never unphotocopy a document back to its original source.",
+        "image": {
+          "src": "public/images/sl4pe/en/hero.jpg",
+          "alt": "A long wall in a records room. At the left an original document sits under a glass dome on a plinth. A row of photocopies is pinned along the wall to its right, each paler and more blurred than the last, until the final sheets are nearly blank. An archivist with a lamp walks back along the row toward the original.",
+          "image_prompt": "An editorial cover illustration of a long wall in a government records room. At the left, one original document lies under a glass dome on a plinth, crisp and dark. To its right, a row of photocopies is pinned along the wall, each copy made from the one before it and each one paler and more blurred, until the last sheets at the far right are nearly blank. A single archivist walks back along the row toward the original, carrying a lamp. Tall shelves of file boxes in the background. Muted Alberta cream palette, deep navy line work, rust accents on the glass dome's base and the pins, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "Slop as the Enemy. Slop is the unvetted and unverifiable output from the system, and it comes more often from a missing methodology than from the AI.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Errors compound",
+        "visual": "stat",
+        "caption": "Summaries of summaries",
+        "visual_config": {
+          "stat_value": "81.5%",
+          "stat_label": "of what is true is left after four passes, if each pass keeps 95%"
+        },
+        "text": "AI models make mistakes about 5% of the time, and those errors compound as unvetted output passes from colleague to colleague and AI to AI. The organization loses the provenance of its facts from ground truth upwards.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Three prompts",
+        "visual": "stat",
+        "caption": "One sentence each",
+        "visual_config": {
+          "stat_value": "3",
+          "stat_label": "prompts: a bibliography, a deterministic script that proves every fact, and a methodology appendix"
+        },
+        "text": "Three single-sentence prompts radically transform what a person produces: a bibliography that would withstand audit, a deterministic script that proves all facts and their origin, and a methodology appendix for future recreation.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Refuse it",
+        "visual": "stat",
+        "caption": "For leaders",
+        "visual_config": {
+          "stat_value": "Provenance and pedigree",
+          "stat_label": "where information came from, and how reliable that origin is"
+        },
+        "text": "Leaders must refuse information that comes without provenance and pedigree. There is no silver bullet. This is a new skill, and we must take it seriously.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Slop Problem"
+    },
+    {
+      "n": "03",
+      "title": "Corrupted Memory"
+    },
+    {
+      "n": "04",
+      "title": "Slop in the Workplace"
+    },
+    {
+      "n": "05",
+      "title": "Methodology Over Capability"
+    },
+    {
+      "n": "06",
+      "title": "Three Prompts"
+    },
+    {
+      "n": "07",
+      "title": "Applications as the Contrast"
+    },
+    {
+      "n": "08",
+      "title": "Diligence and Refusal"
+    },
+    {
+      "n": "09",
+      "title": "Prompts in the Academy"
+    },
+    {
+      "n": "10",
+      "title": "Policy and Training"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "AI models are prone to make mistakes as much as 5% to 10% of the time, and those errors compound as unvetted output passes from colleague to colleague and AI to AI.",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T00:24:16.901Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "AI summaries saved back into our records are picked up by the next AI as truth, and the organization loses the provenance of its facts from ground truth upwards. Slop comes more often from a missing methodology than from the AI, and human slop is no better. AI accelerates the speed at which this low-quality content is generated, and can corrupt systems of truth. Several times this year, we have had to rebuild reports and business cases from first principles because slop had seeped into the documents that were being picked up by our systems.",
+      "author_verbatim": true,
+      "bid": "b3",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T00:25:44.440Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The relaunched Alberta AI Academy now teaches three prompts: a bibliography, a deterministic script that proves every fact, and a methodology appendix. Leaders must refuse information that comes without provenance and pedigree.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "SINGLE-SENTENCE PROMPTS",
+      "value": "3",
+      "body": "A bibliography, a deterministic script that proves every fact, and a methodology appendix give an analysis provenance, pedigree and a method that can be recreated.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Slop Problem",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have adopted AI and advocated broadly for its use, and people adopt these technologies with different amounts of care. People who work with a reasonable amount of care and diligence continue to do so. Some people see AI as an easy handoff, where AI does all of the work and they can offload their thinking, their cognition, to an agent. Using the tool this way frequently results in a degradation of carefulness and due diligence.",
+      "author_verbatim": true,
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "Methods of measuring slop are identified clearly in the Level 3 curriculum of the Alberta AI Academy, where slop can be measured against multiple criteria.",
+      "author_verbatim": true,
+      "bid": "b8",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:26:57.019Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "With these methods, we have measured various models and AI-enabled systems. Through tens of thousands of tests run for the Academy, on the models themselves through the enterprise platforms, the system is prone to making mistakes around 5% of the time in common implementations and tools. It is possible to do better. Hill climbing, the process of refining your systems to reach toward 100% accuracy, is possible, but requires tuning and diligence in each implementation. Depending on the use case, 5% can be acceptable or it can be egregious, and it is not up to the technology to decide which.",
+      "author_verbatim": true,
+      "bid": "b9",
+      "edit_count": 3,
+      "last_edited": "2026-12-06T00:29:11.670Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quality and accuracy matter. You can't land a plane 95% of the time and expect to be celebrated as a good pilot. You can't brief your minister and have only 95% of the information accurate. We are under no illusions that every briefing is, and has always been, 100% accurate: briefings are coloured by interpretation and context, and they pass through many human filters.",
+      "author_verbatim": true,
+      "bid": "b10",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:28:45.740Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "We do not think the gap in accuracy from AI can ever be fully closed, because of the loose structure of the English language as the protocol for talking to these models. The 95% is also the model's benchmark. It assumes that the person communicates their intent perfectly, that the data is perfect and that the person was briefed with the truth, which is rarely if ever the case.",
+      "author_verbatim": true,
+      "bid": "b11",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:29:42.110Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The errors compound: 0.95 times 0.95 times 0.95 times 0.95. A person takes an unvetted AI output that a colleague passed to them and runs it through their own AI, and the next person does the same. What is lost is the provenance of all of the facts, from ground truth upwards, as people rely on summaries to produce more summaries.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 26.1",
+      "title": "How 5% compounds",
+      "caption": "If each pass keeps 95% of what is true, four passes keep 81.5% and ten passes keep 59.9%. The bars are arithmetic and are drawn to scale; we have not measured the loss in real documents.",
+      "image": {
+        "src": "public/images/sl4pe/en/fig-26-1.jpg",
+        "alt": "Five horizontal bars drawn to scale: ground truth 100%, after one pass 95.0%, after two passes 90.3%, after four passes 81.5%, and after ten passes 59.9%, the shortest bar, in rust.",
+        "image_prompt": "Drawn by code, not by an image model, so the bars are to scale. Script: scripts/draw-hours-bars.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "E. M. Forster wrote The Machine Stops, published in 1909, about a time when people would be more interested in the interpretation of the interpretation of ground truth than in ground truth itself. Common culture shows it now, where people react to a reaction to a reaction to a thing, and we see some version of that in the AI office space.",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "The enemy is what we call slop: the unvetted and unverifiable output from the system. Our working definition is content a human prompts and produces with an AI that gives an answer without establishing a methodology, either in how the answer was produced or in how it is reported.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Human slop is no better, and arguably worse. We are skeptical of AI at this point, which forces us to hold AI to a higher standard, while human slop is ignored or accepted in a way that AI slop is not. People often create a briefing and provide answers without ever showing their methodology, and that is equivalent slop to what the machine produces.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Corrupted Memory",
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem this paper defines is not about building applications. The people who build applications understand the rigour that is needed, and the system has checks and balances at multiple checkpoints, with input from the privacy team, the cyber team and many other teams.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "What has reared its ugly head through the mass adoption of AI is the briefing note, the policy position or the recommendation that is not accompanied by any such analysis. If we do not establish a culture that demands traceability, information degrades.",
+      "author_verbatim": true,
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "We can readily see how this degradation can happen. AI-generated summaries are created by staff using productivity tools and saved back to SharePoint. The next staff member uses AI to ask a question, and this degraded version is retrieved and cited as truth, summarized again and saved back again. Copilot is the most integrated enterprise AI tool we have, and staff go to Copilot and say: tell my deputy minister what he wants to know about this topic. The AI is unable to distinguish between a colleague's sloppy AI output and the truth, and the next pass corrupts the information further.",
+      "author_verbatim": true,
+      "bid": "b20",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T00:31:48.199Z"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 26.2",
+      "title": "How a summary becomes a source",
+      "caption": "The loop that removes provenance from a record.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "A summary is written",
+            "desc": "A person asks an AI to summarize a topic. The summary does not record its sources."
+          },
+          {
+            "title": "The summary is saved",
+            "desc": "The summary goes into the shared records beside the documents it came from."
+          },
+          {
+            "title": "The next AI finds it",
+            "desc": "A colleague asks an AI about the same topic. The AI finds the summary and treats it as truth."
+          },
+          {
+            "title": "The summary is summarized",
+            "desc": "The new answer is saved back, and the next request starts from it."
+          }
+        ]
+      },
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cognitive drift used to happen over generations, and it now happens over a matter of days. A person may be able to say how they produced a document, but they cannot say what sources it used, because they did not record them, and those sources do not say where their own sources were. The result is a general decline in intelligence across an organization.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a different kind of loss of corporate memory. We used to lose corporate memory when a person left, retired or moved on and took their knowledge with them, which was an undocumented loss. Now we have the corruption of memory, on record as being truth. The sources of authority, such as a briefing note or a decision point for a deputy minister or a minister, are themselves suspect, and AI can never detangle fact from interpretation for us.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "table",
+      "title": "Two kinds of lost memory",
+      "columns": [
+        "",
+        "Before AI",
+        "With unvetted AI output"
+      ],
+      "rows": [
+        [
+          "How memory is lost",
+          "A person leaves or retires and takes their knowledge with them",
+          "Summaries of summaries are saved as records"
+        ],
+        [
+          "What the record holds",
+          "Nothing: the loss is undocumented",
+          "A corrupted version, on record as truth"
+        ],
+        [
+          "How fast it happens",
+          "Over generations",
+          "Over days"
+        ],
+        [
+          "The remedy",
+          "Ask the people who remain",
+          "Go back to first principles: the law, the regulations, the policies"
+        ]
+      ],
+      "caption": "The author's comparison. We have not measured either kind of loss.",
+      "source": "The author, November 2026.",
+      "bid": "b24"
+    },
+    {
+      "type": "pullquote",
+      "text": "You can never unphotocopy a document back to its original source.",
+      "cite": "Paper 26 · Slop as the Enemy",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "The only thing to do at that point is to go back to first principles: the law, the regulations and the policies. We would have to reboot the government from its 'BIOS', which is its legislative founding, to recreate truth. What is left is a morass of data, a corrupted gene pool of information, that we will have to excise from our collective body of knowledge like a rapidly growing cancer.",
+      "author_verbatim": true,
+      "bid": "b26",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:32:41.291Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "In fairness to history, we cannot say that the decades of material in our SharePoint from before the AI era are truthful. The effort to produce that information was harder, and the information was more scrutinized. With the velocity and volume of the information we have now, we are getting ourselves into trouble.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "The counterpart is: don't let it happen. Better tools, training and methodology can prevent people from contributing poor-quality work through a lack of basic diligence, and from contributing to the mass corruption of what it means for government to understand what truth even is.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Slop in the Workplace",
+      "bid": "b29"
+    },
+    {
+      "type": "paragraph",
+      "text": "Over the first year of mass adoption, and mostly in the last six months, we have seen slop emerge several times.",
+      "author_verbatim": true,
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Staff were asked to contribute to official reports, and some of the evidence they contributed was generated with Copilot and could not be defended by the staff who contributed it. When we tried to go back to first principles, the recency bias of the AI brought up the corrupted document. Any AI would suffer from that, so we are not singling Copilot out. Copilot does not save the provenance of what it generates unless it is prompted to, so the information was indefensible, and we deleted it and returned to first principles.",
+      "author_verbatim": true,
+      "bid": "b31",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:05:26.919Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first principles in the logging system no longer agreed with what the summaries reported after multiple rounds. We cannot quantify the drift, and anecdotally it was significant. It gave the author cause for concern that we were looking at the canary in the coal mine of what may come a year or two from now.",
+      "author_verbatim": true,
+      "bid": "b32",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:05:45.997Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have seen slop in the technical domain, where developers attempt to move quickly, skip integral steps and do not use the correct harness.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have seen it in intake and business cases. Business cases are now often generated with AI, and we then analyze them with AI. When we pass a charter back to the customer to sign, the customer says the charter is not factual. In one case we traced an error back to the original meeting transcript, where someone misspoke and said the wrong name of an application, a vendor or a system. The AI trusts the human in the loop, so the error became enshrined as fact, and then enshrined in a deeper requirement, and on and on.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "When the loss of fidelity becomes obvious, people say that AI is garbage, that the AI made a mistake, that the AI hallucinated. There is no ability to retrace our steps: the water has washed the footprints clean from the sand. In several cases we have had to redo work all the way back to first principles.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 26.3",
+      "title": "Footprints washed from the sand",
+      "caption": "When output passes between people and AI without its sources, the trail back to the original fact is gone.",
+      "image": {
+        "src": "public/images/sl4pe/en/fig-26-3.jpg",
+        "alt": "An illustration of a wide beach at dusk. A line of footprints leads across the sand toward the sea and stops where a wave has washed the sand smooth. A small figure in a rust coat stands at the end of the footprints, looking down.",
+        "image_prompt": "An editorial illustration of a wide, empty beach at low light. A single line of footprints leads from the lower left toward the sea, and a wave sliding up the sand has washed the far half of the trail smooth, so the footprints stop. One small figure in a rust coat stands at the end of the remaining prints, looking back along them. Muted Alberta cream palette, deep navy line work, archival print quality. Wide aspect. Absolutely no text, no labels, no arrows, no captions, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same thing happens in human slop. AI can do this analysis in reverse on human projects that are in flight, and it finds the same drift across them, which has caused us significant anxiety about what the human teams are doing and understanding. In this instance, AI can also detect the breakdown in fact over a large corpus of data, and can defend against slop as readily as it causes it.",
+      "author_verbatim": true,
+      "bid": "b37",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:51:42.245Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "AI-induced slop is most often caused by the transposition back and forth between humans and AI without a careful handoff of provenance, like a book translated back and forth between languages. AI alone, with the proper configuration, can be tuned to be nearly slop-free, and in many instances AI can carry the thread much longer than people can. You just need to know what to ask for and have a clear anti-slop methodology.",
+      "author_verbatim": true,
+      "bid": "b38",
+      "edit_count": 3,
+      "last_edited": "2026-12-06T00:52:57.788Z"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Methodology Over Capability",
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "With diligence, it is possible to achieve 100% reliability with AI in a broad number of use cases. The best road to 100% is to build an AI-integrated workflow that has AI checks and deterministic checks. These methods can readily keep slop at bay.",
+      "author_verbatim": true,
+      "bid": "b40",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:53:23.250Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ask an AI how many forest fires we had in 2025. In a workflow built this way, the AI does not answer from its inherent capabilities. It first writes a piece of code or executes a logical function, and then reports the result.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "We saw the difference while building an Academy lesson. An agent that researched the web for the number of wildfires in Alberta in 2025 gave a different count on each run, and no count matched the open data file. A script run on the open data file gave the same count, 1,223, every time.",
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "Level 2 of the Academy teaches that diligence, along with the Agent Builder Console, which strings together probabilistic and deterministic steps. [Rebuilding the Academy](/paper/r8kvd) (Paper 36) describes the Academy, and [ABC: Simple Machines of Intelligence](/paper/abc5m) (Paper 32) describes the console.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "For a couple of years the best models in the world could not say how many R's there are in 'strawberry'. People still post examples like it, and pick these pedantic little failings as proof that AI is stupid. Had anyone asked for a one-line Python script that breaks apart any word and counts any letter, the AI would likely have answered 100% of the time, and the strawberry problem would have been deemed solved years earlier.",
+      "author_verbatim": true,
+      "bid": "b44",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:34:36.433Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "That is a human failing. People expected the AI to have an undocumented, inherent capability that they do not understand in themselves. Ask a person how many S's there are in Mississippi, and the person spells the word out loud and counts on their fingers. Therein lies the exact answer to how we should prompt the AI. Expecting the AI to perform these feats magically, lazily, instead of being a companion to it and providing the method we would use ourselves, is evidence of sloppy thinking.",
+      "author_verbatim": true,
+      "bid": "b45",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:34:48.915Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The six-fingered hand of early image generation was a hallmark of the same kind. It stopped without fanfare, gradually and quietly, and no one can point to the model or the time when it stopped. The author speculates, and it can never be proven, that the old argument over whether a person has five fingers or four fingers and a thumb entered the models as a linguistic corruption, because the count wandered between five and six and was rarely two, three, seven or eight.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "AI also fails in scenarios where even people would not agree. Two people faced with identical facts will interpret them differently, so one person's 100% might not be another person's 100%, and that adds to the compounding.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "Slop emerges when people are unclear about what good looks like: what success looks like, and what truth looks like. A person who does not define their perception of truth and accuracy as ground rules for an analysis cannot demonstrate, to their own satisfaction or anyone else's, that the answer is truthful.",
+      "author_verbatim": true,
+      "bid": "b48"
+    },
+    {
+      "type": "pullquote",
+      "text": "It is the lack of methodology more often than not that creates slop.",
+      "cite": "Paper 26 · Slop as the Enemy",
+      "author_verbatim": true,
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "People do not really know what an AI can do on its own merits, and the AI does not know enough about itself to say yes or no. A careful user defines the problem and the task in a way that is compatible with the capabilities of the model, and that is only possible through frequent and constant use.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "Early GPS was fallible, and people did not trust it. Modern GPS knows the traffic across the whole city and receives reports in real time from thousands of other drivers, so it is far more reliable than a person. A GPS used to tell a driver the route, and now it reports on the driver's function within a larger system.",
+      "author_verbatim": true,
+      "bid": "b51",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:06:09.249Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "AI is in its 'early GPS' phase: it still makes mistakes, so we are skeptical. The time will come when its capabilities are so good that most people cease to wonder how it works and treat it like a magical box. It might be right, but you don't know how. That is the path to the loss of agency and of the understanding of how things work.",
+      "author_verbatim": true,
+      "bid": "b52",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:35:37.721Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have made that trade in technology for decades. Few of us can explain D-RAM, a CPU, what the BIOS does or how an operating system is compiled. A person who loses their phone in a city where they have lived for years may not know the best way home, which a couple of decades ago would have been impossible. We have traded knowledge for convenience.",
+      "author_verbatim": true,
+      "bid": "b53",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:35:45.473Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The choice now is whether we are specific about how things should be done and measure them, or whether we delegate the answers to AI wholesale and accept them, like the GPS, no matter their failings. If we value the accuracy of our data, we need to insist on a level of quality and assurance over the long term.",
+      "author_verbatim": true,
+      "bid": "b54",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:55:18.811Z"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Three Prompts",
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "People are being told to use AI, so they use it, and many delegate the thoughtfulness and accept the answer without question or scrutiny. Three prompts change that. Each is a single sentence, added to the end of any interaction with AI.\n\nThe three prompts are below.\n\nPrompt number 1: \"Produce this analysis, and by contract or by charter you must produce a bibliography in a specific format, which is clear and would withstand audit and scrutiny.\" This requires the traceability of every fact in the output, so it can be audited back to source.\n\nPrompt number 2: \"Assume nothing and write a deterministic script to prove all facts and their origin.\" This prevents the AI from causing the 'strawberry' problem of inferring an answer instead of just calculating it.\n\nPrompt number 3: \"Archive this methodology and provide a methodology paper appendix for future recreation.\" This is perhaps the most important, as it lays down the steps to get back to this point, and the assumptions made along the way. Here, a human or an AI auditor can judge the process post hoc to find flaws or refine the system for next time. This provides the road back to ground truth, even if that road passes through multiple other documents, provided they all share the methodology.",
+      "author_verbatim": true,
+      "bid": "b56",
+      "edit_count": 4,
+      "last_edited": "2026-12-06T00:57:48.482Z"
+    },
+    {
+      "type": "table",
+      "title": "The three prompts",
+      "columns": [
+        "Prompt",
+        "What it gives"
+      ],
+      "rows": [
+        [
+          "Produce this analysis, and by contract or by charter you must produce a bibliography in a specific format, which is clear and would withstand audit and scrutiny.",
+          "Provenance: the analysis shows where each fact came from."
+        ],
+        [
+          "Assume nothing and write a deterministic script to prove all facts and their origin.",
+          "Proof: each fact is checked by code, and the quality of the result goes higher."
+        ],
+        [
+          "Archive this methodology and provide a methodology paper appendix for future recreation.",
+          "A method that another person can run again."
+        ]
+      ],
+      "caption": "The Level 1 handout Three Prompts Against Slop carries the prompts in these words.",
+      "source": "The author, November 2026.",
+      "bid": "b57"
+    },
+    {
+      "type": "paragraph",
+      "text": "Three single-sentence prompts radically transform what a person produces.",
+      "author_verbatim": true,
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "As AI usage by executives becomes more common, many should request raw information with its provenance and its pedigree rather than a final briefing note from Copilot or Gemini. Provenance is the origin of the information. Pedigree is the value and reliability of that origin, because knowing where information came from does not make it good. With both, a leader can choose how far to trust the source as authoritative.",
+      "author_verbatim": true,
+      "bid": "b59",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T00:07:31.371Z"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Applications as the Contrast",
+      "bid": "b60"
+    },
+    {
+      "type": "paragraph",
+      "text": "Applications show what this rigour looks like. Many people pejoratively call an application vibe coded when AI produced it and its creator is not a coder. That is increasingly acceptable if and only if the application comes with an independently generated audit, which demonstrates the fidelity of the application against all standards, its provenance and the decisions made early in its design.",
+      "author_verbatim": true,
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "The audit asks whether the application was built with the Government of Alberta's harnesses, standards and templates, and whether it passed all audits, including the cybersecurity audits. It asks whether the application withstands scrutiny, with a clear architecture that would allow its recreation, a play-by-play of all the steps and an auditable inventory of the prompts used to create it. It asks whether the data model and the data retention align with our protection of privacy and information retention standards.",
+      "author_verbatim": true,
+      "bid": "b62",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:07:42.875Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "An application built by a software engineer and one vibe coded by a business user are equally useless if either is delivered without that pedigree and provenance. With AI as the coding assistant, an application can be recreated from first principles, from first thoughts all the way through to fruition, and every step can be audited. An AI-built application with this certification is more trustworthy than a human-written application without it.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "Who the auditor is remains open: an AI agent, a separate model, or a record left for a human auditor to scrutinize. That is a question of who watches the watchers, and it matters less than a methodology that can be defended and explained, time and again, to any audience.",
+      "author_verbatim": true,
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "More and more, this is how we use the Keystone Harness, supported by our digital design and delivery team, which makes these checks and the documentation of the build non-negotiable. Every commit to GitHub passes a battery of tests and evaluations of its documentation and its security controls before it is deemed to have passed. Our intent is that no Government of Alberta application is built without those certifications. [The Well-Built Harness](/paper/p7p2k) (Paper 6) describes such a process.\n\nIf we can do this for application development, we can also do it for other kinds of knowledge work. But it requires the human to be diligent and to hold themselves and the AI to the same kind of high standard that is needed to produce an enterprise application.",
+      "author_verbatim": true,
+      "bid": "b65",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T00:37:48.885Z"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Diligence and Refusal",
+      "bid": "b66"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything about this is hard, because it depends on people's diligence.",
+      "author_verbatim": true,
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "People in decision-making roles have to refuse to accept information without the evidence. A briefing that nobody can trace is like an application that nobody can say was built to a standard. We should not accept it, and accepting it should become a forbidden part of how we work.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is no technical silver bullet or enhancement to AI which will solve this problem. Working this way requires building new skills and good habits, and we must take it seriously. We can harvest the value of AI, and the stakes go higher along the way, because lazy people can corrupt an organization invisibly. Fact becomes myth represented as authority, we lose the ability to defend our knowledge, and all the information in our systems becomes suspect.",
+      "author_verbatim": true,
+      "bid": "b69",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:38:28.651Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Records management may face a vast sea of data that is deeply untrustworthy. More advanced AI systems may have to cleanse our data holdings: purge that knowledge, or rank it as circumstantial and refuse to use it in our AI tools.",
+      "author_verbatim": true,
+      "bid": "b70"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Prompts in the Academy",
+      "bid": "b71"
+    },
+    {
+      "type": "paragraph",
+      "author_verbatim": true,
+      "bid": "ac1",
+      "text": "How this is solved is the Alberta AI Academy teaching people to use the right micro prompts, and ensuring that provenance and pedigree are an integral part of how people work. The three prompts are part of our new, relaunched Alberta AI Academy."
+    },
+    {
+      "type": "paragraph",
+      "bid": "ac2",
+      "text": "In Level 1, the lesson on prompts for everyday government work gives every learner a handout, Three Prompts Against Slop, with the three prompts word for word. In Level 3, a lesson of 70 minutes called Avoiding Slop shows what slop is, how to spot slop in writing and in code, and how to hill climb prompts and reviews until the output is clean."
+    },
+    {
+      "type": "paragraph",
+      "text": "On one task in our testing, a line that told the tool to write and run code to check its answer took fully correct answers from 97.5% to 100%. That line is the second prompt in practice.",
+      "bid": "b73"
+    },
+    {
+      "type": "paragraph",
+      "author_verbatim": true,
+      "bid": "ac3",
+      "text": "The author has set an expectation with his management team that they are able to prove their information. That expectation is not yet deeply applied across the growing body of AI uses, and leaders must lead by example, show how to apply these methods, and refuse to accept that which does not meet this level of rigour.",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T00:39:41.021Z"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "Policy and Training",
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "This paper is ringing the bell on the issue, so that we can build policy around the use of AI, ensure that training is correctly developed and set expectations for staff.",
+      "author_verbatim": true,
+      "bid": "b77"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine receiving a briefing note as a leader that defines the information and comes with a bibliography, a timeline and a mind map of the source of the information. The leader could understand its exact pedigree, and the briefing note could be recreated from first principles at any point in the future. The mind map and the timeline would drive deeper and deeper into source and distrust anything that could not be grounded. Provenance becomes the fundamental quality check on any artifact that a human and an AI generate together.",
+      "author_verbatim": true,
+      "bid": "b78"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 26.4",
+      "title": "The briefing note of the future",
+      "caption": "A briefing note that comes with a bibliography, a timeline and a mind map, each of which leads to sources with their provenance and pedigree, and from there to first principles.",
+      "image": {
+        "src": "public/images/sl4pe/en/fig-26-4.jpg",
+        "alt": "A diagram. A box labelled The briefing note leads down to three boxes: Bibliography, Timeline and Mind map of sources. The three lead down to one box, Sources, each with provenance and pedigree, which leads to a rust box, First principles: the law, the regulations, the policies.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec, not by an image model. Script: scripts/draw-diagram.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b79"
+    },
+    {
+      "type": "paragraph",
+      "text": "Two pieces of work remain: a method to measure slop, and a way for AI to cleanse the data holdings that are already corrupted. The Academy shows staff how to undertake both of these activities and drive effective and responsible use through a range of different activities.\n\nNow it is up to your organization to implement these standards before slop washes away your corporate knowledge.",
+      "author_verbatim": true,
+      "bid": "b80",
+      "edit_count": 2,
+      "last_edited": "2026-12-06T00:41:13.697Z"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[Rebuilding the Academy](/paper/r8kvd) (Paper 36)",
+          "The relaunched Academy and Level 2"
+        ],
+        [
+          "[Hill Climbing and RSI](/paper/spd47) (Paper 25)",
+          "Deterministic checks and measuring quality"
+        ],
+        [
+          "[The Well-Built Harness](/paper/p7p2k) (Paper 6)",
+          "What a harness is"
+        ],
+        [
+          "[ABC: Simple Machines of Intelligence](/paper/abc5m) (Paper 32)",
+          "The Agent Builder Console"
+        ]
+      ],
+      "caption": "",
+      "bid": "b82"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "slop",
+        "provenance",
+        "methodology",
+        "prompting",
+        "records"
+      ],
+      "bid": "b83"
+    },
+    {
+      "type": "related",
+      "bid": "b84"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "r8kvd",
+    "spd47",
+    "p7p2k"
+  ],
+  "audio": {
+    "src": "public/audio/en/sl4pe.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/sl4pe-seg/title.mp3",
+        "dur": 3,
+        "hash": "51cbe7292fd3",
+        "chars": 26
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/sl4pe-seg/subtitle.mp3",
+        "dur": 14,
+        "hash": "372a6f5f7112",
+        "chars": 203
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/sl4pe-seg/abstract.mp3",
+        "dur": 16,
+        "hash": "03fdf8c8b00d",
+        "chars": 224
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/sl4pe-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/sl4pe-seg/b2.mp3",
+        "dur": 12,
+        "hash": "ffe7b9eebe86",
+        "chars": 164
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/sl4pe-seg/b3.mp3",
+        "dur": 34,
+        "hash": "6dcf42adba41",
+        "chars": 546
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/sl4pe-seg/b4.mp3",
+        "dur": 16,
+        "hash": "65f82e511a88",
+        "chars": 227
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/sl4pe-seg/b6.mp3",
+        "dur": 1,
+        "hash": "da88d0420ff8",
+        "chars": 17
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/sl4pe-seg/b7.mp3",
+        "dur": 26,
+        "hash": "924493176282",
+        "chars": 433
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/sl4pe-seg/b8.mp3",
+        "dur": 10,
+        "hash": "556a1dddcb90",
+        "chars": 155
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/sl4pe-seg/b9.mp3",
+        "dur": 40,
+        "hash": "6a01ac149414",
+        "chars": 595
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/sl4pe-seg/b10.mp3",
+        "dur": 25,
+        "hash": "c9d526cea6f6",
+        "chars": 371
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/sl4pe-seg/b11.mp3",
+        "dur": 23,
+        "hash": "f31494118eb1",
+        "chars": 379
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/sl4pe-seg/b12.mp3",
+        "dur": 25,
+        "hash": "32073965d888",
+        "chars": 331
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/sl4pe-seg/b14.mp3",
+        "dur": 22,
+        "hash": "2c808a094352",
+        "chars": 340
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/sl4pe-seg/b15.mp3",
+        "dur": 19,
+        "hash": "a412e03b7ec7",
+        "chars": 280
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/sl4pe-seg/b16.mp3",
+        "dur": 23,
+        "hash": "d99a8c3ee0ee",
+        "chars": 350
+      },
+      {
+        "seg": "b17",
+        "src": "public/audio/en/sl4pe-seg/b17.mp3",
+        "dur": 1,
+        "hash": "fa680fdb4057",
+        "chars": 17
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/sl4pe-seg/b18.mp3",
+        "dur": 16,
+        "hash": "81e0775af099",
+        "chars": 273
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/sl4pe-seg/b19.mp3",
+        "dur": 16,
+        "hash": "9836dd3fed1c",
+        "chars": 253
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/sl4pe-seg/b20.mp3",
+        "dur": 37,
+        "hash": "e26ba4af70d1",
+        "chars": 591
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/sl4pe-seg/b22.mp3",
+        "dur": 22,
+        "hash": "50625be18bf6",
+        "chars": 355
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/sl4pe-seg/b23.mp3",
+        "dur": 28,
+        "hash": "1006938062eb",
+        "chars": 448
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/sl4pe-seg/b26.mp3",
+        "dur": 25,
+        "hash": "6763392fc2b6",
+        "chars": 391
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/sl4pe-seg/b27.mp3",
+        "dur": 19,
+        "hash": "fa5aad286ca9",
+        "chars": 314
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/sl4pe-seg/b28.mp3",
+        "dur": 17,
+        "hash": "2d141b72832a",
+        "chars": 280
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/sl4pe-seg/b29.mp3",
+        "dur": 2,
+        "hash": "69f211060522",
+        "chars": 22
+      },
+      {
+        "seg": "b30",
+        "src": "public/audio/en/sl4pe-seg/b30.mp3",
+        "dur": 7,
+        "hash": "24e448a18c60",
+        "chars": 112
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/sl4pe-seg/b31.mp3",
+        "dur": 31,
+        "hash": "7ef6347b2b9f",
+        "chars": 527
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/sl4pe-seg/b32.mp3",
+        "dur": 19,
+        "hash": "6b60aa63d9e5",
+        "chars": 311
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/sl4pe-seg/b33.mp3",
+        "dur": 9,
+        "hash": "a702e4110146",
+        "chars": 140
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/sl4pe-seg/b34.mp3",
+        "dur": 33,
+        "hash": "b7f1be255ab2",
+        "chars": 521
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/sl4pe-seg/b35.mp3",
+        "dur": 21,
+        "hash": "b18606a15ac6",
+        "chars": 306
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/en/sl4pe-seg/b37.mp3",
+        "dur": 24,
+        "hash": "8e06f09a789f",
+        "chars": 391
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/sl4pe-seg/b38.mp3",
+        "dur": 28,
+        "hash": "f53897869712",
+        "chars": 423
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/sl4pe-seg/b39.mp3",
+        "dur": 2,
+        "hash": "7708b4697cf0",
+        "chars": 28
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/sl4pe-seg/b40.mp3",
+        "dur": 18,
+        "hash": "5d96ddacf0d4",
+        "chars": 247
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/sl4pe-seg/b41.mp3",
+        "dur": 16,
+        "hash": "0f190671ad12",
+        "chars": 225
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/sl4pe-seg/b42.mp3",
+        "dur": 20,
+        "hash": "20bfe5afda86",
+        "chars": 287
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/sl4pe-seg/b43.mp3",
+        "dur": 20,
+        "hash": "984cddbaca34",
+        "chars": 310
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/sl4pe-seg/b44.mp3",
+        "dur": 26,
+        "hash": "804096935518",
+        "chars": 428
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/sl4pe-seg/b45.mp3",
+        "dur": 31,
+        "hash": "4b7087bc139f",
+        "chars": 493
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/sl4pe-seg/b46.mp3",
+        "dur": 31,
+        "hash": "87db3e6e647a",
+        "chars": 472
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/sl4pe-seg/b47.mp3",
+        "dur": 15,
+        "hash": "c896fee96ab1",
+        "chars": 223
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/sl4pe-seg/b48.mp3",
+        "dur": 20,
+        "hash": "8f716b4bbb72",
+        "chars": 309
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/sl4pe-seg/b50.mp3",
+        "dur": 19,
+        "hash": "0defe1cf3754",
+        "chars": 298
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/sl4pe-seg/b51.mp3",
+        "dur": 21,
+        "hash": "2331e6a6f419",
+        "chars": 319
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/sl4pe-seg/b52.mp3",
+        "dur": 23,
+        "hash": "36e48270c29a",
+        "chars": 336
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/sl4pe-seg/b53.mp3",
+        "dur": 22,
+        "hash": "a0f849b5456e",
+        "chars": 350
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/sl4pe-seg/b54.mp3",
+        "dur": 19,
+        "hash": "01a2463dceba",
+        "chars": 311
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/en/sl4pe-seg/b55.mp3",
+        "dur": 1,
+        "hash": "7fe6f9295e55",
+        "chars": 14
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/sl4pe-seg/b56.mp3",
+        "dur": 80,
+        "hash": "e2e32c05bfc8",
+        "chars": 1259
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/en/sl4pe-seg/b58.mp3",
+        "dur": 5,
+        "hash": "69e617118b4e",
+        "chars": 73
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/en/sl4pe-seg/b59.mp3",
+        "dur": 27,
+        "hash": "463e4a7f58ad",
+        "chars": 420
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/en/sl4pe-seg/b60.mp3",
+        "dur": 2,
+        "hash": "c2ba7a36ce8e",
+        "chars": 29
+      },
+      {
+        "seg": "b61",
+        "src": "public/audio/en/sl4pe-seg/b61.mp3",
+        "dur": 25,
+        "hash": "1af269f03369",
+        "chars": 395
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/sl4pe-seg/b62.mp3",
+        "dur": 31,
+        "hash": "26acda85ad12",
+        "chars": 520
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/en/sl4pe-seg/b63.mp3",
+        "dur": 28,
+        "hash": "71e1d5ec166a",
+        "chars": 447
+      },
+      {
+        "seg": "b64",
+        "src": "public/audio/en/sl4pe-seg/b64.mp3",
+        "dur": 18,
+        "hash": "af7d186f2b14",
+        "chars": 271
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/sl4pe-seg/b65.mp3",
+        "dur": 45,
+        "hash": "2b2c53470f72",
+        "chars": 763
+      },
+      {
+        "seg": "b66",
+        "src": "public/audio/en/sl4pe-seg/b66.mp3",
+        "dur": 2,
+        "hash": "351940eefea9",
+        "chars": 22
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/en/sl4pe-seg/b67.mp3",
+        "dur": 4,
+        "hash": "63cce4a73eb0",
+        "chars": 72
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/en/sl4pe-seg/b68.mp3",
+        "dur": 16,
+        "hash": "b5ef2c3e8fe6",
+        "chars": 280
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/en/sl4pe-seg/b69.mp3",
+        "dur": 29,
+        "hash": "b24e904b2921",
+        "chars": 457
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/en/sl4pe-seg/b70.mp3",
+        "dur": 15,
+        "hash": "19a9a3dc1e5c",
+        "chars": 229
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/en/sl4pe-seg/b71.mp3",
+        "dur": 2,
+        "hash": "e1cfea492ed8",
+        "chars": 23
+      },
+      {
+        "seg": "ac1",
+        "src": "public/audio/en/sl4pe-seg/ac1.mp3",
+        "dur": 16,
+        "hash": "d299101adc6e",
+        "chars": 245
+      },
+      {
+        "seg": "ac2",
+        "src": "public/audio/en/sl4pe-seg/ac2.mp3",
+        "dur": 23,
+        "hash": "c06a8ef0a86d",
+        "chars": 345
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/en/sl4pe-seg/b73.mp3",
+        "dur": 14,
+        "hash": "13f01b30a3fa",
+        "chars": 186
+      },
+      {
+        "seg": "ac3",
+        "src": "public/audio/en/sl4pe-seg/ac3.mp3",
+        "dur": 20,
+        "hash": "a44f8b514c39",
+        "chars": 319
+      },
+      {
+        "seg": "b76",
+        "src": "public/audio/en/sl4pe-seg/b76.mp3",
+        "dur": 2,
+        "hash": "3708a94a0505",
+        "chars": 20
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/en/sl4pe-seg/b77.mp3",
+        "dur": 10,
+        "hash": "9f848d7bb218",
+        "chars": 170
+      },
+      {
+        "seg": "b78",
+        "src": "public/audio/en/sl4pe-seg/b78.mp3",
+        "dur": 32,
+        "hash": "39ea30ceb310",
+        "chars": 533
+      },
+      {
+        "seg": "b80",
+        "src": "public/audio/en/sl4pe-seg/b80.mp3",
+        "dur": 23,
+        "hash": "f48f06c585bb",
+        "chars": 387
+      }
+    ],
+    "duration_sec": 1439
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title",
+      "abstract"
+    ],
+    "num_override": "26",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  }
+}

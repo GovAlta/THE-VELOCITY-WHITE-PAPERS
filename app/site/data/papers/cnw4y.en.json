@@ -1,0 +1,1208 @@
+{
+  "id": "cnw4y",
+  "num": "31",
+  "sequence": "31 of 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "Conway's Game of Intelligence",
+  "subtitle": "Many models, working together as an architecture: Conway's Game of Life as a reasonable proxy for which architectures sustain themselves, which bloat and which freeze.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 23,
+  "status": "Published",
+  "tags": [
+    "multi-agent",
+    "architecture",
+    "simulation",
+    "hill climbing",
+    "visualization"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta is studying how multiple AI models work together as an architecture. We treat each model as a cell and each protocol as a connection between cells, in the way Conway's Game of Life builds complex patterns from simple rules. Some architectures grow and sustain themselves, some bloat and die, and some freeze. We find the architectures that work through hill climbing and experimentation in the Level 3 Academy program and in our own builds, and we propose visual simulation as the way to assess the health of an agentic system.",
+  "hero_image": {
+    "src": "public/images/cnw4y/en/hero.jpg",
+    "alt": "A person stands at a vast table whose surface is a square grid. Small fixed clusters of cells sit on the left. Toward the right the clusters move, and then become a fish, a bird and a tree made of the same square cells, with rocks and water around them.",
+    "image_prompt": "An editorial cover illustration. A person stands at the edge of a vast table whose surface is a fine square grid. On the left of the grid, small clusters of plain lit square cells sit in simple fixed shapes. Toward the centre the clusters are larger and visibly in motion, some gliding diagonally across the grid. On the right the clusters have grown into living forms made of the same square cells: a fish swimming, a bird lifting off, a branching tree, with grid squares turning into rocks and water around them. Muted Alberta cream palette, deep navy line work, rust accents on the moving and living cells, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "bespoke_scripts": [
+    "components/visuals/bespoke/cnw4y/Life.js"
+  ],
+  "tldr_presentation": {
+    "id": "cnw4y-tldr",
+    "title": "Conway's Game of Intelligence",
+    "locale": "en",
+    "owner_id": "cnw4y",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Conway's Game of Intelligence",
+        "visual": "image",
+        "caption": "Paper 31 · Conway's Game of Intelligence",
+        "subcaption": "Many models as one architecture.",
+        "image": {
+          "src": "public/images/cnw4y/en/hero.jpg",
+          "alt": "A person stands at a vast table whose surface is a square grid. Small fixed clusters of cells sit on the left. Toward the right the clusters move, and then become a fish, a bird and a tree made of the same square cells, with rocks and water around them.",
+          "image_prompt": "An editorial cover illustration. A person stands at the edge of a vast table whose surface is a fine square grid. On the left of the grid, small clusters of plain lit square cells sit in simple fixed shapes. Toward the centre the clusters are larger and visibly in motion, some gliding diagonally across the grid. On the right the clusters have grown into living forms made of the same square cells: a fish swimming, a bird lifting off, a branching tree, with grid squares turning into rocks and water around them. Muted Alberta cream palette, deep navy line work, rust accents on the moving and living cells, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "Conway's Game of Intelligence. Conway's Game of Life is a reasonable proxy for how multiple models integrate and interact. Each cell is a model, and the linkages are protocols such as APIs and MCPs.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Which is which",
+        "visual": "stat",
+        "caption": "The thesis",
+        "visual_config": {
+          "stat_value": "Sustain, bloat or freeze",
+          "stat_label": "which architecture does which is unclear in advance"
+        },
+        "text": "Some architectures will sustain themselves over long-running challenges, some will bloat and die, and some will become stagnant. We find out through hill climbing and experimentation, which works like evolution.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Early multicellular life",
+        "visual": "stat",
+        "caption": "Level 3 pair lab",
+        "visual_config": {
+          "stat_value": "41% fewer findings",
+          "stat_label": "for a pair under an overseer, against the same builder alone"
+        },
+        "text": "In the Level 3 Academy program and in our own builds, we are starting to see the early glimmers of multicellular life. Fewer mistakes are being made.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "See the health of a system",
+        "visual": "stat",
+        "caption": "Proximate visualization",
+        "visual_config": {
+          "stat_value": "A single image",
+          "stat_label": "in place of millions of tokens an hour"
+        },
+        "text": "Reading millions of tokens per hour is impossible, so a visual simulation of an agentic system may be the best way to assess its health.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "One Model at a Time"
+    },
+    {
+      "n": "03",
+      "title": "The Game of Life"
+    },
+    {
+      "n": "04",
+      "title": "An Evolutionary Nursery"
+    },
+    {
+      "n": "05",
+      "title": "Proximate Visualization"
+    },
+    {
+      "n": "06",
+      "title": "Open Problems"
+    },
+    {
+      "n": "07",
+      "title": "Early Multicellular Life"
+    },
+    {
+      "n": "08",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "Many organizations use AI as a transactional relationship with a single model, or with one coding agent and a second agent for quality assurance. That approach has immediate value. Government usage needs tuned results, and tuned results take multiple agents with different roles and methods of coordination. No singular model is stepping in to do the work as models become more sophisticated, and specialized open models exceed the large frontier models in many scenarios."
+    },
+    {
+      "type": "paragraph",
+      "text": "Conway's Game of Life is a reasonable proxy for how multiple models integrate and interact. Each cell is a model, and the linkages are protocols such as APIs and MCPs. Some architectures will sustain themselves over long-running challenges, some will bloat and die, and some will become stagnant. Which is which is unclear in advance. We find out through hill climbing and experimentation, which works like evolution, with tuning across generations and within a generation.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Level 3 Academy program and in our own builds, simple multi-agent orchestration makes fewer mistakes at lower cost. Long-term looping memory within a consistent motivation system is unsolved. We rarely build the same thing twice, so we evaluate human and agent architectures at a meta-analysis level in the Nexus sandbox.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Leaderboards measure single models, which says little about a sustaining architecture. Reading millions of tokens per hour is impossible, so a visual simulation of an agentic system may be the best way to assess its health. AI models also do not propose a second model from a different family unless asked.",
+      "author_verbatim": true,
+      "bid": "b5"
+    },
+    {
+      "type": "paragraph",
+      "text": "Next, we will compete architectures against each other and build a catalog of which architecture suits which problem.",
+      "author_verbatim": true,
+      "bid": "b6"
+    },
+    {
+      "type": "keystat",
+      "label": "A PAIR OF AGENTS UNDER AN OVERSEER",
+      "value": "41% fewer findings",
+      "body": "One model built an application, a model from another family reviewed it, and an overseer acted on blockers only. A code review confirmed 41% fewer findings than for the same builder alone, for $76 against $48.",
+      "bid": "b7"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "One Model at a Time",
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many organizations are thinking about the use of artificial intelligence very much as a transactional relationship with a single model, or maybe a couple of different models. They may have one coding agent. If they are more sophisticated, and follow some of what we show in the Academy, they may have a second agent doing supporting quality assurance. That is fine to get started, and it has significant and immediate value.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "What we are starting to see is that there are architectures of how agents are connected together. It takes multiple different agents, with multiple different types of roles and methods for their integration and coordination, to get the kind of tuned results that you are likely going to want in government usage.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even though models become more sophisticated, there is not some singular AGI model that is stepping in to do the work that you are after. Specialized open models that are fine-tuned towards specific use cases persist, resist model rot and replacement, and exceed the state of the art in some scenarios against the very large general frontier model.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "What is emerging within the Government of Alberta is a way of architecting different agents: the right agent at the right time.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "A simple example is pairing one of the new decider models, like Google's Gemini Decisions API, Jev, Clef or Strands Decider, or any of the other equivalent very fast decider models, with a traditional frontier model, and allowing them to run in pairs. That pairing increases speed by as much as 10 times and reduces costs by as much as a third without sacrificing performance. Where a cheap, nearly free decider model can make a high confidence decision, the decision is no less accurate than a frontier model's and is significantly more cost effective.",
+      "author_verbatim": true,
+      "bid": "b13"
+    },
+    {
+      "type": "table",
+      "title": "Decider models on one routing task",
+      "columns": [
+        "Model",
+        "Right answers",
+        "Median time",
+        "Cost of 1,000 decisions"
+      ],
+      "rows": [
+        [
+          "Gemini Decisions API",
+          "98.6%",
+          "143 milliseconds",
+          "$0.02"
+        ],
+        [
+          "Clef-flash, an open model on our own processor in Canada",
+          "94.4%",
+          "110 milliseconds",
+          "$0.03"
+        ],
+        [
+          "Strands Decider, an open model",
+          "93.0%",
+          "229 milliseconds",
+          "$0.06"
+        ],
+        [
+          "Claude Haiku 5.5",
+          "97.9%",
+          "418 milliseconds",
+          "$0.03"
+        ],
+        [
+          "Gemini 4 Hydrogen",
+          "98.1%",
+          "1,470 milliseconds",
+          "$1.60"
+        ]
+      ],
+      "caption": "Each model answered 142 questions with two possible answers, three times. When Clef-flash answered only the questions it was confident about and passed the rest to Gemini 4 Hydrogen, the pair was right 99.1% of the time, the same as Gemini 4 Hydrogen alone, at 64% less cost. We chose that confidence level after the run. A level chosen in advance scored 91.4%.",
+      "source": "Alberta AI Academy, Level 3 lesson on decider models, December 2026. Costs in US dollars.",
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "A decider answered 10 to 13 times faster than Gemini 4 Hydrogen and 3 to 4 times faster than Claude Haiku 5.5.",
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "So we now see architectures emerging of, say, three workers with an overseer, or five workers with two auditors and an overseer, or other novel integrations. The arrangements we have run so far include two pairs of agents under one overseer, and one writer with three reviewers and an auditor.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 31.1",
+      "title": "Two architectures",
+      "caption": "Three workers with an overseer, and five workers with two auditors and an overseer.",
+      "image": {
+        "src": "public/images/cnw4y/en/fig-cells.jpg",
+        "alt": "A diagram in two panels. Left: one overseer above three workers. Right: one overseer above two auditors, with three workers under the first auditor and two under the second.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b17"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "The Game of Life",
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "Conway's Game of Life is a grid of cells, and each cell is alive or dead. At each step a live cell with two or three live neighbours stays alive, a dead cell with exactly three live neighbours comes alive, and every other cell is dead. Nobody steers the game after the first pattern is set.",
+      "bid": "b19"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 31.2",
+      "title": "Conway's Game of Life",
+      "caption": "A working copy of the game. Press Play, choose a pattern, or draw cells on the grid. The gun sends out a new traveler every 30 steps.",
+      "chart": {
+        "kind": "cnw4y:life",
+        "start": "gun"
+      },
+      "image": {
+        "src": "public/images/cnw4y/en/fig-life.jpg",
+        "alt": "Five patterns of Conway's Game of Life drawn on grids: a block that never changes, a blinker that flips every step, a glider that crosses the grid, a diagonal of three cells that dies after two steps, and a glider gun that has sent out two gliders after 120 steps.",
+        "image_prompt": "Patterns of Conway's Game of Life. The script applies the rules of the game and draws the cells, so every cell is where the rules put it. Drawn by code: scripts/draw-life.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you take the rules of Conway's Game of Life, which builds early simulated cellular automata, you get some patterns that are inert. You get some that are dynamic, evolving, growing patterns. You get some that are travelers, meaning that they seem to travel across the screen but stay lightweight. You get some that persist and crystallize, and you get some that die out. This becomes a very reasonable proxy for imagining how the integration of multiple models can start to look and start to interact.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cease looking at AI like a chat terminal and start looking at it as a simulated kind of Conway's Game of Life. The author's theory is that what you end up with in your implementation is an architectural set of cellular automata. Each cell is, in fact, a model. The linkages between them are things like APIs and MCPs.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "An API is a way for one program to call another. MCP is a standard connection that lets an AI agent operate a tool.",
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of these architectures will proliferate and bloat, like certain implementations of Conway's Game of Life. Some will stay lean, some will stay static, some will explode with diversity, and some will become self-perpetuating machines. If you have ever played with Conway's Game of Life, you know how difficult it is to build self-perpetuating architectures. But it is possible to create guns and other structures that spin up and spawn lots of different interesting structures on a highly repeatable, sustainable pattern, and that persist and run like a bit of an engine for an extended period of time, or indefinitely.",
+      "author_verbatim": true,
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "The author's thesis is that some architectures will take off and some will self-perpetuate indefinitely, able to take on long-running challenges, perhaps permanently, with memory and knowledge management baked in. Some will bloat and simply die, and some will die out, become stagnant, fixed and frozen. It is not yet at all clear which is which.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "pullquote",
+      "text": "Some of them will take off and some of them will self-perpetuate indefinitely. Some of them will bloat and simply die. It is not yet at all clear which is which.",
+      "cite": "Paper 31 · Conway's Game of Intelligence",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can understand the rules of something as deterministic as Conway's Game of Life, which fit on a page of code, and it still remains unclear what the right architecture is. Only through hill climbing and experimentation, as [Hill Climbing and RSI](/paper/spd47) (Paper 25) notes, is it possible to start to figure these things out. That is a good analogy for evolution, against attempting to pre-engineer the perfect architecture with no a priori knowledge.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "The rules of the game in the figure above take about ten lines of code.",
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "An architecture can also hold a population over time. Ken Follett's historical novel The Pillars of the Earth tells of generations of peasants and royalty building a cathedral, and of how the structure of the building became a unifying social narrative from one generation to the next. Many cathedrals in architectural history started in one style and built one tower beside the main door. By the time the builders moved to the second tower, so much time had passed that structural norms, building materials and styles had changed, so the second tower was different, and an element of time was built into the facade of the building itself. An overarching architecture can be rigidly defined and maintained, or it can evolve with the changing requirements while still serving its functional purpose.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 31.3",
+      "title": "Two towers",
+      "caption": "The second tower was built so much later than the first that its style had changed.",
+      "image": {
+        "src": "public/images/cnw4y/en/fig-cathedral.jpg",
+        "alt": "An illustration of a cathedral under construction. The left tower is finished in a plain, round-arched style. The right tower, in scaffolding, is taller and pointed in a later style. A grandmother, a father and a child stand in the foreground and look up.",
+        "image_prompt": "An editorial illustration of the west front of a large medieval cathedral under construction, with wooden scaffolding and masons at work. The left tower is complete in an early plain round-arched style. The right tower, still rising, is built in a clearly later pointed and ornate style, taller and lighter. Three generations of one family of builders stand in the foreground, a grandmother, a father and a child, looking up at the two different towers. Muted Alberta cream palette, deep navy line work, rust accents on the scaffolding and the newer tower, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b30"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "An Evolutionary Nursery",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "It does not require humans to build and hill climb these architectures. What we should be looking at is analyzing the patterns of success and failure that emerge across dozens or hundreds of maximalists, and identifying the cases where memory usage was optimized, where you had the longest single streak of high performance and low failure, and where you had the lowest token cost with the best memory utilization possible.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "Then you model what happened, transpose those successes into a system of measured, repeatable patterns, and put the patterns into an evolutionary nursery or creche that allows you to run multiple different scenarios in parallel.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have a very clear blueprint for how this works. In evolution, multi-generational mutation is an engine of diverse adaptation at the marginal level. Epigenetics allows a single generation of a large number of subjects to use the influence of their environment to tune the expression of their genes in ways that may be more advantageous to the physical stresses of that environment. So you get cross-generation tuning, in essence creating speciation of different models, and you get in-generation tuning, a parametric adaptation of the actual instantiation of the different architectures. Then you put them into parallel competition or play, and invite forward the architectures in which you see the greatest advantage.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "Conway's Game of Life was famously a two-dimensional empty grid, populated by a starting point of cellular automata that are predefined or user defined. The constraints within which a government must operate form a more nuanced structure. You could add structural constraints, whether you think of them as a box, a maze or some other abstracted form around which the intelligences themselves must navigate, and visualize those as well.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start with a very pixelated, low resolution version: cellular automata in a bounded two-dimensional space, where each cell is a different model, the connections between the cells are their protocols, and the overall body works in cohesion, growing, stretching, moving and pulling. If you extend that visual analogy far enough, you end up with real organisms, visualized within a simulated environment where the lattices and frameworks become abstracted into the rocks and the plants. That is perhaps beneficial only for a human, who has a deep semantic relationship to the concept of a rock versus a tree, or water versus air, and who can use it as an abstracted benchmark to understand.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is similar to when we look at the body of an animal. We see it as one body, in a singular animal. We do not see it as trillions of cells within a symbiotic lattice, travelling through some sort of invisible consensus-building mechanism. We simply say the author is hungry and went to the kitchen to make a sandwich. We ignore the internal dialogues between the will to work and the chemical signals released by trillions of gut bacteria that trigger a hunger response, and the competition between those priorities, played out within a governance structure where a prefrontal cortex and other parts of the brain for decision making and motivation activate in response to multiple signals, and an action gets taken.",
+      "author_verbatim": true,
+      "bid": "b37"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 31.4",
+      "title": "One body",
+      "caption": "From outside, one person makes a sandwich. Inside, many parts signal, compete and decide.",
+      "image": {
+        "src": "public/images/cnw4y/en/fig-body.jpg",
+        "alt": "An illustration of a person making a sandwich in a kitchen. The body is drawn partly transparent and filled with many tiny workers: a council at a table in the head, signallers with flags in the stomach, and teams pulling ropes in the arms.",
+        "image_prompt": "An editorial illustration of a person in a kitchen making a sandwich, drawn so that the body is partly transparent and shown as a busy society of many tiny workers of different kinds inside it: some signalling from the stomach with small flags, some at a council table in the head, some pulling the arm muscles like rope teams. From outside, the person looks like one calm figure. Muted Alberta cream palette, deep navy line work, rust accents on the signalling workers, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is far easier for us to understand these things at abstract levels than to view them as an internal battlefield of competing priorities. However, that is exactly what multiple agents tagged together into a single body would be.",
+      "author_verbatim": true,
+      "bid": "b39"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Proximate Visualization",
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Volume One ended on the need for simulation to communicate complex ideas to decision makers, in [Simulation: Government 3.0](/paper/g3sim) (Paper 20). The logic of Conway's game can be written in a single page of code, against the visual diversity of the game as the rules are applied. Which one is the abstraction? Is the code an abstraction of a physical matrix world, or is Conway's simulation an abstraction away from the logic of the code? Neither one is in essence the authority, because both of them are abstractions.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "Reading the prompts of an AI and trying to deduce its interactions is also an abstraction. You are left with millions of tokens per hour of input and output, and it is impossible for us to follow that abstraction.",
+      "author_verbatim": true,
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "On one measured day, the agents on a major government system took in 4.6 million tokens of new context an hour.",
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you create a visual linkage, similar to what we did in [ABC: Simple Machines of Intelligence](/paper/abc5m) (Paper 32), and the right visual abstraction, such as cellular automata in Conway's Game of Life, then you can visualize a self-perpetuating agentic architecture with full autonomy and memory management within the bounds of the parameters of the game. Visual metaphor and analogy can represent the potential bloat of the size of its bodily proportions, as represented in memory and context. They can represent areas of struggle, as represented in rot, the rotting out of the context window. They can represent its self-sustaining nature, like watching Conway's Game of Life in a repeating pattern versus a decaying pattern.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "You would be able to understand, perhaps in a single image or a few frames of an animation, the overall health of a system. What the author is describing is a proximate visualization of the abstracted interactions of the agentic system, in a near physical depiction of two, three, four or more dimensions, that is immediately interpretable and exponentially more explainable in principle than the millions or billions of tokens flowing by within one agentic system, between models or across the network.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our sandbox has a first view of this kind. Vortex draws each agent session as a moving point, and the colour, brightness and speed of the point follow what the session is doing.",
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building these systems and running them requires a mass amount of hill climbing and experimentation. Visualizing them becomes perhaps the greatest unlock in assessing their performance, if we apply visual criteria or simulated criteria for the attributes of the system that we care about the most.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "The leaderboard view of agentic performance is completely unrepresentative of the architectural, structural or biological integration needed for runaway, high performance, sustainable intelligence that produces a high value output across the continuum. We have the wrong leaderboards and the wrong measurements. We are simply measuring a muscle cell versus a blood cell versus a bone marrow cell, and it is the wrong comparison.",
+      "author_verbatim": true,
+      "bid": "b48"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even the big frontier models are not representative of a sustaining architecture, because they lack the memory management, the motivation and the architecture. They are individually capable, and they are not yet activated to be functionally capable over an extended time horizon.",
+      "author_verbatim": true,
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a curious artifact. AI models will set up a second, different model from a different family if they are prompted, and in our experience they never ever recommend it. Over hundreds of billions of tokens spent in the pursuit of government automation, no agent, such as a Claude or a Gemini, has proactively offered to boot up another agent to evaluate it. When we ask, such things are possible, our enterprise tools gateway makes the effort trivial, and the payoffs are usually significant. Whether by design of the frontier labs or simply through their echoing of our human preference towards chat and a simplistic implementation, this architecture seems to remain beyond the common thought process of the agentic systems.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "Evolution then informs intentional design. Evolution gives us our bodies, but architecture gives us the houses that the bodies live in, and the environment we create will no doubt drive our epigenetic relationship to that environment and our future evolution.",
+      "author_verbatim": true,
+      "bid": "b51"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Open Problems",
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are still in the exploration phase of attempting to solve this, and we are still at the play phase. We have not yet reached the point of effectively developing the target architectures.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Compression Problem](/paper/eujjc) (Paper 15), [Compression 2.0](/paper/cmp2x) (Paper 29) and [It's All About Memory](/paper/mem7y) (Paper 30) identify that no ontological structure of memory management seems to resist rot, and that the continual purging of memory is a recurrent amnesia problem. If someone could get the memory structure correct, there would be a mass takeoff of the capabilities of agents to work independently and accurately over a long time horizon.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are still in early days and have not solved many of the foundational problems, which is long-term looping memory within a consistent motivation system. That work is still underway.",
+      "author_verbatim": true,
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our tests are also limited. We do not set out to build the same app 100 times. Each implementation may in some way be an n of one, because we rarely build the same thing twice.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Early Multicellular Life",
+      "bid": "b57"
+    },
+    {
+      "type": "paragraph",
+      "text": "Through our Level 3 Academy program, we unpack these concepts: pair programming, multiple pairs with oversight agents, auditors and golden records. We spend a long time in each session hill climbing each agentic implementation, so that the implementation is as accurate as possible with the state of the frontier today. We use that work to demonstrate effective AI usage, and also to prototype towards this Conway's Game of Intelligence approach.",
+      "author_verbatim": true,
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "Level 3 has 18 finished lessons. They include two lessons on pair programming with coding agents, and lessons on red and blue agents, decider models, open models and hill climbing a harness.",
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are just starting to see some really significant performance gains on simple multi-agent integration and orchestration, where the task is undertaken and validated by multiple different agents working through their own protocol and messaging system. We are starting to see the early glimmers of multicellular life. It is paying off in performance and, in some pairings, in cost effectiveness. Fewer mistakes are being made.",
+      "author_verbatim": true,
+      "bid": "b60"
+    },
+    {
+      "type": "table",
+      "title": "One agent and a pair on the same application",
+      "columns": [
+        "Arrangement",
+        "Cost",
+        "What a code review found"
+      ],
+      "rows": [
+        [
+          "Claude Opus builds alone",
+          "$48",
+          "The baseline for Claude Opus"
+        ],
+        [
+          "Claude Opus builds and Gemini 4 Neon reviews, with no overseer",
+          "$74",
+          "27% more findings than Claude Opus alone"
+        ],
+        [
+          "Claude Opus builds, Gemini 4 Neon reviews, and an overseer acts on blockers only",
+          "$76",
+          "41% fewer findings than Claude Opus alone"
+        ],
+        [
+          "Gemini 4 Neon builds alone",
+          "$172, estimated",
+          "5 serious problems"
+        ],
+        [
+          "Gemini 4 Neon builds and Claude Opus reviews",
+          "$118",
+          "1 serious problem"
+        ]
+      ],
+      "caption": "One application with 47 requirements, built in each arrangement. Each arrangement ran once.",
+      "source": "Alberta AI Academy, Level 3 pair programming lab, December 2026. Costs in US dollars.",
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a separate test inside Atlas, a seven-role team cost 3 to 8 times as much as one agent on the same brief. Three judges who did not know which was which scored the teams higher, and the only material defect came from an agent that worked alone. [Atlas and the Digital Destiny](/paper/at1as) (Paper 38) reports that test.",
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every build that we undertake is an evolution on the previous builds. We study what happened in the last build to inform the next one, and we experiment with different implementations. We also hill climb more than a hundred different implementations in the Academy and present what the most optimal simple architectures can be.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "We encourage other governments and organizations to create an overall knowledge architecture like our Nexus sandbox, where effective human and agent pairings, interactions and architectures can be evaluated at a meta-analysis level, to inform hypothetical future architectures.",
+      "author_verbatim": true,
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9) describes the sandbox. The sandbox holds the session records of about 600 projects, and the overseers of one crew of agents kept a measurement of every agent every 10 minutes and a framework of 33 patterns of failure.",
+      "bid": "b65"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Next Steps",
+      "bid": "b66"
+    },
+    {
+      "type": "paragraph",
+      "text": "We continue to lean heavily into education through the Academy to get people working this way, and to get them off the chat modality of talking to one coding agent at a time and doing one thing at a time. Both volumes of these white papers describe that modality as a broken way of working, and [The Maximalist](/paper/jslrf) (Paper 23) holds the evidence.",
+      "author_verbatim": true,
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will implement the tests and start to compete various evolutionary architectures for continual hill climbing and self-improvement. The Prototype Lab of [The Lab Before the Factory](/paper/pl4bx) (Paper 34) is one species in a larger architecture, and that species can be refined iteratively, so there will likely be a continuing best version of the architecture of the Prototype Lab, where every prototype is built better than, and informed by, the efforts that come before it. For the very next thing, a cybersecurity agent for example, the cellular structure will likely be completely different. Those structures need to be found over time.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "We hope that the Academy and this white paper empower people to demand better architectures in their agentic implementations, no matter what frontier model they use as a primary. People may even move away from the concept of a primary model at all and produce something more like Jason and the Argonauts in [Mass Agent Orchestration](/paper/ilfkw) (Paper 24), where a crew have different goals and responsibilities and work as peers upon a common vessel.",
+      "author_verbatim": true,
+      "bid": "b69"
+    },
+    {
+      "type": "paragraph",
+      "text": "All of these are possible. We strongly encourage readers to put their prime coding model through a hill climbing exercise of building different cellular structures, to monitor and visualize how those structures perform, and to pursue a speciation catalog of where different architectures exceed the frontier.",
+      "author_verbatim": true,
+      "bid": "b70"
+    },
+    {
+      "type": "paragraph",
+      "text": "We encourage the engineers of today who are being shifted off writing code to go back to the example of a bygone era, Conway's Game of Life, and to use it as the inspiration to bootstrap an entirely new way of thinking about the integration of intelligence, the simulation and visualization of intelligence, and its governance and structures. Bring those architectures into the domain of problem solving. Provide human and non-human oversight and reflection, made visible through the simulation as abstraction and as measurement of performance. Focus on these principles as the frontier challenges of tomorrow.",
+      "author_verbatim": true,
+      "bid": "b71"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[Hill Climbing and RSI](/paper/spd47) (Paper 25)",
+          "The method for finding an architecture that works"
+        ],
+        [
+          "[It's All About Memory](/paper/mem7y) (Paper 30)",
+          "The memory problem that an architecture has to solve"
+        ],
+        [
+          "[Compression 2.0](/paper/cmp2x) (Paper 29)",
+          "A second model as auditor, and reading what agents did"
+        ],
+        [
+          "[ABC: Simple Machines of Intelligence](/paper/abc5m) (Paper 32)",
+          "Workflows on a canvas as a visual linkage"
+        ],
+        [
+          "[The Maximalist](/paper/jslrf) (Paper 23)",
+          "The evidence against one agent and one chat at a time"
+        ],
+        [
+          "[Mass Agent Orchestration](/paper/ilfkw) (Paper 24)",
+          "Jason and the Argonauts, a crew of peers"
+        ],
+        [
+          "[The Lab Before the Factory](/paper/pl4bx) (Paper 34)",
+          "The Prototype Lab as one species"
+        ],
+        [
+          "[Simulation: Government 3.0](/paper/g3sim) (Paper 20)",
+          "Simulation for decision makers"
+        ],
+        [
+          "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9)",
+          "The Nexus sandbox"
+        ]
+      ],
+      "caption": "",
+      "bid": "b73"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "multi-agent",
+        "architecture",
+        "simulation",
+        "hill climbing",
+        "visualization"
+      ],
+      "bid": "b74"
+    },
+    {
+      "type": "related",
+      "bid": "b75"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "spd47",
+    "mem7y",
+    "cmp2x",
+    "abc5m",
+    "jslrf",
+    "ilfkw",
+    "pl4bx",
+    "g3sim",
+    "uwpxr"
+  ],
+  "audio": {
+    "src": "public/audio/en/cnw4y.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/cnw4y-seg/title.mp3",
+        "dur": 3,
+        "hash": "efb4e5925be5",
+        "chars": 38
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/cnw4y-seg/subtitle.mp3",
+        "dur": 11,
+        "hash": "3e9522ff57f8",
+        "chars": 167
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/cnw4y-seg/abstract.mp3",
+        "dur": 36,
+        "hash": "b9d533fa2f41",
+        "chars": 563
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/cnw4y-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/cnw4y-seg/b2.mp3",
+        "dur": 30,
+        "hash": "c0c2b9388b0b",
+        "chars": 472
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/cnw4y-seg/b3.mp3",
+        "dur": 31,
+        "hash": "b887f69b0e9e",
+        "chars": 473
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/cnw4y-seg/b4.mp3",
+        "dur": 22,
+        "hash": "cde0591251d5",
+        "chars": 328
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/en/cnw4y-seg/b5.mp3",
+        "dur": 19,
+        "hash": "3ebb49dbff94",
+        "chars": 306
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/cnw4y-seg/b6.mp3",
+        "dur": 7,
+        "hash": "0e04687db77a",
+        "chars": 117
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/cnw4y-seg/b8.mp3",
+        "dur": 2,
+        "hash": "3a07f38aa400",
+        "chars": 20
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/cnw4y-seg/b9.mp3",
+        "dur": 25,
+        "hash": "057226599b87",
+        "chars": 424
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/cnw4y-seg/b10.mp3",
+        "dur": 17,
+        "hash": "b82e969bf5b0",
+        "chars": 312
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/cnw4y-seg/b11.mp3",
+        "dur": 21,
+        "hash": "fe997ced27ab",
+        "chars": 348
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/cnw4y-seg/b12.mp3",
+        "dur": 8,
+        "hash": "d9883572de8a",
+        "chars": 127
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/cnw4y-seg/b13.mp3",
+        "dur": 36,
+        "hash": "5da9cb522936",
+        "chars": 553
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/cnw4y-seg/b15.mp3",
+        "dur": 9,
+        "hash": "5934f50ec4dc",
+        "chars": 110
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/cnw4y-seg/b16.mp3",
+        "dur": 19,
+        "hash": "97120b65d8e2",
+        "chars": 293
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/cnw4y-seg/b18.mp3",
+        "dur": 2,
+        "hash": "83275b6ee9b0",
+        "chars": 17
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/cnw4y-seg/b19.mp3",
+        "dur": 19,
+        "hash": "79900826e38f",
+        "chars": 290
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/cnw4y-seg/b21.mp3",
+        "dur": 31,
+        "hash": "d702d765c073",
+        "chars": 503
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/cnw4y-seg/b22.mp3",
+        "dur": 22,
+        "hash": "29bcf6255c5a",
+        "chars": 317
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/cnw4y-seg/b23.mp3",
+        "dur": 9,
+        "hash": "145670ff93ba",
+        "chars": 115
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/cnw4y-seg/b24.mp3",
+        "dur": 39,
+        "hash": "b717b1561fd2",
+        "chars": 622
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/en/cnw4y-seg/b25.mp3",
+        "dur": 23,
+        "hash": "06c8b57bea22",
+        "chars": 346
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/cnw4y-seg/b27.mp3",
+        "dur": 28,
+        "hash": "056a12493045",
+        "chars": 459
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/cnw4y-seg/b28.mp3",
+        "dur": 4,
+        "hash": "1f0b9a0b9614",
+        "chars": 71
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/cnw4y-seg/b29.mp3",
+        "dur": 48,
+        "hash": "9e8cad65b104",
+        "chars": 798
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/cnw4y-seg/b31.mp3",
+        "dur": 2,
+        "hash": "d6bc40a9c619",
+        "chars": 24
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/cnw4y-seg/b32.mp3",
+        "dur": 25,
+        "hash": "3203dc9fe08d",
+        "chars": 423
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/cnw4y-seg/b33.mp3",
+        "dur": 14,
+        "hash": "09086775d339",
+        "chars": 228
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/cnw4y-seg/b34.mp3",
+        "dur": 44,
+        "hash": "f4b4407ccd70",
+        "chars": 720
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/cnw4y-seg/b35.mp3",
+        "dur": 27,
+        "hash": "e68178dadb89",
+        "chars": 435
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/cnw4y-seg/b36.mp3",
+        "dur": 44,
+        "hash": "55a4e7d4c981",
+        "chars": 687
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/en/cnw4y-seg/b37.mp3",
+        "dur": 42,
+        "hash": "0436f50f8108",
+        "chars": 716
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/cnw4y-seg/b39.mp3",
+        "dur": 15,
+        "hash": "280c74e84c3c",
+        "chars": 230
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/cnw4y-seg/b40.mp3",
+        "dur": 2,
+        "hash": "ebd3d06e5041",
+        "chars": 24
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/cnw4y-seg/b41.mp3",
+        "dur": 33,
+        "hash": "e81eb63ce3a5",
+        "chars": 524
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/cnw4y-seg/b42.mp3",
+        "dur": 13,
+        "hash": "46f91c6d6c66",
+        "chars": 213
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/cnw4y-seg/b43.mp3",
+        "dur": 8,
+        "hash": "02e66677b78a",
+        "chars": 111
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/cnw4y-seg/b44.mp3",
+        "dur": 45,
+        "hash": "5f7146c9f8cf",
+        "chars": 734
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/cnw4y-seg/b45.mp3",
+        "dur": 32,
+        "hash": "313707a0e470",
+        "chars": 503
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/cnw4y-seg/b46.mp3",
+        "dur": 11,
+        "hash": "81564d2bda08",
+        "chars": 177
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/cnw4y-seg/b47.mp3",
+        "dur": 18,
+        "hash": "99ad5e2939ee",
+        "chars": 297
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/cnw4y-seg/b48.mp3",
+        "dur": 26,
+        "hash": "02cd0df779f4",
+        "chars": 428
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/en/cnw4y-seg/b49.mp3",
+        "dur": 17,
+        "hash": "3d7ccb184ed9",
+        "chars": 279
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/cnw4y-seg/b50.mp3",
+        "dur": 44,
+        "hash": "baa9468aa730",
+        "chars": 730
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/cnw4y-seg/b51.mp3",
+        "dur": 16,
+        "hash": "ec3f537baa8b",
+        "chars": 259
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/cnw4y-seg/b52.mp3",
+        "dur": 1,
+        "hash": "6d59ff63235a",
+        "chars": 14
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/cnw4y-seg/b53.mp3",
+        "dur": 11,
+        "hash": "086b21a4b432",
+        "chars": 188
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/cnw4y-seg/b54.mp3",
+        "dur": 29,
+        "hash": "d980ae8e821b",
+        "chars": 475
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/en/cnw4y-seg/b55.mp3",
+        "dur": 11,
+        "hash": "b6f6b4b09a64",
+        "chars": 183
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/cnw4y-seg/b56.mp3",
+        "dur": 12,
+        "hash": "675bb79500fe",
+        "chars": 176
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/en/cnw4y-seg/b57.mp3",
+        "dur": 2,
+        "hash": "d68957a10639",
+        "chars": 25
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/en/cnw4y-seg/b58.mp3",
+        "dur": 28,
+        "hash": "5cff3d3d8616",
+        "chars": 446
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/en/cnw4y-seg/b59.mp3",
+        "dur": 13,
+        "hash": "4ff70e22d58a",
+        "chars": 190
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/en/cnw4y-seg/b60.mp3",
+        "dur": 26,
+        "hash": "f7be973082e2",
+        "chars": 425
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/cnw4y-seg/b62.mp3",
+        "dur": 21,
+        "hash": "3f1dabc8b7b1",
+        "chars": 322
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/en/cnw4y-seg/b63.mp3",
+        "dur": 19,
+        "hash": "ad1d6daa0549",
+        "chars": 327
+      },
+      {
+        "seg": "b64",
+        "src": "public/audio/en/cnw4y-seg/b64.mp3",
+        "dur": 17,
+        "hash": "041fbe9318db",
+        "chars": 277
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/cnw4y-seg/b65.mp3",
+        "dur": 20,
+        "hash": "5267b8fe0cbd",
+        "chars": 297
+      },
+      {
+        "seg": "b66",
+        "src": "public/audio/en/cnw4y-seg/b66.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/en/cnw4y-seg/b67.mp3",
+        "dur": 21,
+        "hash": "da49c44250de",
+        "chars": 356
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/en/cnw4y-seg/b68.mp3",
+        "dur": 38,
+        "hash": "b053a003007a",
+        "chars": 645
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/en/cnw4y-seg/b69.mp3",
+        "dur": 26,
+        "hash": "f1a49d0ac6a0",
+        "chars": 454
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/en/cnw4y-seg/b70.mp3",
+        "dur": 18,
+        "hash": "bec645a399de",
+        "chars": 308
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/en/cnw4y-seg/b71.mp3",
+        "dur": 37,
+        "hash": "7bc2d2a3f82c",
+        "chars": 610
+      }
+    ],
+    "duration_sec": 1355
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "31",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  }
+}

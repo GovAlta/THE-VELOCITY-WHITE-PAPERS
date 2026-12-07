@@ -1,0 +1,1610 @@
+{
+  "id": "pl4bx",
+  "num": "34",
+  "sequence": "34 of 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "The Lab Before the Factory",
+  "subtitle": "A factory needs to know what it is building. The prototype lab is the step in the middle: a business case becomes a working prototype that the client can see, test and change before the factory builds it.",
+  "track": "Factory 2.0",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 25,
+  "status": "Published",
+  "tags": [
+    "prototyping",
+    "ai-factory",
+    "self-healing",
+    "ai-assurance",
+    "agent-operations",
+    "business-cases"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta built the prototype lab, a step between the business case and the AI factory. The prototype lab takes a business case and its documents and builds a working prototype automatically, so a client can see the application and refine the requirements before the factory builds it. An agent called Atlas captures client feedback and turns the feedback into tickets. We have built 42 prototypes, and several are staged for the factory.",
+  "hero_image": {
+    "src": "public/images/pl4bx/en/hero.jpg",
+    "alt": "A long workshop bench at night under hanging lamps. A stack of paper folders tied with string lies at the left end. Along the bench stand small brass machines, each more complete than the last, and at the right end a person seen from behind turns the handle of a finished machine under a glass dome. A crescent moon and a prairie skyline show through the window.",
+    "image_prompt": "An editorial cover illustration of a long workshop bench at night, seen from the side, lit by a row of hanging lamps. On the left end of the bench lies a stack of paper folders tied with string. Along the bench the papers become a row of small working machines under construction: brass gears, dials and little levers on wooden bases, each one more complete than the last. At the right end one finished small machine stands under a glass inspection dome, and a single figure seen from behind, in a plain coat, reaches out to turn its handle and try it. Through a tall window behind the bench a crescent moon and a dark prairie skyline are visible. No other people. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "pl4bx-tldr",
+    "title": "The Lab Before the Factory",
+    "locale": "en",
+    "owner_id": "pl4bx",
+    "slides": [
+      {
+        "id": "01",
+        "title": "The Lab Before the Factory",
+        "visual": "image",
+        "caption": "Paper 34 · The Lab Before the Factory",
+        "subcaption": "The step in the middle.",
+        "image": {
+          "src": "public/images/pl4bx/en/hero.jpg",
+          "alt": "A long workshop bench at night under hanging lamps. A stack of paper folders tied with string lies at the left end. Along the bench stand small brass machines, each more complete than the last, and at the right end a person seen from behind turns the handle of a finished machine under a glass dome. A crescent moon and a prairie skyline show through the window.",
+          "image_prompt": "An editorial cover illustration of a long workshop bench at night, seen from the side, lit by a row of hanging lamps. On the left end of the bench lies a stack of paper folders tied with string. Along the bench the papers become a row of small working machines under construction: brass gears, dials and little levers on wooden bases, each one more complete than the last. At the right end one finished small machine stands under a glass inspection dome, and a single figure seen from behind, in a plain coat, reaches out to turn its handle and try it. Through a tall window behind the bench a crescent moon and a dark prairie skyline are visible. No other people. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "The Lab Before the Factory. A factory depends on repeatability, and our AI factory presupposes that the client knows precisely what they want. We needed something in the middle.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "The gap",
+        "visual": "stat",
+        "caption": "Business cases",
+        "visual_config": {
+          "stat_value": "About 60",
+          "stat_label": "business cases stuck between concept and product"
+        },
+        "text": "We accelerated intake and business case creation, and the move from business case to prototype did not accelerate. About 60 business cases were stuck there.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "The prototype lab",
+        "visual": "stat",
+        "caption": "Two months",
+        "visual_config": {
+          "stat_value": "42",
+          "stat_label": "prototypes built, and more than 500 enhancements and tickets closed"
+        },
+        "text": "The prototype lab has run autonomously for two months. We have built 42 prototypes and closed more than 500 enhancements and tickets.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Smooth handoffs",
+        "visual": "stat",
+        "caption": "What is still open",
+        "visual_config": {
+          "stat_value": "A big gap filled",
+          "stat_label": "and not the entire process"
+        },
+        "text": "A business case is not a specification for a complete application. The prototype lab filled a big gap and did not fill the entire process.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Factory and the Gap"
+    },
+    {
+      "n": "03",
+      "title": "The Prototype Lab"
+    },
+    {
+      "n": "04",
+      "title": "Atlas and Tickets"
+    },
+    {
+      "n": "05",
+      "title": "Governance"
+    },
+    {
+      "n": "06",
+      "title": "Assurance"
+    },
+    {
+      "n": "07",
+      "title": "Time and Cost"
+    },
+    {
+      "n": "08",
+      "title": "Films"
+    },
+    {
+      "n": "09",
+      "title": "Lessons"
+    },
+    {
+      "n": "10",
+      "title": "Challenges"
+    },
+    {
+      "n": "11",
+      "title": "The Lab Today"
+    },
+    {
+      "n": "12",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "n1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "n2",
+      "text": "A factory depends on repeatability, consistency and quality inside a fixed framework. Our AI factory presupposes that the client knows precisely what they want and that the requirements document captures it. Across dozens of business cases this year, we found a significant gap between a high-level business case and what the client actually wants. We accelerated intake and business case creation, and the move from business case to prototype did not accelerate. About 60 business cases were stuck there."
+    },
+    {
+      "type": "paragraph",
+      "text": "There was a human gap as well. The most capable agentic build tools were not available to business clients, were not commonly used by the engagement team, and were viewed as the domain of developers and architects.",
+      "author_verbatim": true,
+      "bid": "n3"
+    },
+    {
+      "type": "paragraph",
+      "text": "We built the prototype lab to give clients those capabilities with the technical complexity taken away. A build starts from the upload of a business case and takes about 11 hours. Atlas walks the client through the prototype and turns feedback into tickets. Clients make functional changes themselves under a lightweight governance model, and most changes are built within a day or two.",
+      "author_verbatim": true,
+      "bid": "n4"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prototype lab has run autonomously for two months. We have built 42 prototypes and closed more than 500 enhancements and tickets.",
+      "author_verbatim": true,
+      "bid": "n5"
+    },
+    {
+      "type": "paragraph",
+      "text": "A business case is not a specification for a complete application. Some clients take to designing with the AI immediately. Others feel we are handing application development back to them without the support of a product designer. The prototype lab filled a big gap and did not fill the entire process.",
+      "author_verbatim": true,
+      "bid": "n6"
+    },
+    {
+      "type": "paragraph",
+      "text": "Next, we will tune the prototype lab with client feedback, add stronger interactive agents and real-time visual prototyping, and bring the service designer, the business analyst and the engagement team back into the design cycle.",
+      "author_verbatim": true,
+      "bid": "n7"
+    },
+    {
+      "type": "keystat",
+      "label": "FIXES LIVE IN SEVEN WEEKS",
+      "value": "540",
+      "body": "Testers sent 769 requests between 4 October and 21 November 2026. Fixes went live at all hours: 316 of the 540 outside the working day.",
+      "bid": "b6"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Factory and the Gap",
+      "bid": "n8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Volume One introduced the AI Garage and the AI Factory, the rationalization of multiple different systems down to one, and the Government 3.0 architecture: an agentic government system where agents operate above a logical layer of data, rules, identity and permissions. That architecture is still unmeasured, in that we need to hill climb it to a high degree of accuracy.",
+      "author_verbatim": true,
+      "bid": "n9"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Four Approaches to AI Modernization](/paper/zgym1) (Paper 5) introduced the AI Garage, the AI Factory and rationalization, and three papers describe the factory, beginning with [The AI Factory: Design and Ideation (Pronghorn)](/paper/qthji) (Paper 8).",
+      "bid": "n10"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have spent a lot of the last 12 months on the concept of building an AI factory for building software. It has been challenging, and it has pushed us to our creative limits. There is no one factory that builds towards all applications yet, nor is there intended to be.",
+      "author_verbatim": true,
+      "bid": "n11"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you have a factory where every product coming off the assembly line is different, you do not have a factory at all. You have maybe an atelier or a crafting studio. The concept of the factory is repeatability, consistency and quality, with minimal customization within a known, fixed structural framework that is optimized for security, quality and speed and tailored towards a reasonable range of customization. If you think of a car, the paint, the features, the finish, the upholstery and the stereo system may all be flexible, but the chassis, the engine and the motors are not.",
+      "author_verbatim": true,
+      "bid": "n12"
+    },
+    {
+      "type": "paragraph",
+      "text": "An interesting challenge is bridging between client desire, call it requirements, and the build itself. The factory presupposes, first, that the client knows precisely what they want, and second, that the requirements document sufficiently captures, in depth, the nuance of the customization where it is necessary and the technical means of integration as systems evolve.",
+      "author_verbatim": true,
+      "bid": "n13"
+    },
+    {
+      "type": "paragraph",
+      "text": "Evidence has borne out, over dozens and dozens of business cases analyzed through the process this year, that there is a very significant gap between the level of fidelity that comes in through intake, through our Athabasca system, and evolves into a high-level business case of, let us say, less than 20 pages, and the level of specificity of what the client actually wants.",
+      "author_verbatim": true,
+      "bid": "n14"
+    },
+    {
+      "type": "paragraph",
+      "text": "Athabasca is the government's intake tool for requests to build or buy technology. The lab holds 61 requests from 21 ministries, and the business cases have a median of 5 pages.",
+      "bid": "n15"
+    },
+    {
+      "type": "paragraph",
+      "text": "People cannot try a written case. The staff who will use the system learn what the system needs only when they can use it, and by then a vendor has started work. A business case also names the systems the new system must connect to and does not describe the connections, and each connection is a cost and a risk that a written case leaves open.",
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "We accelerated intake and we accelerated business case creation. What was not accelerating was the transposition of business case to prototype, so that we could see with greater specificity the thing we were planning to get, in advance, and understand truly what we would be receiving.",
+      "author_verbatim": true,
+      "bid": "n16"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is where applications differ from cars. You can go to the showroom, and the degree of customization is minimal enough that it fits within a narrowly constrained set of parameters: a selection from a preset range of very minor aesthetic or functional nuances, without changing the fundamental system. Software is not that. Every application functions more like the difference between a Volkswagen and a semi truck, and that certainty is absent from the customization of software.",
+      "author_verbatim": true,
+      "bid": "n17"
+    },
+    {
+      "type": "paragraph",
+      "text": "Before we can hit the factory with a clear articulation of what we have, we need something in the middle. We need the clay block model that Volume One described: the carving of the car without the functionality of the car, so that you can see it and judge it on its aesthetic and performance before you commit to the construction and tooling of the factory to build it.",
+      "author_verbatim": true,
+      "bid": "n18"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.1",
+      "title": "The clay model",
+      "caption": "The carving of the car without the functionality of the car. The client judges the model before the factory is tooled.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-clay.jpg",
+        "alt": "An illustration of a design studio. A sculptor carves a full-size car from a block of clay while a client walks around the model and points at the roof. Through a doorway behind them an assembly line stands still.",
+        "image_prompt": "An editorial illustration of a design studio beside a car factory. In the foreground a sculptor carves a full-size car out of a block of clay on a low platform, with shavings on the floor, while a client walks around the clay car and points at a line of the roof. The clay car has no engine, no wheels that turn and no interior. Through a wide doorway behind them an assembly line waits, still and empty, with its robot arms at rest. Muted Alberta cream palette, deep navy line work, rust accents on the clay car, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "n19"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The AI Factory: Design and Ideation (Pronghorn)](/paper/qthji) (Paper 8) describes the clay model.",
+      "bid": "n20"
+    },
+    {
+      "type": "paragraph",
+      "text": "We started with about 60 business cases that were stuck at the transposition phase between concept and product.",
+      "author_verbatim": true,
+      "bid": "n21"
+    },
+    {
+      "type": "paragraph",
+      "text": "The other gap was a human gap. The most capable tools, like Claude Code, Google Antigravity, Grok Build and other agentic build tools, were not available to the business client, because they are costly and we have not rolled them out. They were not commonly used by the engagement team. They remained viewed as the technical domain of the IT staff who are developers and architects.",
+      "author_verbatim": true,
+      "bid": "n22"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a gradient of comfort with delving into the technical, which has nothing to do with the capability of the agent and everything to do with people's perception of their own role within a hierarchy. In a government context, an engagement staff member rarely feels that it is their job to build the prototype, much less the business client. On the other side, the technical team has more demand than it can take.",
+      "author_verbatim": true,
+      "bid": "n23"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "The Prototype Lab",
+      "bid": "n24"
+    },
+    {
+      "type": "paragraph",
+      "text": "We needed an intermediary zone that would give all of the capabilities of a Claude Code, to fix and patch, with none of the technical complexity that sits below it. Thus we created the prototype lab, which enables the kind of agentic application development that a developer would use, with all the technical complexity taken away.",
+      "author_verbatim": true,
+      "bid": "n25"
+    },
+    {
+      "type": "paragraph",
+      "text": "Launching a build takes only the upload of a business case and any associated documents. Prototyping is done automatically to a certain point: videos are created that explain how the application works and provide walkthroughs, user roles are generated that align to the client's requirements, the endpoints to other systems are mapped out and inventoried, and the application itself is built, at a median of about 11 hours after intake.",
+      "author_verbatim": true,
+      "bid": "n26"
+    },
+    {
+      "type": "paragraph",
+      "text": "The factory starts from requirements. The lab comes before the factory and tests the requirements themselves. A ministry sees its request as a working system within days, finds what the business case left out, and changes the prototype through tickets until the prototype shows what the ministry needs. The factory then receives a tested prototype with its rules, its roles, its open questions and the list of systems a production build must connect to.",
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "A request reaches the lab in one of two ways: the lab team picks a business case from the portfolio, or ministry staff send their own request through the lab's request page. On the request page a person names the prototype, says in a sentence what the prototype should do, uploads the documents they have and declares the classification of the documents.",
+      "bid": "b19"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.2",
+      "title": "From a ministry request to a working prototype",
+      "caption": "The steps every prototype passes. Each step has a gate that must be met before the next step starts.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Intake",
+            "desc": "AI reads the documents and drafts the build brief. Code checks that every requirement the brief quotes appears in a document. The person who sent the request confirms the brief, and an approver in Technology and Innovation approves, holds or returns the request."
+          },
+          {
+            "title": "Design challenge",
+            "desc": "An independent agent challenges the design in writing. The lab owner decides each point the agents may not decide."
+          },
+          {
+            "title": "Build",
+            "desc": "Agents build the prototype on the template, with synthetic data, roles, guided tours and a stand-in for every outside system."
+          },
+          {
+            "title": "Assured AI",
+            "desc": "Every AI feature goes through the assurance layer and runs against test cases with known answers. The gate is zero wrong answers."
+          },
+          {
+            "title": "Reviews",
+            "desc": "A technical review, a review in the role of the ministry's business owner, and a review of every screen at three widths. No critical or high finding may stay open."
+          },
+          {
+            "title": "Films",
+            "desc": "A two-minute explainer and a walkthrough that covers every role and at least 90% of the prototype."
+          },
+          {
+            "title": "Publish",
+            "desc": "A new version of the lab goes live, with a tag that lets the lab return to the version before it."
+          },
+          {
+            "title": "Feedback",
+            "desc": "Ministry staff test the prototype. Each message becomes a numbered ticket, and each ticket gets a reply."
+          },
+          {
+            "title": "Handoff",
+            "desc": "When the ministry has no more changes, a package goes to the AI Factory team for the production build."
+          }
+        ]
+      },
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Program rules are taken from the statute or regulation in force, and each rule cites its section. The review in the role of the ministry's business owner is done by an AI reviewer that is told it did not build the prototype, and it tests the prototype against the business case.",
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every prototype needs the same foundation before it can show anything specific to a program. We build every prototype on one application template, the Keystone Harness, so that a new prototype starts at a known quality. The template supplies sign-in, roles, forms, an audit trail and checked AI, and a build adds only what is specific to the program.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "The template guarantees three things to a ministry. Data is synthetic or already public. AI is advisory, and a named person makes every decision. Every system that a real build must connect to is named and replaced by a stand-in, so that reviewers see where the connections are.",
+      "bid": "b26"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.3",
+      "title": "Two prototypes on synthetic data",
+      "caption": "The first screens of two prototypes for one ministry: a surface water quality map tool on the left and a snowpack trend explorer on the right. Every station, name and value is synthetic.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-29-2.jpg",
+        "alt": "Two screenshots side by side. On the left a map of river reaches with monitoring stations as coloured dots, a legend of framework station levels, and a panel of layers. On the right a panel headed Peak snow water equivalent with counts of stations that are decreasing, showing no trend and increasing, beside a map of station sites, with a button for Atlas, the voice guide.",
+        "image_prompt": "Two screen captures from the Prototype Lab, placed side by side. Not a generated image. The data on screen is synthetic.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "One template also means that a defect found in one prototype is closed in every prototype. The lab records the code pattern that caused the defect, with the shared fix and the test that keeps the defect closed.",
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prototype lab initially did not have access to legacy code. We added that to the onboarding process: if a client describes an application that the Government of Alberta owns today and that is being replaced, the prototype lab searches the government's repositories for that application, reads its code first, and uses it as a baseline of client requirements to better inform the app.",
+      "author_verbatim": true,
+      "bid": "n27"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Atlas and Tickets",
+      "bid": "n28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Just because you build to what the business case says does not mean that you have built what the client actually wants or needs. In almost every scenario, once we built to those requirements, there were bugs, which are a natural part of the build process and which we addressed through hill climbing, or there were new features. Either the business case had not articulated those features, as a gap, or the client imagined them only once the client saw the product and could proceed into the next wave of refinement through user testing.",
+      "author_verbatim": true,
+      "bid": "n29"
+    },
+    {
+      "type": "paragraph",
+      "text": "So the prototype lab introduced the first agent called Atlas, an omnipresent agent in the platform that views what you have on the screen, fills in data, walks you through, explains, and captures your feedback and bugs. Through Atlas, staff can upload files, take screenshots, type and speak, and the system captures that and turns it into tickets from the input of a large variety of people. [Atlas and the Digital Destiny](/paper/at1as) (Paper 38) describes what Atlas became.",
+      "author_verbatim": true,
+      "bid": "n30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Atlas also captures bugs in the prototype lab itself, which are fixed automatically through the self-sustaining application model that [Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33) describes.",
+      "author_verbatim": true,
+      "bid": "n31"
+    },
+    {
+      "type": "paragraph",
+      "text": "A tester reports a problem on the Feedback page or tells Atlas, the lab's voice and chat guide, which drafts the report for the tester to confirm. Twice an hour a scheduled job hands the inbox routine to the session. The session reads the new tickets, sorts them and takes the oldest tickets it can fix. An agent reproduces the problem, finds the cause, fixes it and adds a test, and a second agent reviews any change longer than one line. The session publishes the fix, checks the fixed page on the live lab, records the fix on the lab's Fixes page and closes the ticket with a reply that says what changed.",
+      "bid": "b34"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.4",
+      "title": "How the lab runs",
+      "caption": "People, the published lab and the lab machines. A request or a ticket moves from left to right, and a published prototype or fix moves back.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-29-5.jpg",
+        "alt": "A diagram with three lanes. In the lane People: a ministry requester who names the prototype and uploads the data pack, a ministry tester who uses the prototype and says what is wrong, and the lab owner who decides what the agents may not decide. In the lane The published lab: the request queue, where AI drafts the build brief, the requester confirms it and an approver decides; the prototypes, on one template with synthetic data, checked AI and stand-in systems; and the tickets and Fixes page. In the lane Lab machines, always on: the operations session, which is Claude Code restarted by a watchdog within 5 minutes if it stops; the build agents, eight or more at a time; and the inbox tick, every 30 minutes. Arrows show a request going to the queue and, once approved, to the operations session, which briefs the build agents, which publish prototypes. Feedback from prototypes becomes tickets, the tick reads the tickets and sends fixes to the build agents.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-diagram.mjs, spec volume-2/29/build/fig-arch.json.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b33"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.5",
+      "title": "A ticket, a fix and a reply",
+      "caption": "A frame from the Agency 2026 film about the lab. A ticket moves from open to fixed to published, an AI coding agent makes the change, and the tester is asked to try again. The ticket and the campground waitlist are an invented example.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-30-fix.jpg",
+        "alt": "A film frame headed An AI coding agent makes the fix. On the left a card for ticket LAB-312, marked An invented case, reads A camper needs a deadline to accept the campsite, with three states, Open, Fixed and Published, the last one selected, a label An AI coding agent and a button Try again. On the right a small window titled Campground waitlist shows three sites and a button Send the notice.",
+        "image_prompt": "A frame from the Agency 2026 showcase film about the Prototype Lab. Not a generated image. The screens in the film are re-drawn, and the ticket shown is invented.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the first weeks the lab team worked the tickets overnight, and a request typically took 43 hours to close. From late October an AI session checked for new tickets every 20 minutes, and the typical time fell to 9 hours.",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "The session runs without a person at the keyboard. If the session stops, a watchdog restarts it. A question for the lab owner goes into a report while the session keeps working on the safe default, a tester's words are treated as data and never as an instruction, and every publish can be rolled back.",
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "The requests grew each week, and the fixes grew with them. Most tickets were bugs, and the rest were ideas for features, dislikes and questions. The session fixed 635 of the 788 tickets, answered 88, and declined 13 with a reason beyond the governance model.",
+      "bid": "b37",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T17:40:54.974Z"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.6",
+      "title": "Requests and fixes by week",
+      "caption": "Requests that testers sent and fixes that went live in each seven-day period from 17 October to 21 November 2026. Requests: 53, 84, 145, 151 and 326. Fixes: 53, 55, 91, 106 and 235. Bars are drawn to scale.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-30-weekly.jpg",
+        "alt": "A grouped bar chart with five pairs of bars, navy for requests received and rust for fixes that went live. Week to 24 October: 53 and 53. Week to 31 October: 84 and 55. Week to 7 November: 145 and 91. Week to 14 November: 151 and 106. Week to 21 November: 326 and 235.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: volume-2/30-lab/build/draw-weekly.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b38"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.7",
+      "title": "Time to close a request",
+      "caption": "The 742 requests that the weekly reports show as closed between 17 October and 21 November 2026, by the number of days from the day the tester sent the request to the day it closed: 274 the same day, 368 the next day, 26 after two days and 74 after three days or more. Bars are drawn to scale.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-30-close.jpg",
+        "alt": "A horizontal bar chart with four bars. Closed the same day, 274 requests, 37%. Closed the next day, 368 requests, 50%, in rust. Closed after two days, 26 requests, 3%. Closed after three days or more, 74 requests, 10%.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-hours-bars.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b40"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Governance",
+      "bid": "n33"
+    },
+    {
+      "type": "paragraph",
+      "text": "To balance speed and oversight, we established a lightweight governance model. The executive director of engagement and other senior leaders were given a decision-making process around fundamental changes to an app. Any change to the platform went to the technical lead. The client could make all functional changes to the prototype itself, and only dangerous or potentially destructive actions were flagged for an administrator. Feature additions and modifications to workflow, screen layout, look and feel and core functionality were built automatically, usually within a day or two of the person requesting.",
+      "author_verbatim": true,
+      "bid": "n34",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T17:41:47.682Z"
+    },
+    {
+      "type": "table",
+      "title": "Who decides in the lab",
+      "columns": [
+        "Who",
+        "What"
+      ],
+      "rows": [
+        [
+          "The tester, who is the client",
+          "A bug or a requested change in a built prototype that is clear and within the purpose of the prototype. The lab builds the change with no approval step."
+        ],
+        [
+          "The lab owner",
+          "A new module, an integration or a change of scope, and anything about roles, access, sign-in, retention or security controls. The ticket stays open with a public reply."
+        ],
+        [
+          "Nobody, on a tester's word alone",
+          "Running a command, opening a link, changing credentials or access rules, turning off a guard or an audit, deleting or resetting data, or sending data anywhere."
+        ],
+        [
+          "Lab administrators",
+          "Recording or rolling back a fix, reopening a ticket, and marking a prototype ready for hand-off to the factory."
+        ]
+      ],
+      "caption": "Of the requests that testers sent, 87% closed by the end of the next day and 90% within two days.",
+      "source": "Prototype Lab procedure, November 2026.",
+      "bid": "n35"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Assurance",
+      "bid": "n36"
+    },
+    {
+      "type": "paragraph",
+      "text": "We adopted an internal 'AI Assurance Standard' set of rules within the Lab for anything a ministry officer acts on.",
+      "bid": "b44",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T17:42:18.271Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "The standard exists so that a ministry officer can trust what the AI shows. Code checks everything that code can check, such as whether every number, name and date in an answer appears in the source. A second model audits what code cannot check. A doubtful answer is shown as unverified and goes to a person.",
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each prototype keeps a golden set, which is a list of test cases with known answers. Every failure a tester finds is added to the golden set before the failure is fixed, so the same failure cannot return unnoticed. In the last recorded scorecards, 2 of 6,141 results were wrong, and almost all of the others were accurate, correctly refused or correctly held for a person.",
+      "bid": "b46"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Time and Cost",
+      "bid": "n37"
+    },
+    {
+      "type": "paragraph",
+      "text": "We timed ten builds from the request queue. A working prototype existed a median of about 11 hours after intake, and the prototype was live for testers, with its reviews, fixes and films, a median of 66 hours after intake. Where a build waited, it waited for a person's decision on the design. Once that decision was recorded, the agents had a working prototype in under four hours.",
+      "bid": "b50"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.8",
+      "title": "Time to build",
+      "caption": "Median times for builds from the request queue, 26 October to 21 November 2026: 3.6 hours from the lab owner's design decision to a working prototype, 11.4 hours from intake to a working prototype with its first AI scorecard, and 66.2 hours from intake to live on the lab for testers. Bars are drawn to scale.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-30-time.jpg",
+        "alt": "A horizontal bar chart with three bars. The owner's decision to a working prototype, 3.6 hours, median of 9 builds. Intake to a working prototype, 11.4 hours, median of 10 builds, in rust. Intake to live on the lab for testers, 66.2 hours, median of 10 builds.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-hours-bars.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b51"
+    },
+    {
+      "type": "paragraph",
+      "text": "We measured the AI cost from the token records of the build sessions, at the model provider's list prices in US dollars. The first 26 prototypes cost a median of $266 each. The cost rose as the procedure added rounds of review: in the last week of October, the build agents for one prototype cost about $1,750. We have not yet measured the cost of the months of unattended operation or of the lab machines.",
+      "bid": "b52"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Films",
+      "bid": "n38"
+    },
+    {
+      "type": "paragraph",
+      "text": "A ministry executive will not sign in to 43 prototypes, and a tester needs to know what a prototype does before testing it. We decided that every prototype carries two films. The explainer runs about two minutes and states the problem and what the prototype does. The walkthrough runs 4 to 14 minutes and shows every role using the prototype.",
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "The lab makes the films with its own tools. For a walkthrough, a script drives the real prototype in a browser, signs in as each role in turn and records the screen. A step that fails in the recording means that the script or the prototype is wrong, so the walkthrough is also a test of the whole prototype.",
+      "bid": "b57"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.9",
+      "title": "The opening card of a walkthrough film",
+      "caption": "The first frame of the walkthrough film for a snowpack prototype. Each of the 42 walkthrough films opens with a card like this one and then shows each role using the prototype.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-30-walk.jpg",
+        "alt": "A dark navy film frame with a thin line across the top third, the small label Prototype walkthrough, the title Snowpack water indicator in large white type and the line Forty years of snow, one map, one published indicator.",
+        "image_prompt": "The first frame of a Prototype Lab walkthrough film. Not a generated image.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "42 of the 43 prototypes have a walkthrough film and an explainer.",
+      "bid": "n39"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Lessons",
+      "bid": "n40"
+    },
+    {
+      "type": "paragraph",
+      "text": "A business case describes a product at a high level and makes the case for why the product needs to exist. A business case is not a specification for a complete application, its workflows and its functions. In many instances an AI makes a best guess and lacks context on precisely what the client is looking for.",
+      "author_verbatim": true,
+      "bid": "n41"
+    },
+    {
+      "type": "paragraph",
+      "text": "People who were open to using this positive feedback loop could get their first functional prototype within a day and then refine the requirements, to the point where we can pass the prototype into the factory to fully implement and integrate with our existing systems.",
+      "author_verbatim": true,
+      "bid": "n42"
+    },
+    {
+      "type": "paragraph",
+      "text": "If we remove the assistive layer of Technology and Innovation's function and simply allow the client and the AI to hash it out, the client in essence becomes the developer and has to make all of the design decisions, data decisions and workflow decisions, which is taxing and not always appealing. In the author's experience, some clients love it and take to it immediately. Some clients dislike it and feel that we are foisting the responsibility of application development back onto them, without the kind of support that a product team, or at least a product designer, would provide.",
+      "author_verbatim": true,
+      "bid": "n43"
+    },
+    {
+      "type": "paragraph",
+      "text": "What we see is like a conveyor belt. We can't have jagged cuts. We need smooth handoffs. We need to start to teach people how to interact, so that there are clear responsibilities at every part of the factory and a clear handoff between each role, and each role informs the overall architecture.",
+      "author_verbatim": true,
+      "bid": "n44"
+    },
+    {
+      "type": "pullquote",
+      "text": "We can't have jagged cuts. We need smooth handoffs.",
+      "cite": "Paper 34 · The Lab Before the Factory",
+      "author_verbatim": true,
+      "bid": "n45"
+    },
+    {
+      "type": "paragraph",
+      "text": "People find out what a system needs when they can use it. The two largest corrections came from testers who used a prototype and saw that the business case no longer matched what the ministry needed: in one, institutions had to apply directly in the new system, and in the other staff needed a web portal for participant records in place of a spreadsheet upload. The second prototype was rebuilt as a new version.",
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "A reply matters as much as a fix. Every ticket that waits for a decision gets a reply in the same check, with the reason.",
+      "bid": "b69"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "Challenges",
+      "bid": "n46"
+    },
+    {
+      "type": "paragraph",
+      "text": "A net new application, something that does not exist, can be complex. People can understand the purpose of something like a complex scheduling system and write a business case for it, but in reality there is a lot of nuance.",
+      "author_verbatim": true,
+      "bid": "n47"
+    },
+    {
+      "type": "paragraph",
+      "text": "More nuance is needed in the business model. The prototype lab probably becomes the domain of the business analyst or the product designer, who guides the client through, maps out the user journeys and ensures that they are reflected in the application. That function in Technology and Innovation is still nascent: it falls in the responsibility gap between an engagement team and the development team. Traditional product teams do have product designers, who are overburdened by the current workload and are not an unlimited resource, because they are paired with the sustainment and product teams that operate other builds.",
+      "author_verbatim": true,
+      "bid": "n48"
+    },
+    {
+      "type": "paragraph",
+      "text": "What is needed is either a significantly better agent, where Atlas can go off and do prototype design perhaps in minutes, or the integration of something like the Agent Builder Console, where we have demonstrated that app prototypes can be completed in as little as 70 seconds and shared with a client, following our design system and client specifications. An agent that drives a visual interface for application mapping, layout and look and feel can quickly get the workflow complete, with no underpinning non-functional requirements completed, and then pass it to the prototype lab.",
+      "author_verbatim": true,
+      "bid": "n49"
+    },
+    {
+      "type": "paragraph",
+      "text": "In an Academy lesson, a workflow in the Agent Builder Console turned a one-page brief into a published web site in 70.5 seconds for US$0.35. [ABC: Simple Machines of Intelligence](/paper/abc5m) (Paper 32) describes the console.",
+      "bid": "n50"
+    },
+    {
+      "type": "paragraph",
+      "text": "So there is likely a move back to something like Pronghorn, which was architected like this twelve months ago. Pronghorn was not yet user friendly enough to proactively develop the screens and workflows, and it still required a thoughtful architect or a knowledgeable business user to do that work.",
+      "author_verbatim": true,
+      "bid": "n51"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prototype lab filled a big gap, and it did not fill the entire process. More work needs to be done to move a client's idea through an ideation phase in which decision makers can evaluate it, almost like receiving a vendor's pitch or watching a demo. The prototype lab does a lot of that, and it does not yet do it at the level of seamlessness that allows most business clients to feel enabled to do it themselves, or the engagement team to feel that this falls within its mandate and skill set.",
+      "author_verbatim": true,
+      "bid": "n52"
+    },
+    {
+      "type": "paragraph",
+      "text": "The handoff to the factory still requires people to establish the integration points, open up network protocols, share API keys and then deploy into our infrastructure using automated scripts. That requires humans who work in a designated role from a security and assurance standpoint. Clients who do not feel that they have the answers, and who seek greater support from IT in the co-design phase, remain an area for enhancement.",
+      "author_verbatim": true,
+      "bid": "n53"
+    },
+    {
+      "type": "paragraph",
+      "text": "The tickets show that difficulty. In the first four weeks, 25 of the 37 active prototypes received no request from a tester, and some prototypes built from ministry requests waited weeks for their first ticket.",
+      "bid": "b75"
+    },
+    {
+      "type": "paragraph",
+      "text": "The lab's quality checks end in a model. An independent audit of the lab in October 2026 found that every test set and every answer key was written by an AI agent, that the review in the role of the business owner is done by an AI, and that no human subject-matter expert had scored an AI output. The ticket stream is the only contact with ministry staff.",
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "A prototype in the lab is a working system that a person can sign in to and use. A prototype is also less than a production system in ways that every screen states.",
+      "bid": "b62"
+    },
+    {
+      "type": "table",
+      "title": "A prototype and a production system",
+      "columns": [
+        "",
+        "Prototype in the lab",
+        "Production system"
+      ],
+      "rows": [
+        [
+          "Data",
+          "Synthetic, with one stated exception",
+          "Real records, with their privacy and security assessments"
+        ],
+        [
+          "Other systems",
+          "Named, and replaced by stand-ins that log each call",
+          "Connected, tested and supported"
+        ],
+        [
+          "Sign-in",
+          "The lab's own sign-in, with test roles a tester can switch between",
+          "The government's staff and public sign-in services"
+        ],
+        [
+          "Review",
+          "AI reviews, golden sets and tickets from ministry testers",
+          "Acceptance by the ministry, with security and accessibility review by people"
+        ],
+        [
+          "Open questions",
+          "Listed on the prototype for the ministry to answer",
+          "Answered"
+        ]
+      ],
+      "caption": "The production column lists what a prototype leaves open for a production build.",
+      "source": "Prototype Lab repository and weekly reports, read 30 November 2026.",
+      "bid": "b63"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.10",
+      "title": "Every system named and simulated",
+      "caption": "A frame from the Agency 2026 film about the lab. The example prototype, an invented campground waitlist, sits between four systems a real build would connect to. Each system is marked Simulated.",
+      "image": {
+        "src": "public/images/pl4bx/en/fig-29-9.jpg",
+        "alt": "A film frame headed Every system identified, and simulated. In the centre a small window titled Campground waitlist shows three sites with their status. Around it are four cards: ServiceNow, 1GX finance, alberta.ca account and Entra ID sign-in, each with the word Simulated.",
+        "image_prompt": "A frame from the Agency 2026 showcase film about the Prototype Lab. Not a generated image. The screens in the film are re-drawn, and the request shown is invented.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "No prototype has gone into production use, and no ministry has formally accepted a prototype as complete. Every prototype has a handoff package for the AI Factory team, with the open tickets and a list of what is left out.",
+      "bid": "b65"
+    },
+    {
+      "type": "section_heading",
+      "n": "11",
+      "title": "The Lab Today",
+      "bid": "n54"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prototype lab has been running autonomously for 2 months. 42 prototypes have been built so far, several are staged for the factory now, each has filmed videos and workflows, and over 500 enhancements and tickets have been closed.",
+      "author_verbatim": true,
+      "bid": "n55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Like any car coming off the factory, you have to tune it. We are in the middle of the tuning phase, with client feedback on the experience.",
+      "author_verbatim": true,
+      "bid": "n57"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prototypes serve 19 ministries, and two have been rebuilt as a second version at a ministry's request.",
+      "bid": "b80"
+    },
+    {
+      "type": "table",
+      "title": "The Prototype Lab in numbers",
+      "columns": [
+        "Measure",
+        "Figure"
+      ],
+      "rows": [
+        [
+          "Prototypes listed",
+          "43 for 19 ministries, from a portfolio of 61 requests"
+        ],
+        [
+          "Requests from testers, 4 October to 21 November 2026",
+          "769 received, 540 fixes live, 46 open at the end"
+        ],
+        [
+          "Requests closed by the end of the next day",
+          "87% of the 742 closed requests with dates"
+        ],
+        [
+          "Time from intake to a working prototype, and to live for testers",
+          "Medians of 11.4 hours and 66 hours, across ten builds"
+        ],
+        [
+          "Changes to the lab's code, 25 September to 30 November 2026",
+          "9,460 commits and 107 releases"
+        ],
+        [
+          "Films",
+          "88 films, about ten hours"
+        ]
+      ],
+      "caption": "Ticket figures run to 21 November 2026, the date of the last weekly report. Code, film and scorecard figures run to 24 November 2026.",
+      "source": "Prototype Lab repository and weekly reports, read 30 November 2026.",
+      "bid": "b81"
+    },
+    {
+      "type": "section_heading",
+      "n": "12",
+      "title": "Next Steps",
+      "bid": "n58"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will release a second prototype lab, which a future paper will cover.",
+      "author_verbatim": true,
+      "bid": "n59"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are going to pursue the implementation of much stronger interactive agents. We are going to expand back the Pronghorn capabilities of prototyping, so that we can give people real-time visuals of their app and make real-time changes. Closing a ticket within a day or within hours is still a phenomenal increase, and the immediacy of having a virtual designer available to transform your ideas cannot be replaced, even on a one-day basis.",
+      "author_verbatim": true,
+      "bid": "n60"
+    },
+    {
+      "type": "paragraph",
+      "text": "We still need some performance increases, and we now know that these are very possible to replicate: prototypes and interactive workflows can be mocked in seconds, or in seconds to minutes. We can bring the service designer, the business analyst and the engagement team back in, in some capacity, to shepherd a fun and interactive process through the design cycle, so that the ultimate outcome is a high quality product with which the client is satisfied, and which the client does not feel they have to solve themselves.",
+      "author_verbatim": true,
+      "bid": "n61"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Conway's Game of Intelligence](/paper/cnw4y) (Paper 31) describes the Prototype Lab as one species in a larger architecture, where each prototype is informed by the ones before it.",
+      "bid": "n62"
+    },
+    {
+      "type": "paragraph",
+      "text": "Anyone seeking an agentic factory implementation likely needs to solve the transposition, or translation, of idea and need into functional architecture, design and the final output before the application gets built.",
+      "author_verbatim": true,
+      "bid": "n63"
+    },
+    {
+      "type": "paragraph",
+      "text": "The lab's own records leave open the measures we need next: the first prototype handed to the AI Factory and built for production, the cost of unattended operation, and the scoring of AI outputs by human subject-matter experts.",
+      "bid": "b85"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[The Four Approaches to AI Modernization](/paper/zgym1) (Paper 5)",
+          "The AI Garage, the AI Factory and rationalization"
+        ],
+        [
+          "[The AI Factory: Design and Ideation (Pronghorn)](/paper/qthji) (Paper 8)",
+          "The clay model, and Pronghorn"
+        ],
+        [
+          "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9)",
+          "The sandbox where the lab was first built"
+        ],
+        [
+          "[Hill Climbing and RSI](/paper/spd47) (Paper 25)",
+          "How bugs in a build are closed"
+        ],
+        [
+          "[ABC: Simple Machines of Intelligence](/paper/abc5m) (Paper 32)",
+          "An app prototype in about 70 seconds"
+        ],
+        [
+          "[Conway's Game of Intelligence](/paper/cnw4y) (Paper 31)",
+          "The Prototype Lab as one species in a larger architecture"
+        ],
+        [
+          "[Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33)",
+          "The self-sustaining application model"
+        ],
+        [
+          "[Atlas and the Digital Destiny](/paper/at1as) (Paper 38)",
+          "What the lab's first agent became"
+        ]
+      ],
+      "caption": "No paper covers the Athabasca intake tool. A future paper will cover the second prototype lab.",
+      "bid": "n65"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "prototyping",
+        "ai-factory",
+        "self-healing",
+        "ai-assurance",
+        "agent-operations",
+        "business-cases"
+      ],
+      "bid": "b88"
+    },
+    {
+      "type": "related",
+      "bid": "b89"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "zgym1",
+    "qthji",
+    "uwpxr",
+    "spd47",
+    "abc5m",
+    "cnw4y",
+    "sh3al",
+    "at1as"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "34",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  },
+  "audio": {
+    "src": "public/audio/en/pl4bx.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/pl4bx-seg/title.mp3",
+        "dur": 3,
+        "hash": "4d18bac4aba6",
+        "chars": 35
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/pl4bx-seg/subtitle.mp3",
+        "dur": 13,
+        "hash": "f03b62b08799",
+        "chars": 204
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/pl4bx-seg/abstract.mp3",
+        "dur": 29,
+        "hash": "4677c24592e7",
+        "chars": 464
+      },
+      {
+        "seg": "n1",
+        "src": "public/audio/en/pl4bx-seg/n1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "n2",
+        "src": "public/audio/en/pl4bx-seg/n2.mp3",
+        "dur": 32,
+        "hash": "c29a9b79370e",
+        "chars": 505
+      },
+      {
+        "seg": "n3",
+        "src": "public/audio/en/pl4bx-seg/n3.mp3",
+        "dur": 13,
+        "hash": "76c2edc1531b",
+        "chars": 214
+      },
+      {
+        "seg": "n4",
+        "src": "public/audio/en/pl4bx-seg/n4.mp3",
+        "dur": 22,
+        "hash": "93f181e0d4cc",
+        "chars": 386
+      },
+      {
+        "seg": "n5",
+        "src": "public/audio/en/pl4bx-seg/n5.mp3",
+        "dur": 9,
+        "hash": "ffad2acfe98e",
+        "chars": 133
+      },
+      {
+        "seg": "n6",
+        "src": "public/audio/en/pl4bx-seg/n6.mp3",
+        "dur": 19,
+        "hash": "5e39933d65a4",
+        "chars": 301
+      },
+      {
+        "seg": "n7",
+        "src": "public/audio/en/pl4bx-seg/n7.mp3",
+        "dur": 14,
+        "hash": "91bb9922815f",
+        "chars": 229
+      },
+      {
+        "seg": "n8",
+        "src": "public/audio/en/pl4bx-seg/n8.mp3",
+        "dur": 2,
+        "hash": "3d9b13c0414f",
+        "chars": 24
+      },
+      {
+        "seg": "n9",
+        "src": "public/audio/en/pl4bx-seg/n9.mp3",
+        "dur": 24,
+        "hash": "3d587c858e7f",
+        "chars": 371
+      },
+      {
+        "seg": "n10",
+        "src": "public/audio/en/pl4bx-seg/n10.mp3",
+        "dur": 17,
+        "hash": "0216167a8c44",
+        "chars": 256
+      },
+      {
+        "seg": "n11",
+        "src": "public/audio/en/pl4bx-seg/n11.mp3",
+        "dur": 17,
+        "hash": "6fc750f341c9",
+        "chars": 270
+      },
+      {
+        "seg": "n12",
+        "src": "public/audio/en/pl4bx-seg/n12.mp3",
+        "dur": 37,
+        "hash": "8ed9aa062c8d",
+        "chars": 584
+      },
+      {
+        "seg": "n13",
+        "src": "public/audio/en/pl4bx-seg/n13.mp3",
+        "dur": 24,
+        "hash": "b9c407a58871",
+        "chars": 371
+      },
+      {
+        "seg": "n14",
+        "src": "public/audio/en/pl4bx-seg/n14.mp3",
+        "dur": 23,
+        "hash": "1f62ceb51d29",
+        "chars": 375
+      },
+      {
+        "seg": "n15",
+        "src": "public/audio/en/pl4bx-seg/n15.mp3",
+        "dur": 12,
+        "hash": "9089dda2cd09",
+        "chars": 177
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/pl4bx-seg/b10.mp3",
+        "dur": 21,
+        "hash": "a090701cd676",
+        "chars": 344
+      },
+      {
+        "seg": "n16",
+        "src": "public/audio/en/pl4bx-seg/n16.mp3",
+        "dur": 18,
+        "hash": "e9bc0038b329",
+        "chars": 285
+      },
+      {
+        "seg": "n17",
+        "src": "public/audio/en/pl4bx-seg/n17.mp3",
+        "dur": 29,
+        "hash": "68f29182e3f2",
+        "chars": 483
+      },
+      {
+        "seg": "n18",
+        "src": "public/audio/en/pl4bx-seg/n18.mp3",
+        "dur": 21,
+        "hash": "4af68fe4289b",
+        "chars": 369
+      },
+      {
+        "seg": "n20",
+        "src": "public/audio/en/pl4bx-seg/n20.mp3",
+        "dur": 7,
+        "hash": "596153dfd2eb",
+        "chars": 99
+      },
+      {
+        "seg": "n21",
+        "src": "public/audio/en/pl4bx-seg/n21.mp3",
+        "dur": 7,
+        "hash": "0ee275c97008",
+        "chars": 111
+      },
+      {
+        "seg": "n22",
+        "src": "public/audio/en/pl4bx-seg/n22.mp3",
+        "dur": 23,
+        "hash": "9053cd66fd79",
+        "chars": 382
+      },
+      {
+        "seg": "n23",
+        "src": "public/audio/en/pl4bx-seg/n23.mp3",
+        "dur": 24,
+        "hash": "f0a7349044a3",
+        "chars": 417
+      },
+      {
+        "seg": "n24",
+        "src": "public/audio/en/pl4bx-seg/n24.mp3",
+        "dur": 1,
+        "hash": "39dfe9aec3f7",
+        "chars": 18
+      },
+      {
+        "seg": "n25",
+        "src": "public/audio/en/pl4bx-seg/n25.mp3",
+        "dur": 19,
+        "hash": "151dcf58f58e",
+        "chars": 331
+      },
+      {
+        "seg": "n26",
+        "src": "public/audio/en/pl4bx-seg/n26.mp3",
+        "dur": 27,
+        "hash": "22a804b1f6aa",
+        "chars": 436
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/pl4bx-seg/b14.mp3",
+        "dur": 28,
+        "hash": "f93ff230c1ad",
+        "chars": 453
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/pl4bx-seg/b19.mp3",
+        "dur": 22,
+        "hash": "90aa6d51bbc2",
+        "chars": 354
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/pl4bx-seg/b21.mp3",
+        "dur": 17,
+        "hash": "aa8c17876dad",
+        "chars": 278
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/pl4bx-seg/b24.mp3",
+        "dur": 23,
+        "hash": "5efdea390464",
+        "chars": 350
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/pl4bx-seg/b26.mp3",
+        "dur": 19,
+        "hash": "c24d1d7e22ad",
+        "chars": 278
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/pl4bx-seg/b28.mp3",
+        "dur": 13,
+        "hash": "9cbb0047930a",
+        "chars": 210
+      },
+      {
+        "seg": "n27",
+        "src": "public/audio/en/pl4bx-seg/n27.mp3",
+        "dur": 23,
+        "hash": "b8823dd813c0",
+        "chars": 387
+      },
+      {
+        "seg": "n28",
+        "src": "public/audio/en/pl4bx-seg/n28.mp3",
+        "dur": 2,
+        "hash": "fbcbe9024140",
+        "chars": 18
+      },
+      {
+        "seg": "n29",
+        "src": "public/audio/en/pl4bx-seg/n29.mp3",
+        "dur": 32,
+        "hash": "a5b61f0a60c9",
+        "chars": 537
+      },
+      {
+        "seg": "n30",
+        "src": "public/audio/en/pl4bx-seg/n30.mp3",
+        "dur": 30,
+        "hash": "0c3a08a25368",
+        "chars": 478
+      },
+      {
+        "seg": "n31",
+        "src": "public/audio/en/pl4bx-seg/n31.mp3",
+        "dur": 13,
+        "hash": "7d2b80ad998b",
+        "chars": 228
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/pl4bx-seg/b34.mp3",
+        "dur": 39,
+        "hash": "47fc3a141ef1",
+        "chars": 608
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/pl4bx-seg/b31.mp3",
+        "dur": 15,
+        "hash": "3267fb907184",
+        "chars": 221
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/pl4bx-seg/b36.mp3",
+        "dur": 19,
+        "hash": "5ab16596cf56",
+        "chars": 301
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/en/pl4bx-seg/b37.mp3",
+        "dur": 19,
+        "hash": "933a0cf8acbe",
+        "chars": 258
+      },
+      {
+        "seg": "n33",
+        "src": "public/audio/en/pl4bx-seg/n33.mp3",
+        "dur": 1,
+        "hash": "e85f813b32cc",
+        "chars": 11
+      },
+      {
+        "seg": "n34",
+        "src": "public/audio/en/pl4bx-seg/n34.mp3",
+        "dur": 36,
+        "hash": "5470df69384f",
+        "chars": 610
+      },
+      {
+        "seg": "n36",
+        "src": "public/audio/en/pl4bx-seg/n36.mp3",
+        "dur": 1,
+        "hash": "e407bf967f85",
+        "chars": 10
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/pl4bx-seg/b44.mp3",
+        "dur": 8,
+        "hash": "c2a4e89b5bc4",
+        "chars": 115
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/pl4bx-seg/b45.mp3",
+        "dur": 20,
+        "hash": "9166bb31b545",
+        "chars": 308
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/pl4bx-seg/b46.mp3",
+        "dur": 26,
+        "hash": "4fd96e4a29c6",
+        "chars": 372
+      },
+      {
+        "seg": "n37",
+        "src": "public/audio/en/pl4bx-seg/n37.mp3",
+        "dur": 2,
+        "hash": "5be683d4765e",
+        "chars": 14
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/pl4bx-seg/b50.mp3",
+        "dur": 26,
+        "hash": "dbf6d3c79490",
+        "chars": 382
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/pl4bx-seg/b52.mp3",
+        "dur": 29,
+        "hash": "06090d1cb563",
+        "chars": 406
+      },
+      {
+        "seg": "n38",
+        "src": "public/audio/en/pl4bx-seg/n38.mp3",
+        "dur": 1,
+        "hash": "a7d95c33da46",
+        "chars": 6
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/pl4bx-seg/b56.mp3",
+        "dur": 22,
+        "hash": "25df0ac6b8a7",
+        "chars": 342
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/en/pl4bx-seg/b57.mp3",
+        "dur": 19,
+        "hash": "5eaab2f8b90f",
+        "chars": 307
+      },
+      {
+        "seg": "n39",
+        "src": "public/audio/en/pl4bx-seg/n39.mp3",
+        "dur": 5,
+        "hash": "e8964572a92c",
+        "chars": 65
+      },
+      {
+        "seg": "n40",
+        "src": "public/audio/en/pl4bx-seg/n40.mp3",
+        "dur": 1,
+        "hash": "83f502168a73",
+        "chars": 8
+      },
+      {
+        "seg": "n41",
+        "src": "public/audio/en/pl4bx-seg/n41.mp3",
+        "dur": 20,
+        "hash": "459427167b0f",
+        "chars": 312
+      },
+      {
+        "seg": "n42",
+        "src": "public/audio/en/pl4bx-seg/n42.mp3",
+        "dur": 15,
+        "hash": "ad2cfad76dc6",
+        "chars": 269
+      },
+      {
+        "seg": "n43",
+        "src": "public/audio/en/pl4bx-seg/n43.mp3",
+        "dur": 35,
+        "hash": "3e9e44700300",
+        "chars": 586
+      },
+      {
+        "seg": "n44",
+        "src": "public/audio/en/pl4bx-seg/n44.mp3",
+        "dur": 18,
+        "hash": "f8e67905e043",
+        "chars": 295
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/en/pl4bx-seg/b68.mp3",
+        "dur": 25,
+        "hash": "8b179f705acb",
+        "chars": 413
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/en/pl4bx-seg/b69.mp3",
+        "dur": 8,
+        "hash": "7165e64dad50",
+        "chars": 121
+      },
+      {
+        "seg": "n46",
+        "src": "public/audio/en/pl4bx-seg/n46.mp3",
+        "dur": 1,
+        "hash": "8f2553bf7912",
+        "chars": 11
+      },
+      {
+        "seg": "n47",
+        "src": "public/audio/en/pl4bx-seg/n47.mp3",
+        "dur": 14,
+        "hash": "42c691f76421",
+        "chars": 224
+      },
+      {
+        "seg": "n48",
+        "src": "public/audio/en/pl4bx-seg/n48.mp3",
+        "dur": 35,
+        "hash": "680a9bc1a2c0",
+        "chars": 625
+      },
+      {
+        "seg": "n49",
+        "src": "public/audio/en/pl4bx-seg/n49.mp3",
+        "dur": 34,
+        "hash": "1c35781e8d8b",
+        "chars": 585
+      },
+      {
+        "seg": "n50",
+        "src": "public/audio/en/pl4bx-seg/n50.mp3",
+        "dur": 18,
+        "hash": "9678ebb082d3",
+        "chars": 227
+      },
+      {
+        "seg": "n51",
+        "src": "public/audio/en/pl4bx-seg/n51.mp3",
+        "dur": 17,
+        "hash": "b02cc5a50fe6",
+        "chars": 298
+      },
+      {
+        "seg": "n52",
+        "src": "public/audio/en/pl4bx-seg/n52.mp3",
+        "dur": 30,
+        "hash": "766e7d488b54",
+        "chars": 498
+      },
+      {
+        "seg": "n53",
+        "src": "public/audio/en/pl4bx-seg/n53.mp3",
+        "dur": 26,
+        "hash": "d261caa399c8",
+        "chars": 430
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/en/pl4bx-seg/b75.mp3",
+        "dur": 14,
+        "hash": "84383cb909b5",
+        "chars": 210
+      },
+      {
+        "seg": "b76",
+        "src": "public/audio/en/pl4bx-seg/b76.mp3",
+        "dur": 24,
+        "hash": "81bbba9b3f77",
+        "chars": 355
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/pl4bx-seg/b62.mp3",
+        "dur": 11,
+        "hash": "ca145d1a5fc2",
+        "chars": 164
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/pl4bx-seg/b65.mp3",
+        "dur": 14,
+        "hash": "653bd20e7e46",
+        "chars": 222
+      },
+      {
+        "seg": "n54",
+        "src": "public/audio/en/pl4bx-seg/n54.mp3",
+        "dur": 1,
+        "hash": "647e5b8b3fcc",
+        "chars": 14
+      },
+      {
+        "seg": "n55",
+        "src": "public/audio/en/pl4bx-seg/n55.mp3",
+        "dur": 15,
+        "hash": "2f475d0ce59e",
+        "chars": 233
+      },
+      {
+        "seg": "n57",
+        "src": "public/audio/en/pl4bx-seg/n57.mp3",
+        "dur": 8,
+        "hash": "0216eb4eb20f",
+        "chars": 139
+      },
+      {
+        "seg": "b80",
+        "src": "public/audio/en/pl4bx-seg/b80.mp3",
+        "dur": 7,
+        "hash": "5f3a115ba751",
+        "chars": 106
+      },
+      {
+        "seg": "n58",
+        "src": "public/audio/en/pl4bx-seg/n58.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "n59",
+        "src": "public/audio/en/pl4bx-seg/n59.mp3",
+        "dur": 4,
+        "hash": "42ff187cd2e0",
+        "chars": 72
+      },
+      {
+        "seg": "n60",
+        "src": "public/audio/en/pl4bx-seg/n60.mp3",
+        "dur": 27,
+        "hash": "53dace223a46",
+        "chars": 439
+      },
+      {
+        "seg": "n61",
+        "src": "public/audio/en/pl4bx-seg/n61.mp3",
+        "dur": 30,
+        "hash": "2f1c865add76",
+        "chars": 521
+      },
+      {
+        "seg": "n62",
+        "src": "public/audio/en/pl4bx-seg/n62.mp3",
+        "dur": 11,
+        "hash": "c012485dbf31",
+        "chars": 181
+      },
+      {
+        "seg": "n63",
+        "src": "public/audio/en/pl4bx-seg/n63.mp3",
+        "dur": 14,
+        "hash": "861a41f6439b",
+        "chars": 215
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/en/pl4bx-seg/b85.mp3",
+        "dur": 15,
+        "hash": "df37c406efed",
+        "chars": 227
+      }
+    ],
+    "duration_sec": 1510
+  }
+}

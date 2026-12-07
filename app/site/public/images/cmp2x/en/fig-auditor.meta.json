@@ -1,0 +1,82 @@
+{
+  "paper_id": "cmp2x",
+  "locale": "en",
+  "slot": "fig-auditor",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/cmp2x/en/fig-auditor.jpg",
+    "height": 560,
+    "nodes": [
+      {
+        "id": "p",
+        "x": 80,
+        "y": 90,
+        "w": 440,
+        "h": 130,
+        "title": "The prime agent",
+        "lines": [
+          "Claude Opus 5.5",
+          "does the work"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "a",
+        "x": 1080,
+        "y": 90,
+        "w": 440,
+        "h": 130,
+        "title": "The auditor model",
+        "lines": [
+          "Gemini 4 Neon, in its own context,",
+          "with read-only access"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "f",
+        "x": 580,
+        "y": 330,
+        "w": 440,
+        "h": 130,
+        "title": "A register of findings",
+        "lines": [
+          "each one fixed, or refuted",
+          "with evidence"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "p",
+        "to": "a",
+        "label": "the work and the chain of thought",
+        "labelDy": -14
+      },
+      {
+        "from": "a",
+        "to": "f",
+        "fromSide": "b",
+        "toSide": "r",
+        "label": "flags mistakes",
+        "labelDx": 120,
+        "labelDy": 10,
+        "tone": "rust"
+      },
+      {
+        "from": "f",
+        "to": "p",
+        "fromSide": "l",
+        "toSide": "b",
+        "label": "fed back to fix",
+        "labelDx": -120,
+        "labelDy": 10
+      }
+    ],
+    "note": "THE LOOP REPEATS UNTIL BOTH MODELS REACH CONCURRENCE."
+  },
+  "generated_at": "2026-12-01T00:33:34.245Z",
+  "bytes_jpg": 47982,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

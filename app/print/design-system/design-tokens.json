@@ -1,0 +1,146 @@
+{
+  "$comment": "Government of Alberta publication design tokens. Derived from 'Alberta Publication Design System.dc.html'. The renderer reads ONLY this file for colour, type, spacing and geometry. Never hard-code these in scripts.",
+  "meta": {
+    "name": "Government of Alberta Publication Design System",
+    "version": "1.0",
+    "page": "US Letter",
+    "derivedFrom": "Government of Alberta Visual Identity"
+  },
+  "color": {
+    "abBlue": {
+      "deep":   "#002060",
+      "navy":   "#002C4E",
+      "800":    "#002C4E",
+      "700":    "#004C8C",
+      "600":    "#0077CD",
+      "500":    "#0096DE",
+      "400":    "#00B6ED",
+      "300":    "#5FC8F3",
+      "200":    "#9AD7F9",
+      "100":    "#CFEBFC",
+      "50":     "#EAF6FE"
+    },
+    "brandPrimary": "#0077CD",
+    "skyBlue": "#00B6ED",
+    "grey": {
+      "900": "#1A1D21",
+      "800": "#2E3338",
+      "700": "#4A4F55",
+      "600": "#6B7178",
+      "500": "#8C9197",
+      "400": "#B4B8BE",
+      "300": "#D0D1DB",
+      "200": "#E3E5EA",
+      "100": "#F1F2F5",
+      "50":  "#F8F9FB",
+      "white": "#FFFFFF"
+    },
+    "accent": {
+      "brickRed": "#9E2B33",
+      "brickRedTint": "#F6E7E8",
+      "plum": "#730067",
+      "forest": "#3A6B35",
+      "amber": "#B26B00"
+    },
+    "text": {
+      "body": "#2E3338",
+      "muted": "#6B7178",
+      "onDark": "#FFFFFF",
+      "headingNavy": "#002C4E"
+    },
+    "border": {
+      "subtle": "#E3E5EA",
+      "default": "#D0D1DB"
+    },
+    "surface": {
+      "page": "#FFFFFF",
+      "wash": "#EAF6FE",
+      "dark": "#002C4E"
+    },
+    "link": {
+      "screen": "#0077CD",
+      "print": "#730067"
+    },
+    "scrim": "rgba(0,44,78,0.55)"
+  },
+  "font": {
+    "sans": "Archivo",
+    "sansStack": "'Archivo','Acumin Pro SemiCondensed','Helvetica Neue',Calibri,Arial,sans-serif",
+    "docxFallback": "Helvetica Neue",
+    "mono": "'IBM Plex Mono',Consolas,monospace",
+    "productionSwap": "Acumin Pro SemiCondensed"
+  },
+  "type": {
+    "$comment": "screenPx = web preview size; printPt = the size used in the Letter PDF/DOCX. weight is CSS font-weight.",
+    "display":        { "screenPx": 62, "printPt": 40, "weight": 800, "lineHeight": 1.02, "letterSpacing": "-0.02em" },
+    "h1":             { "screenPx": 44, "printPt": 26, "weight": 700, "lineHeight": 1.08, "letterSpacing": "-0.02em" },
+    "pageTitle":      { "screenPx": 35, "printPt": 23, "weight": 700, "lineHeight": 1.10, "letterSpacing": "-0.01em" },
+    "h2":             { "screenPx": 34, "printPt": 15, "weight": 700, "lineHeight": 1.12 },
+    "sectionHeading": { "screenPx": 17, "printPt": 12.5, "weight": 700, "lineHeight": 1.2, "color": "brandPrimary" },
+    "lead":           { "screenPx": 17, "printPt": 12, "weight": 600, "lineHeight": 1.45, "color": "headingNavy" },
+    "body":           { "screenPx": 14, "printPt": 10.5, "weight": 400, "lineHeight": 1.55 },
+    "bodySmall":      { "screenPx": 12.5, "printPt": 9.5, "weight": 400, "lineHeight": 1.5 },
+    "caption":        { "screenPx": 12, "printPt": 8, "weight": 700, "lineHeight": 1.4, "letterSpacing": "0.08em", "transform": "uppercase", "color": "muted" },
+    "footnote":       { "screenPx": 10, "printPt": 7.5, "weight": 400, "lineHeight": 1.4, "color": "muted" },
+    "eyebrow":        { "screenPx": 12, "printPt": 8, "weight": 700, "lineHeight": 1.2, "letterSpacing": "0.1em", "transform": "uppercase" },
+    "runningHeader":  { "screenPx": 11, "printPt": 8, "weight": 400, "lineHeight": 1.3, "color": "muted" }
+  },
+  "spacing": {
+    "$comment": "8px base grid on screen; pt steps map for print.",
+    "space1": 4, "space2": 8, "space3": 12, "space4": 16, "space5": 24,
+    "space6": 32, "space7": 48, "space8": 64
+  },
+  "radius": {
+    "control": 6,
+    "card": 10,
+    "panel": 16,
+    "small": 4
+  },
+  "page": {
+    "$comment": "US Letter. Points are the print unit. Pixel equivalents at 96dpi shown for the HTML renderer (1pt = 1.3333px).",
+    "widthPt": 612,
+    "heightPt": 792,
+    "widthPx": 816,
+    "heightPx": 1056,
+    "dpi": 96,
+    "margin": {
+      "topPt": 84,
+      "bottomPt": 48,
+      "leftPt": 54,
+      "rightPt": 54,
+      "topPx": 112,
+      "bottomPx": 64,
+      "leftPx": 72,
+      "rightPx": 72
+    },
+    "header": {
+      "baselinePt": 36,
+      "baselinePx": 48,
+      "rule": "1px solid border.default"
+    },
+    "footerBaselinePt": 27
+  },
+  "logo": {
+    "wordmark": "assets/branding/alberta-wordmark.png",
+    "wordmarkWhitePlate": true,
+    "signature": "assets/branding/alberta-signature.png",
+    "signatureWhite": "assets/branding/alberta-signature-white.png",
+    "coverHeightPx": 30,
+    "headerHeightPx": 26,
+    "plate": { "background": "#FFFFFF", "radius": 6, "padding": "11px 15px" }
+  },
+  "imagery": {
+    "style": "Real, warm documentary photography of Albertans, industry and landscape. Full colour, never duotone.",
+    "scrim": "rgba(0,44,78,0.55)",
+    "coverGradient": "linear-gradient(180deg,rgba(0,44,78,0.30) 0%,rgba(0,44,78,0.20) 45%,rgba(0,44,78,0.82) 100%)",
+    "iconSet": { "onLight": "assets/icons", "onDark": "assets/icons-white" }
+  },
+  "components": {
+    "callout": { "background": "abBlue.800", "accentBar": "abBlue.400", "radius": 10, "text": "onDark" },
+    "pillarBand": { "background": "abBlue.800", "radius": 12 },
+    "contentsLeader": { "level1": "2px dotted border.default", "level2": "1px dotted border.default" },
+    "initiativeItem": { "borderLeft": "4px solid abBlue.600" },
+    "iconTile": { "background": "abBlue.50", "radius": 10, "sizePx": 52 },
+    "coverAccentBar": { "color": "abBlue.400", "heightPx": 14 }
+  }
+}

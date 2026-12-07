@@ -1,0 +1,981 @@
+{
+  "id": "gr4ge",
+  "num": "28",
+  "sequence": "28 of 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "AI Garage 2.0",
+  "subtitle": "AI can find and patch vulnerabilities across our code estate. The harder engineering is the delivery system that takes each patch safely into production.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 12,
+  "status": "Published",
+  "tags": [
+    "ai-garage",
+    "remediation",
+    "vulnerabilities",
+    "delivery",
+    "assurance"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta uses AI to remediate vulnerabilities in the systems whose code we own, and is building the delivery systems that take each patch safely into production. The AI Garage, introduced in Volume One's paper on the four approaches to modernization, has moved from understanding what is wrong to fixing it at scale.",
+  "hero_image": {
+    "src": "public/images/gr4ge/en/hero.jpg",
+    "alt": "A large workshop garage at night seen from its open doorway. An old sedan is raised on a hydraulic hoist, lit from below by work lamps, while two mechanics work under it and a third reads a clipboard beside a tool chest. A jack and stands rest on the floor, and rows of vehicles wait behind.",
+    "image_prompt": "An editorial cover illustration of a large workshop garage at night seen from the open doorway. Rows of vehicles stretch into the distance, and one old sedan in the foreground is raised on a hydraulic hoist with its underside lit by work lamps. Two mechanics in coveralls work beneath it while a third reads a clipboard beside a rolling tool chest; a jack and stands rest on the floor. Prairie night sky and distant mountains through the high windows. Muted Alberta cream palette, deep navy line work, rust accents on the hoist and the work lamps, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "gr4ge-tldr",
+    "title": "AI Garage 2.0",
+    "locale": "en",
+    "owner_id": "gr4ge",
+    "slides": [
+      {
+        "id": "01",
+        "title": "AI Garage 2.0",
+        "visual": "image",
+        "caption": "Paper 28 · AI Garage 2.0",
+        "subcaption": "Writing a patch is one thing; applying it is harder.",
+        "image": {
+          "src": "public/images/gr4ge/en/hero.jpg",
+          "alt": "A large workshop garage at night seen from its open doorway. An old sedan is raised on a hydraulic hoist, lit from below by work lamps, while two mechanics work under it and a third reads a clipboard beside a tool chest. A jack and stands rest on the floor, and rows of vehicles wait behind.",
+          "image_prompt": "An editorial cover illustration of a large workshop garage at night seen from the open doorway. Rows of vehicles stretch into the distance, and one old sedan in the foreground is raised on a hydraulic hoist with its underside lit by work lamps. Two mechanics in coveralls work beneath it while a third reads a clipboard beside a rolling tool chest; a jack and stands rest on the floor. Prairie night sky and distant mountains through the high windows. Muted Alberta cream palette, deep navy line work, rust accents on the hoist and the work lamps, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "AI Garage 2.0. The AI Garage has moved from understanding what is wrong to fixing it at scale.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "The whole estate",
+        "visual": "stat",
+        "caption": "One run in August 2026",
+        "visual_config": {
+          "stat_value": "55,275",
+          "stat_label": "findings closed across 3,750 repositories in 42.9 hours, for $125,621"
+        },
+        "text": "In one run in August, the AI Garage took 3,750 repositories through its pipeline and closed 55,275 findings. Critical findings fell from 13,191 to 251."
+      },
+      {
+        "id": "03",
+        "title": "Evidence for every fix",
+        "visual": "stat",
+        "caption": "We do not trust AI implicitly",
+        "visual_config": {
+          "stat_value": "87.5%",
+          "stat_label": "of the fixes in that run were proven by a machine check"
+        },
+        "text": "We don't trust AI implicitly. We need evidence that the cure is not worse than the affliction. When all the checks pass, we have found no downstream failures.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Systems of delivery",
+        "visual": "stat",
+        "caption": "The focus for 2027",
+        "visual_config": {
+          "stat_value": "27%",
+          "stat_label": "of repositories had a CI pipeline that could validate a patch by itself"
+        },
+        "text": "Writing a patch turned out to be easier than applying it. Systems of delivery are our primary engineering focus for 2027, and self-healing applications are the apex architecture for where this goes next.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Car and the Hoist"
+    },
+    {
+      "n": "03",
+      "title": "From Understanding to Delivery"
+    },
+    {
+      "n": "04",
+      "title": "Evidence for Every Fix"
+    },
+    {
+      "n": "05",
+      "title": "Lessons"
+    },
+    {
+      "n": "06",
+      "title": "Challenges"
+    },
+    {
+      "n": "07",
+      "title": "The Garage Today"
+    },
+    {
+      "n": "08",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "Since before Volume One was released, we have worked round the clock to remediate the vulnerabilities in our systems. The first version of the AI Garage, Git Insights Hub, gave us a technical understanding of what was wrong. From May to August, we applied AI at scale: one automated wave took about 43 hours, cost about $125,000 and patched tens of thousands of vulnerabilities. By October, we had a dedicated AI Garage team, and we have now completed the dependency patches on roughly 3,700 of our 4,000 repositories."
+    },
+    {
+      "type": "paragraph",
+      "text": "We don't trust AI implicitly, so we need evidence that the cure is no worse than the illness. AI reread our code and added documentation, evals and CI pipelines to nearly every repository, and we built an assurance framework and testing around every patch. When all the checks pass, we have found no downstream failures.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Writing a patch turned out to be easier than applying it. Delivery methods are antiquated, and a residual gap remains in legacy systems that still depend on manual builds and on people to implement the fix. Systems of delivery are our primary engineering focus for 2027, and self-healing applications are the apex architecture for where this goes next.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "CRITICAL FINDINGS ACROSS THE ESTATE",
+      "value": "13,191 to 251",
+      "body": "In one run of 42.9 hours in August 2026, the AI Garage took 3,750 repositories through its pipeline and resolved 98% of the critical findings, at a compute cost of $125,621.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Car and the Hoist",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Four Approaches to AI Modernization](/paper/zgym1) (Paper 5) set out four ways to modernize a government system with AI. The first is the AI Garage, which repairs and replaces systems one at a time. This paper continues the story of the AI Garage.",
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "Continuing the theme of [Cyber 2.0](/paper/cyb2r) (Paper 27), it comes down to how AI is useful in remediating our systems. Since before we released Volume One of the white papers, we have been working round the clock to remediate as many of the vulnerabilities in our existing systems as possible, and we have been getting really good at it.",
+      "author_verbatim": true,
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "The team has automated numerous patches that close dependency vulnerabilities primarily, and code vulnerabilities to a lesser extent, in the existing systems for which we own the code and are responsible for it. A dependency is a library that an application relies on, and a dependency vulnerability is a known flaw in one of those libraries.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Writing a patch is one thing; applying it is in fact harder. Applying a patch requires as much engineering or more when the system has no CI pipeline and no automation built into it. A CI pipeline is an automated path that builds and tests every change.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "It's one thing to know the car is broken, and it's the second thing to know how to fix it. But the whole thing is maybe for naught if you don't have a jack or a hoist to pick up the car and get to work on it.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are now able to detect an endless plurality of vulnerabilities in any system. Models like Mythos are seemingly relentless in finding these vulnerabilities. It is much harder to orchestrate the change culture needed to allow the transformation to occur in the first place.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "From Understanding to Delivery",
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first version was Git Insights Hub, which provided a technical understanding of what was wrong. [Git Insights](/paper/bbkac) (Paper 3) describes that tool, which scans the whole code estate and reports the state of every repository. The AI Garage reads the findings that Git Insights Hub stores and repairs them. Through the summer and into the fall we transformed that understanding into a delivery system that is capable of remediating what it finds.",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "May to August was the main opportunity to apply these methods at scale and to close off those vulnerabilities.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "In August, one automated wave took every repository in the estate through a build-and-fix pipeline. The run started from a deliberate premise: trust no earlier all-clear. We staged 3,750 repositories, and 99.9% reached a final state.",
+      "bid": "b16"
+    },
+    {
+      "type": "table",
+      "title": "The whole-estate run",
+      "columns": [
+        "Measure",
+        "Figure"
+      ],
+      "rows": [
+        [
+          "Repositories staged",
+          "3,750"
+        ],
+        [
+          "Findings closed",
+          "32,479 distinct vulnerabilities: 29,273 in dependencies and 3,206 in code"
+        ],
+        [
+          "Critical findings",
+          "13,191 before the run and 251 after (98% fewer)"
+        ],
+        [
+          "Length of the run",
+          "42.9 hours, on 30 machines with up to about 300 repositories in work at once"
+        ],
+        [
+          "Compute cost",
+          "$125,621 at list prices, about $34 for each repository"
+        ],
+        [
+          "Fixes proven by a machine check",
+          "31,007 of 35,453 (87.5%)"
+        ]
+      ],
+      "caption": "Every change was held for review, and nothing was pushed during the run.",
+      "source": "AI Garage whole-estate run report, August 9, 2026.",
+      "bid": "b17"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.1",
+      "title": "Before and after the run",
+      "caption": "Dependency vulnerabilities across the estate fell from 109,170 to 4,791, and critical findings fell from 13,191 to 251.",
+      "image": {
+        "src": "public/images/gr4ge/en/fig-28-1.jpg",
+        "alt": "Four horizontal bars drawn to scale: dependency vulnerabilities before, 109,170; after, 4,791, in rust; critical findings before, 13,191; after, 251, a thin sliver.",
+        "image_prompt": "Drawn by code, not by an image model, so the bars are to scale. Script: scripts/draw-hours-bars.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each repository went through the same steps. A council of five Claude planners and five Gemini planners agreed a plan before any change. A conductor drove the fix loop. A model from the other vendor reviewed the code for flaws that pattern scanners miss, a scanner checked the code again, and a final review closed the run. Every change was kept as a patch and held.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Those vulnerabilities were closed ahead of critical gaps being detected, which is where the work became extremely relevant.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "The bigger engineering task was understanding the mapping between all of our systems, our ministries, our programs, our databases and our infrastructure, and building the methods to implement the fixes rapidly, so that once a patch was ready we had a system of delivery.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Evidence for Every Fix",
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "If we trusted AI, the fixes were ready to go. We don't trust AI implicitly. We need evidence, which means we need to evaluate what is going on with the fix and prove that the cure is not worse than the affliction.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "We run this the way IT has traditionally run it, with a lot of evals and a lot of tests. Most of our systems did not have sufficient evals, did not have CI pipelines and lacked the requisite documentation, so those three things were added into nearly every repository automatically. We had AI reread every line of code that we could, and develop the documentation and the mapping: what each system is, where its dependencies lie, what its technology stack is and what remediation it needs.",
+      "author_verbatim": true,
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "That due diligence let us first put an assurance framework around the patches, and then build a testing ecosystem.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "We do not trust AI, so what have we trusted for years, in addition to our tests? We have trusted whether the code builds, whether the application opens, whether the tests pass and whether all the critical functions work.",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.2",
+      "title": "What a patch must pass",
+      "caption": "The checks we trust, in the order a patch meets them.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "The code builds",
+            "desc": "The patched application compiles and opens."
+          },
+          {
+            "title": "The unit tests pass",
+            "desc": "Each rule of the code still gives the right result."
+          },
+          {
+            "title": "The CI pipeline tests pass",
+            "desc": "The repository's own automated pipeline accepts the change."
+          },
+          {
+            "title": "The agentic harnesses pass",
+            "desc": "The agents that check standards, quality and documentation find no fault."
+          },
+          {
+            "title": "The red and blue teams pass",
+            "desc": "The attacking agent finds no new way in, and the defending agent confirms the controls."
+          }
+        ]
+      },
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "As you pull on the thread of vulnerability, to get to a solution that is meaningful you have to go the whole way, which is mapping these systems and building in the tests and the testing infrastructure.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are now building fully agentic integrated system tests. We stay cautiously optimistic about AI's ability to remediate these systems. What we will trust is that all of the tests pass, that the application functions and that the data and everything else is intact, with AI leading us through that process.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "table",
+      "title": "Who can prove a fix",
+      "columns": [
+        "",
+        "Repositories with a CI pipeline",
+        "Repositories without one"
+      ],
+      "rows": [
+        [
+          "Share of the estate in August 2026",
+          "1,001 repositories, about 27%",
+          "2,728 repositories, about 73%"
+        ],
+        [
+          "What happens to a staged patch",
+          "The repository's own pipeline validates the patch before merge",
+          "The patch is staged but cannot validate itself"
+        ],
+        [
+          "What the run added along the way",
+          "Tests in 994 repositories",
+          "Documentation written or improved in 2,055 repositories"
+        ]
+      ],
+      "caption": "A repository's CI pipeline was the biggest single factor in whether a change was ready to merge.",
+      "source": "AI Garage whole-estate run report, August 9, 2026.",
+      "bid": "b30"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Lessons",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "As in all things, getting to the prototype was the easy part, and building the team around it was harder.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "We had to slow down to speed up. While we could patch, the patch was worth nothing if not married with the pipeline.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "pullquote",
+      "text": "The repair is only as good as your willingness for the mechanic to implement it.",
+      "cite": "Paper 28 · AI Garage 2.0",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "The delivery methods are antiquated, and we absolutely need to focus on systems of delivery as our primary engineering focus in this space in 2027.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Challenges",
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have had tremendous success in applying models like Mythos and Opus. The biggest struggle is the continual application of engineering resources to build out all of the infrastructure around them.",
+      "author_verbatim": true,
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "We still have build books and delivery systems that are not automated, and we need to bring these into 2027 with us. A build book is a written set of steps that a person follows to compile and release an application by hand.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "That means radically transforming a \"comfortable\" status quo, comfortable in that it is familiar. The alternative is taking the plunge and taking a maximalist approach: there is an end-to-end automation opportunity here, and it is a generational opportunity to put significant tech debt in the rearview mirror once and for all, and to move away from human-sustained systems to automatically patched systems.",
+      "author_verbatim": true,
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "This engineering problem is novel. It requires us to transpose our tacit human knowledge and our undocumented or insufficiently documented processes, and to learn the language of automation, so that AI can take the reins and we never again have a system that is burdened behind months of human labour to modernize.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "A residual gap remains in our legacy systems for the people who do the implementation. The big challenge is the human change management at the business layer, with our vendor partners and with our own staff, and the engineering effort around the assurance layer. That effort has to make our confidence in the solution more sound than our willingness to proceed unpatched in the face of a 10 out of 10 cyber incident.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "The Garage Today",
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "By October we had reorganized to create a dedicated AI Garage team, and to give the team the tooling and the support it needs. The work is now led in production through Digital Delivery and Design.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have now completed the dependency vulnerability patches on roughly 3,700 of the 4,000 repositories in our main enterprise environment in GitHub Enterprise.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "For code that we own, we have accepted to patch it automatically, and it has been \"quite seamless.\" In the roughly third of instances where there is a CI pipeline, when the patches pass, the unit tests pass, the CI pipeline tests pass, our agentic harnesses pass and the red and blue teams pass, we have not found scenarios that result in a downstream failure.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "We balance the urgency of the moment with the capability to patch everything in one night.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "We share the AI Garage methodology outside Alberta. We have not shared the code base itself.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Next Steps",
+      "bid": "b48"
+    },
+    {
+      "type": "paragraph",
+      "text": "You are driving down the highway and the oil light comes on in your car. That usually means you have perhaps minutes, or perhaps hours, but often not days. Or the thermometer starts to spike, and you have literally minutes before your engine overheats and you blow your radiator. You have to stop and deal with it.",
+      "author_verbatim": true,
+      "bid": "b49"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.3",
+      "title": "The warning light",
+      "caption": "A warning light leaves minutes or hours to act. We want the same immediacy in our applications.",
+      "image": {
+        "src": "public/images/gr4ge/en/fig-28-3.jpg",
+        "alt": "An illustration from the driver's seat of a car on a prairie highway at dusk. Hands hold the steering wheel, and one small warning light glows rust red on the instrument panel while a gauge needle climbs.",
+        "image_prompt": "An editorial illustration from the driver's seat of a car on a prairie highway at dusk: hands on the steering wheel, the road running straight to the horizon, and on the instrument panel one small warning light glowing rust red while the temperature needle climbs. Muted Alberta cream palette, deep navy line work, the single rust accent on the warning light, archival print quality. Wide aspect. Absolutely no text, no labels, no numbers, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "We want the same immediacy and responsiveness in our applications. When there is an indicator of compromise and the agent that supports the application discovers that the application is vulnerable, there is no delay. The application begins rewriting itself at midnight, tests itself at 2 o'clock in the morning and moves to user acceptance testing by 4 a.m. By six o'clock in the morning, before the first staff member checks their email, the system is simply letting them know that there was a vulnerability and it has been addressed.",
+      "author_verbatim": true,
+      "bid": "b51"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.4",
+      "title": "A night in a self-healing application",
+      "caption": "The author's illustration of what we are engineering toward. The times are an example.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Midnight",
+            "desc": "The agent that supports the application learns of an indicator of compromise and begins to rewrite the affected code."
+          },
+          {
+            "title": "2 a.m.",
+            "desc": "The application tests itself."
+          },
+          {
+            "title": "4 a.m.",
+            "desc": "The patched application moves to user acceptance testing, with evidence that it is stable and that all the tests have passed."
+          },
+          {
+            "title": "6 a.m.",
+            "desc": "The patch is deployed. The system tells staff that there was a vulnerability and that it has been addressed."
+          }
+        ]
+      },
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is fine to patch the issue of the day. If that takes herculean effort, we cannot do it again on Tuesday and on Wednesday and on Thursday, again and again, until AI stops getting better, which is perhaps never. We have to engineer the system to receive these issues and to patch itself. That is the support we are looking for from our vendor partners, to put tech debt in the rearview mirror permanently.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adopting the self-healing application remains the apex architecture of where this all goes next. [Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33) describes it.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[The Four Approaches to AI Modernization](/paper/zgym1) (Paper 5)",
+          "Introduced the AI Garage"
+        ],
+        [
+          "[Git Insights](/paper/bbkac) (Paper 3)",
+          "The scan that showed what was wrong"
+        ],
+        [
+          "[Cyber 2.0](/paper/cyb2r) (Paper 27)",
+          "The urgency, and the path from patch to production"
+        ],
+        [
+          "[Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33)",
+          "Self-healing applications"
+        ],
+        [
+          "[The Maximalist](/paper/jslrf) (Paper 23)",
+          "The maximalist approach"
+        ]
+      ],
+      "caption": "",
+      "bid": "b57"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "ai-garage",
+        "remediation",
+        "vulnerabilities",
+        "delivery",
+        "assurance"
+      ],
+      "bid": "b58"
+    },
+    {
+      "type": "related",
+      "bid": "b59"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "zgym1",
+    "bbkac",
+    "cyb2r",
+    "jslrf",
+    "sh3al"
+  ],
+  "audio": {
+    "src": "public/audio/en/gr4ge.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/gr4ge-seg/title.mp3",
+        "dur": 3,
+        "hash": "16382cad1bbd",
+        "chars": 22
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/gr4ge-seg/subtitle.mp3",
+        "dur": 10,
+        "hash": "07223c52535d",
+        "chars": 153
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/gr4ge-seg/abstract.mp3",
+        "dur": 22,
+        "hash": "47b39886b856",
+        "chars": 343
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/gr4ge-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/gr4ge-seg/b2.mp3",
+        "dur": 37,
+        "hash": "dd577fcca6f2",
+        "chars": 518
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/gr4ge-seg/b3.mp3",
+        "dur": 22,
+        "hash": "f4372f07eadf",
+        "chars": 320
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/gr4ge-seg/b4.mp3",
+        "dur": 22,
+        "hash": "1031871d161a",
+        "chars": 352
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/gr4ge-seg/b6.mp3",
+        "dur": 2,
+        "hash": "b7620aee48cb",
+        "chars": 22
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/gr4ge-seg/b7.mp3",
+        "dur": 17,
+        "hash": "7e250b636fe4",
+        "chars": 252
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/gr4ge-seg/b8.mp3",
+        "dur": 20,
+        "hash": "194b331357cb",
+        "chars": 342
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/gr4ge-seg/b9.mp3",
+        "dur": 21,
+        "hash": "c27c0fd389ad",
+        "chars": 342
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/gr4ge-seg/b10.mp3",
+        "dur": 17,
+        "hash": "7b25aa63861e",
+        "chars": 253
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/gr4ge-seg/b11.mp3",
+        "dur": 12,
+        "hash": "1a01304b0efc",
+        "chars": 208
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/gr4ge-seg/b12.mp3",
+        "dur": 17,
+        "hash": "b4ba97797f90",
+        "chars": 274
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/gr4ge-seg/b13.mp3",
+        "dur": 2,
+        "hash": "007ae08c6640",
+        "chars": 31
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/gr4ge-seg/b14.mp3",
+        "dur": 28,
+        "hash": "1cc564019633",
+        "chars": 456
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/gr4ge-seg/b15.mp3",
+        "dur": 6,
+        "hash": "aa12d38174c5",
+        "chars": 110
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/gr4ge-seg/b16.mp3",
+        "dur": 20,
+        "hash": "e27d1b07205f",
+        "chars": 233
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/gr4ge-seg/b19.mp3",
+        "dur": 23,
+        "hash": "e450b80874cb",
+        "chars": 366
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/gr4ge-seg/b20.mp3",
+        "dur": 7,
+        "hash": "f018d64ce42a",
+        "chars": 123
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/gr4ge-seg/b21.mp3",
+        "dur": 16,
+        "hash": "96296551f8fd",
+        "chars": 270
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/gr4ge-seg/b22.mp3",
+        "dur": 2,
+        "hash": "b55ecc275638",
+        "chars": 23
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/gr4ge-seg/b23.mp3",
+        "dur": 14,
+        "hash": "3aa391ec5b5e",
+        "chars": 213
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/gr4ge-seg/b24.mp3",
+        "dur": 32,
+        "hash": "24143ace87b9",
+        "chars": 489
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/en/gr4ge-seg/b25.mp3",
+        "dur": 7,
+        "hash": "1abe447ccaa9",
+        "chars": 114
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/gr4ge-seg/b26.mp3",
+        "dur": 14,
+        "hash": "26a39c7417d6",
+        "chars": 220
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/gr4ge-seg/b28.mp3",
+        "dur": 12,
+        "hash": "a7b8a768c563",
+        "chars": 202
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/gr4ge-seg/b29.mp3",
+        "dur": 20,
+        "hash": "c143ef182100",
+        "chars": 306
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/gr4ge-seg/b31.mp3",
+        "dur": 1,
+        "hash": "83f502168a73",
+        "chars": 8
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/gr4ge-seg/b32.mp3",
+        "dur": 6,
+        "hash": "2577270d27b3",
+        "chars": 105
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/gr4ge-seg/b33.mp3",
+        "dur": 7,
+        "hash": "c4bd9d43558f",
+        "chars": 116
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/gr4ge-seg/b35.mp3",
+        "dur": 10,
+        "hash": "92e71d7e068d",
+        "chars": 147
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/gr4ge-seg/b36.mp3",
+        "dur": 1,
+        "hash": "8f2553bf7912",
+        "chars": 11
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/en/gr4ge-seg/b37.mp3",
+        "dur": 12,
+        "hash": "7dba3bb5cc84",
+        "chars": 198
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/gr4ge-seg/b38.mp3",
+        "dur": 14,
+        "hash": "c73a9ed02396",
+        "chars": 224
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/gr4ge-seg/b39.mp3",
+        "dur": 26,
+        "hash": "cb56e5a143d9",
+        "chars": 407
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/gr4ge-seg/b40.mp3",
+        "dur": 20,
+        "hash": "c408da59b13b",
+        "chars": 314
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/gr4ge-seg/b41.mp3",
+        "dur": 25,
+        "hash": "e8eadf8df0e0",
+        "chars": 416
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/gr4ge-seg/b42.mp3",
+        "dur": 2,
+        "hash": "e3d479b4a391",
+        "chars": 17
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/gr4ge-seg/b43.mp3",
+        "dur": 12,
+        "hash": "afe8418bd2da",
+        "chars": 197
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/gr4ge-seg/b44.mp3",
+        "dur": 11,
+        "hash": "f961bda09247",
+        "chars": 158
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/gr4ge-seg/b45.mp3",
+        "dur": 23,
+        "hash": "dc43fc1bc7d6",
+        "chars": 360
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/gr4ge-seg/b46.mp3",
+        "dur": 5,
+        "hash": "ed063a973170",
+        "chars": 90
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/gr4ge-seg/b47.mp3",
+        "dur": 6,
+        "hash": "6f628662ad15",
+        "chars": 92
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/gr4ge-seg/b48.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/en/gr4ge-seg/b49.mp3",
+        "dur": 20,
+        "hash": "16467c08d295",
+        "chars": 314
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/gr4ge-seg/b51.mp3",
+        "dur": 30,
+        "hash": "d0b9fdf1ac00",
+        "chars": 535
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/gr4ge-seg/b53.mp3",
+        "dur": 25,
+        "hash": "9849ec86b8da",
+        "chars": 406
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/gr4ge-seg/b54.mp3",
+        "dur": 12,
+        "hash": "be3396d92c2e",
+        "chars": 193
+      }
+    ],
+    "duration_sec": 694
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title",
+      "abstract"
+    ],
+    "num_override": "28",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  }
+}

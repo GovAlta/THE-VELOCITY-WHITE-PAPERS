@@ -1,0 +1,1471 @@
+{
+  "id": "abc5m",
+  "num": "32",
+  "sequence": "32 sur 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "ABC : les machines simples de l’intelligence",
+  "subtitle": "Les flux de travail comme anti-application : de petites machines agentiques simples et fiables qu’une personne fonctionnaire peut bâtir, réexécuter et partager.",
+  "track": "The Academy",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "workflows",
+    "agents",
+    "academy",
+    "systems thinking",
+    "open source"
+  ],
+  "repo": null,
+  "abstract": "Le gouvernement de l’Alberta a relancé la console Agent Builder Console (ABC), un outil open source avec lequel les fonctionnaires construisent des flux de travail agentiques reproductibles et apprennent la pensée systémique, entre les agents conversationnels et les agents de codage.",
+  "hero_image": {
+    "src": "public/images/abc5m/fr/hero.jpg",
+    "alt": "Une ferme des Prairies au lever du soleil. Des rangées de petites machines en laiton, chacune abritant une perle lumineuse, poussent dans un champ comme une culture. Des files de fourmis transportent de petits colis entre les machines et un entrepôt de pierre. Un ouvrier agricole s’agenouille pour ajuster une machine, et deux autres marchent entre les rangs avec des paniers.",
+    "image_prompt": "An editorial cover illustration of a wide prairie farm estate seen from a low hill at early morning. In the fields, in place of crops, grow long orderly rows of small, simple, beautiful brass-and-wood machines, each no bigger than a lantern, each with a single small glowing pearl at its centre. Thin lines of ants carry tiny parcels between the machines and a storehouse. Three farm hands in work clothes walk between the rows, one kneeling to adjust a machine, one carrying a basket of what the machines have produced. No large robot, no factory, no screens. Muted Alberta cream palette, deep navy line work, rust accents on the pearls and the storehouse roof, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "abc5m-tldr",
+    "title": "ABC : les machines simples de l’intelligence",
+    "locale": "fr",
+    "owner_id": "abc5m",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Les machines simples de l’intelligence",
+        "visual": "image",
+        "caption": "Livre blanc 32 · ABC : les machines simples de l’intelligence",
+        "subcaption": "Les flux de travail comme anti-application.",
+        "image": {
+          "src": "public/images/abc5m/fr/hero.jpg",
+          "alt": "Une ferme des Prairies au lever du soleil. Des rangées de petites machines en laiton, chacune abritant une perle lumineuse, poussent dans un champ comme une culture. Des files de fourmis transportent de petits colis entre les machines et un entrepôt de pierre. Un ouvrier agricole s’agenouille pour ajuster une machine, et deux autres marchent entre les rangs avec des paniers.",
+          "image_prompt": "An editorial cover illustration of a wide prairie farm estate seen from a low hill at early morning. In the fields, in place of crops, grow long orderly rows of small, simple, beautiful brass-and-wood machines, each no bigger than a lantern, each with a single small glowing pearl at its centre. Thin lines of ants carry tiny parcels between the machines and a storehouse. Three farm hands in work clothes walk between the rows, one kneeling to adjust a machine, one carrying a basket of what the machines have produced. No large robot, no factory, no screens. Muted Alberta cream palette, deep navy line work, rust accents on the pearls and the storehouse roof, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "ABC : les machines simples de l’intelligence. L’agent conversationnel, c’est par là que la plupart des gens ont découvert l’IA. Le passage de la conversation à la construction de ses propres outils est difficile pour quiconque n’a jamais bâti quelque chose qui fonctionne de bout en bout.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Agent Builder Console",
+        "visual": "stat",
+        "caption": "La galerie",
+        "visual_config": {
+          "stat_value": "35",
+          "stat_label": "flux de travail de départ, dont l’exécution coûte de 0,01 $ US à 0,78 $ US"
+        },
+        "text": "Agent Builder Console est un outil visuel où une personne assemble des blocs de logique et des agents dans un flux de travail reproductible, mesurable et partageable, qui enseigne la pensée systémique.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "La relance",
+        "visual": "stat",
+        "caption": "Pour un agent",
+        "visual_config": {
+          "stat_value": "34",
+          "stat_label": "des outils qui permettent à un agent de créer, d’exécuter et de modifier un flux de travail"
+        },
+        "text": "Nous avons relancé l’outil, ajouté un serveur MCP pour qu’un agent puisse créer et exécuter un flux de travail, et ajouté des déclencheurs par webhook et par horaire.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Machines simples",
+        "visual": "stat",
+        "caption": "L’argument",
+        "visual_config": {
+          "stat_value": "La constance plutôt que l’intensité",
+          "stat_label": "la sélection plutôt que le chaos"
+        },
+        "text": "De petites machines agentiques simples et fiables, connectées et bien sélectionnées, soutiendront mieux une organisation qu’un seul agent avancé qui tente de tout retenir dans sa fenêtre de contexte.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Résumé"
+    },
+    {
+      "n": "02",
+      "title": "Le fossé entre le clavardage et la création"
+    },
+    {
+      "n": "03",
+      "title": "Agent Builder Console"
+    },
+    {
+      "n": "04",
+      "title": "Relaunch"
+    },
+    {
+      "n": "05",
+      "title": "Webhooks et horaires"
+    },
+    {
+      "n": "06",
+      "title": "Machines simples"
+    },
+    {
+      "n": "07",
+      "title": "Générations"
+    },
+    {
+      "n": "08",
+      "title": "Mass Agency"
+    },
+    {
+      "n": "09",
+      "title": "Autonomous Agents"
+    },
+    {
+      "n": "10",
+      "title": "L’adoption et le langage visuel"
+    },
+    {
+      "n": "11",
+      "title": "ABC aujourd’hui"
+    },
+    {
+      "n": "12",
+      "title": "Prochaines étapes"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Résumé",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "Le clavardage, c’est ainsi que la plupart des gens ont fait connaissance avec l’IA. Or, le passage du clavardage à la création de ses propres outils est difficile pour quiconque n’a jamais bâti quelque chose qui fonctionne de bout en bout. La console Agent Builder Console est un outil visuel où une personne assemble des blocs de logique et des agents en un flux de travail reproductible, mesurable et partageable, qui enseigne la pensée systémique."
+    },
+    {
+      "type": "paragraph",
+      "text": "Environ 20 % des apprenants ont aimé la première version de la console Agent Builder Console, qui ne traitait que des données publiques. Nous avons relancé l’outil pour des charges de travail allant jusqu’à Protégé B, ajouté un serveur MCP afin qu’un agent puisse concevoir et exécuter un flux de travail, et ajouté des déclencheurs par webhook et par minuterie. Les flux de travail sont rapides, peu coûteux, reproductibles et partageables, et ils s’intègrent à un écosystème plus large.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’auteur soutient que de petites machines agentiques simples et fiables, connectées et bien entretenues, soutiendront mieux une organisation qu’un seul agent avancé qui tente de tout retenir dans sa fenêtre de contexte. Nous prévoyons publier la console Agent Builder Console en open source.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "FLUX DE TRAVAIL DE DÉPART DANS LA GALERIE",
+      "value": "35",
+      "body": "Une exécution de chaque flux de travail de départ a coûté entre 0,01 $ US et 0,78 $ US aux prix affichés et a pris entre 3 et 117 secondes.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Le fossé entre le clavardage et la création",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lorsque nous enseignons l’IA, nous avons de la difficulté à faire comprendre aux gens ce qu’ils peuvent accomplir avec cette technologie. L’IA s’est d’abord présentée comme un outil de clavardage, et le monde est resté accroché à ce concept. Comme le décrit [Le maximaliste](/paper/jslrf) (livre blanc 23), le clavardage est un moyen très peu efficace de maximiser sa productivité et d’obtenir les résultats souhaités.",
+      "author_verbatim": true,
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "On peut clavarder avec un outil, mais quand le vrai travail commence, il faut cesser de clavarder et se mettre à l’ouvrage. Cette modalité est souvent inadaptée à cette étape.",
+      "author_verbatim": true,
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le niveau 1 de l’Académie de l’IA de l’Alberta, c’est le clavardage. Le niveau 3, c’est la création de ses propres outils, où la modalité n’a plus d’importance : l’intelligence est encapsulée dans une multitude d’interfaces et chargée de prendre en main n’importe quel aspect d’un flux de travail complexe. [Rebâtir l’Académie](/paper/r8kvd) (livre blanc 36) couvre les trois niveaux.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Entre les deux, la transition est très difficile pour les gens, surtout s’ils ne sont pas des penseurs systémiques, des architectes ou des personnes ayant déjà bâti quelque chose qui doit fonctionner de bout en bout, qu’il s’agisse d’une application, d’une machine ou d’un processus que d’autres suivent. Beaucoup de concepts se trouvent dans le fossé entre le niveau 1 et le niveau 3.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.1",
+      "title": "Le fossé",
+      "caption": "La conversation est d’un côté, et la construction de vos propres outils est de l’autre. Un flux de travail se bâtit un bloc à la fois.",
+      "image": {
+        "src": "public/images/abc5m/fr/fig-gulf.jpg",
+        "alt": "Une illustration d’un fossé entre deux falaises. Sur la falaise de gauche, une personne est assise à un bureau et parle à une bulle de dialogue. Sur la falaise de droite, des personnes construisent des outils dans un atelier. Entre les deux, une personne traverse un pont fait de blocs de différentes formes joints bout à bout, en portant le prochain bloc.",
+        "image_prompt": "An editorial illustration of a wide gulf between two cliffs. On the left cliff, a person sits at a small desk talking to a speech bubble shape, alone. On the right cliff stands a busy workshop where people build their own tools at benches. Across the gulf, a second person walks on a bridge made of square building blocks joined end to end by short connecting rods, each block a different simple shape, placing the next block ahead as they go. Muted Alberta cream palette, deep navy line work, rust accents on the blocks of the bridge, archival print quality. Wide aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "cover"
+      },
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le niveau 2 joue plusieurs rôles à la fois. Il initie les personnes aux agents et, surtout, à la pensée systémique : comment travailler à l’intérieur d’un système composé de vérifications probabilistes par l’IA et de vérifications logiques déterministes, où les deux s’appuient sur les forces de l’autre pour livrer quelque chose d’utile et d’agréable.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une étape probabiliste, c’est un modèle, qui peut donner une réponse différente chaque fois. Une vérification déterministe, c’est de la logique ordinaire, qui donne la même réponse chaque fois.",
+      "bid": "b13"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Agent Builder Console",
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "À l’Académie, l’équipe utilise un outil d’apprentissage pour les opérations agentiques appelé Agent Builder Console, ou ABC en abrégé.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC est un outil visuel, sans code ou à faible code, dans lequel on glisse différents blocs de capacités logiques et agentiques sur la table. Par exemple, une recherche Internet avec Brave ou Perplexity est jumelée à un agent qui lit les résultats et à un agent stratège qui prépare une stratégie, puis une étape de génération d’images crée une infographie, couplée à une extraction de base de données qui remplit un tableau.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.2",
+      "title": "L’exemple de flux de travail",
+      "caption": "Une recherche, deux agents, une étape de génération d’images et une extraction de base de données, liés ensemble étape par étape.",
+      "image": {
+        "src": "public/images/abc5m/fr/fig-workflow.jpg",
+        "alt": "Un diagramme de six blocs reliés par des flèches. Rangée du haut : Recherche Web, Agent lecteur, Agent stratège, Génération d’images. Rangée du bas : Extraction de base de données, Tableau. L’agent stratège pointe aussi vers le tableau.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "On relie ces blocs étape par étape pour en faire un processus. On conçoit et on construit ainsi des systèmes reproductibles, dont la fidélité et la reproductibilité sont nettement supérieures à celles du mode conversationnel. Ces systèmes peuvent être partagés et étudiés comme un plan directeur. Un flux de travail bien conçu devient un véhicule d’apprentissage qui aide les autres à s’initier à la pensée systémique.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "La console ABC demeure l’un de nos outils préférés, tant pour la pédagogie à l’Académie que pour établir les concepts de la pensée systémique. ABC offre une expérience agentique plus puissante que la plupart des outils que le personnel a déjà utilisés en mode conversationnel, comme Copilot et Gemini. ABC est aussi un concept de prototype qui donne vie à la façon dont une application future pourrait être bâtie avec l’IA.",
+      "author_verbatim": true,
+      "bid": "b19"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.3",
+      "title": "Le canevas",
+      "caption": "Un flux de travail sur le canevas d’ABC : une entrée, deux chercheurs qui s’exécutent en parallèle, un réviseur, une étape de fusion et un rédacteur de note d’information. La capture d’écran utilise des données fictives.",
+      "image": {
+        "src": "public/images/abc5m/fr/shot-canvas.jpg",
+        "alt": "Une capture d’écran du canevas de la console Agent Builder Console. Une boîte d’entrée à gauche se connecte à une étape Recherche comportant deux agents, puis à une étape Révision comportant un réviseur et une fonction de fusion, puis à une étape Note comportant un rédacteur de note d’information. Une note jaune se trouve au-dessus des étapes.",
+        "image_prompt": "The screenshot was taken against mock data. The workflow, the question and the findings in the picture are examples, not government records. A screenshot of the Agent Builder Console from its repository: docs/screenshots/canvas-builder-1440x900-light.png, cropped to the builder (ImageMagick). No image model.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une personne construit un flux de travail à partir de quatre types de blocs : un agent, une fonction, une étape de script en Python ou en JavaScript, et une note. ABC offre 29 outils qu’un agent peut utiliser, 43 fonctions et 11 gabarits d’agents, comme un chercheur, un vérificateur de faits et un stratège. Deux concepteurs modifient le même flux de travail, avec des cartes empilées et un canevas. Une vue simple affiche seulement l’entrée, l’exécution et la sortie.",
+      "bid": "b21"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Relance",
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "La console ABC relancée corrige plusieurs des lacunes de la première version. La première version était une version publique, non classifiée, destinée à aider les gens à apprendre. L’outil est maintenant pleinement intégré à notre écosystème gouvernemental et conçu pour des charges de travail jusqu’au niveau Protégé B.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "Personne ne choisit une classification dans ABC. La limite d’un flux de travail correspond à la limite la plus basse parmi les modèles, les outils et les fonctions qu’il utilise. Ainsi, une recherche sur le Web ramène un flux de travail au niveau Non classifié.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Plus important encore, nous avons ajouté un serveur MCP. Au lieu d’exiger que les gens sachent orchestrer l’ensemble de leur système, ils peuvent demander à leur agent d’IA de bâtir leur flux de travail, de procéder par essais et erreurs, puis de voir le canevas de toutes les étapes, séquences, requêtes et appels d’outils prendre vie en temps réel et s’exécuter.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un serveur MCP est une connexion standard qui permet à un agent d’IA d’utiliser un outil. Le serveur MCP d’ABC donne à un agent 34 outils. Avec ces outils, un agent construit un flux de travail à partir d’une description, vérifie le flux, l’enregistre, l’exécute, lit chaque étape avec sa sortie et son coût, puis modifie le flux. Un agent de codage externe a construit trois flux de travail en n’ayant que le guide comme référence. À l’intérieur d’ABC, un Assistant fait la même chose pour une personne qui décrit le flux de travail qu’elle souhaite.",
+      "bid": "b26"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.4",
+      "title": "L’Assistant",
+      "caption": "Une personne décrit un flux de travail et l’Assistant le construit sur le canevas pendant qu’elle regarde. La capture d’écran utilise des données d’exemple.",
+      "image": {
+        "src": "public/images/abc5m/fr/shot-assistant.jpg",
+        "alt": "Une capture d’écran de la console Agent Builder Console. À gauche, un flux de travail comporte une étape Recherche avec un agent Chercheur et une étape Rédaction avec un agent Rédacteur de note de synthèse. À droite, le panneau Assistant affiche la demande « Construire un flux de travail qui fait de la recherche sur un sujet et rédige une note d’une page », ainsi qu’une liste des quatre changements qu’il a apportés.",
+        "image_prompt": "The screenshot was taken against mock data. The workflow, the question and the findings in the picture are examples, not government records. A screenshot of the Agent Builder Console from its repository: docs/screenshots/assistant-mid-build-1440x900-light.png, cropped to the builder (ImageMagick). No image model. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC est rapide parce qu’il prend en charge les opérations parallèles : quatre appels différents peuvent être lancés dans la même seconde, et un opérateur peut porter ce nombre à 32.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC intègre tout d’une manière qui favorise la compréhension, l’idéation et la conception. ABC enregistre chaque étape d’une exécution avec sa sortie, ses jetons et un coût estimé, évalue la qualité du rendement du modèle lorsque le concepteur ajoute une étape de juge, et fournit une rétroaction immédiate, souvent en quelques secondes, sur ce qui fonctionne et ce qui ne fonctionne pas.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.5",
+      "title": "Une exécution en cours",
+      "caption": "Deux chercheurs s’exécutent en même temps et leurs conclusions apparaissent au fur et à mesure qu’elles arrivent. La capture d’écran utilise des données d’exemple.",
+      "image": {
+        "src": "public/images/abc5m/fr/shot-run.jpg",
+        "alt": "Une capture d’écran de la console Agent Builder Console pendant une exécution. À gauche, une étape Recherche contient deux agents marqués « En cours d’exécution ». À droite, le panneau Exécution affiche les conclusions de chaque agent et le modèle utilisé par chacun.",
+        "image_prompt": "The screenshot was taken against mock data. The workflow, the question and the findings in the picture are examples, not government records. A screenshot of the Agent Builder Console from its repository: docs/screenshots/stacked-builder-mid-run-1440x900-light.png, cropped to the builder (ImageMagick). No image model. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comme un flux de travail est hautement reproductible, un agent peut le réexécuter par l’intermédiaire du serveur MCP des dizaines, voire des centaines de fois, et déceler la constance et l’exactitude à travers ces exécutions, ce qu’une interface de clavardage ne peut pas faire.",
+      "author_verbatim": true,
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cela favorise une manière beaucoup plus responsable de travailler avec l’IA. Vous appliquez en effet une méthodologie d’évaluation, une méthodologie de vérification avant confiance, à ce que fait l’IA, et la valeur de vos méthodes peut être partagée.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Webhooks et horaires",
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans la première version, et dans le paradigme brisé du clavardage, une exécution exige qu’une personne soit assise devant un ordinateur, devant une fenêtre de navigateur, connectée à un réseau, pour déclencher l’opération. Nous n’aimons vraiment pas cela. Passer sa vie devant un ordinateur, en tant que mandataire de chair appuyant sur un bouton qui active une IA pour qu’elle fasse quelque chose, n’attire personne comme perspective de carrière.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons donc configuré les flux de travail pour qu’ils soient activés par webhook et qu’ils signalent leur achèvement à un autre système, également par webhook. Un webhook est une sorte d’appel d’API qui active un processus, puis annonce qu’il est terminé. Avec un autre système ou un agent comme lien entre les exécutions, vous pouvez créer des chaînes de ces flux de travail, formant ensemble un écosystème.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vous pouvez aussi déclencher un flux de travail en fonction du temps : chaque jour, chaque heure, toutes les cinq minutes. Votre petit organisme se réveille chaque matin et s’active. Tout autre agent peut également déclencher un flux de travail.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "table",
+      "title": "Façons de démarrer un flux de travail sans intervention humaine",
+      "columns": [
+        "Façon",
+        "Fonctionnement",
+        "Limites actuelles"
+      ],
+      "rows": [
+        [
+          "Horaire",
+          "Toutes les quelques minutes, quotidiennement, hebdomadairement ou selon une ligne cron, dans un fuseau horaire",
+          "L’intervalle le plus court est de 5 minutes. Un déclencheur lance par défaut 100 exécutions par jour."
+        ],
+        [
+          "Webhook entrant",
+          "Un autre service appelle l’adresse du déclencheur et fournit un secret",
+          "Seul un service à l’intérieur du projet infonuagique d’ABC peut appeler l’adresse. Aucun relais n’est prévu pour les appelants externes."
+        ],
+        [
+          "Appel sortant à la fin de l’exécution",
+          "L’exécution avise jusqu’à 10 autres systèmes qu’elle s’est terminée, qu’elle a échoué ou qu’elle a été annulée",
+          "ABC tente chaque appel sortant jusqu’à 4 fois."
+        ],
+        [
+          "Un agent muni d’une clé",
+          "L’agent crée, exécute et modifie des flux de travail par l’intermédiaire du serveur MCP",
+          "Par défaut, une clé permet 500 appels par jour."
+        ]
+      ],
+      "caption": "Une ligne cron est un court texte qui définit une fréquence récurrente, par exemple 7 h chaque lundi.",
+      "source": "Dépôt de la console Agent Builder Console, novembre 2026.",
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tout cela signifie que nous pouvons cesser de nous attarder au seul flux de travail et commencer à nous intéresser à l’orchestration et à l’intégration de ces types d’organismes très particuliers au sein d’un écosystème opérationnel fonctionnel plus vaste. Nous nous éloignons de la conversation pour aller vers ce que l’auteur appelle l’ingénierie d’écosystème. La pensée systémique permet de comprendre comment assembler les pièces. La pensée écosystémique, elle, consiste à concevoir les protocoles de communication et de collaboration entre ces systèmes.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Machines simples",
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les gens travaillent différemment. Il est frappant de constater à quel point les requêtes et les compétences varient d’une personne à l’autre, et ce qui vous paraît évident se révèle souvent tout à fait inattendu pour quelqu’un d’autre. La console ABC règle essentiellement ce problème, car les processus, les requêtes, les appels d’outils et les résultats des gens peuvent être partagés, étudiés et utilisés pour renforcer les compétences au sein d’un plus grand nombre de personnes.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les flux de travail de la console ABC deviennent des machines agentiques simples et fiables, que la personne moyenne peut comprendre et utiliser. Ils représentent aussi des exemples embryonnaires de systèmes agentiques beaucoup plus robustes à venir. Ce sont des organismes agentiques simples que l’on peut installer dans un bac à sable et à qui l’on peut confier des tâches, puis regarder s’exécuter.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Générations",
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vous pouvez intégrer une base de données externe au moyen d’une étape de script à n’importe quel moment d’un flux de travail, de sorte que chaque flux peut être configuré comme un environnement d’apprentissage. Un flux de travail qui se connecte à une base de données externe est limité au contenu non classifié. Le flux commence par lire la base de données et par consulter sa dernière opération, lit ses réussites, ses échecs et la rétroaction, se modifie lui-même, s’exécute à nouveau et enregistre les résultats.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chaque exécution devient une sorte de génération, où la sagesse d’une génération est préservée dans la base de données pour la génération suivante. Cent exécutions, c’est cent générations d’évolution. Vous pouvez créer des organismes d’auto-apprentissage capables d’exercer un certain jugement et une certaine autodétermination tout au long de leur parcours.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "pullquote",
+      "text": "Cent exécutions, c’est cent générations d’évolution.",
+      "cite": "Livre blanc 32 · ABC : les machines simples de l’intelligence",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il existe deux scénarios. Dans le premier, un organisme s’oriente lui-même vers le meilleur résultat qu’il peut atteindre, ajustant ses propres paramètres internes et évoluant alors que son corps reste le même. Dans le second, grâce au serveur MCP, votre agent se trouve à l’extérieur, observe chaque exécution, puis modifie l’organisme de l’extérieur. Cela ressemble davantage à l’élevage et aux programmes de sélection, où l’on choisit les traits les plus bénéfiques et où l’on fait évoluer ces systèmes sous ses yeux, en temps réel.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.6",
+      "title": "Deux façons de faire évoluer un flux de travail",
+      "caption": "Un flux de travail s’ajuste à partir de ce que les exécutions antérieures ont enregistré, ou un agent à l’extérieur modifie le flux entre les exécutions.",
+      "image": {
+        "src": "public/images/abc5m/fr/fig-evolve.jpg",
+        "alt": "Un schéma en deux volets. À gauche, Évoluer de l’intérieur : un flux de travail lit dans une base de données de réussites, d’échecs et de rétroaction, et y enregistre. À droite, Évoluer de l’extérieur : un agent observe chaque exécution d’un flux de travail et modifie le flux au moyen du serveur MCP.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le deuxième scénario fonctionne dès aujourd’hui : un agent muni d’une clé exécute un flux de travail, lit le résultat, modifie le flux et le relance, et ABC conserve chaque exécution avec son coût. La galerie de flux de travail de départ ne contient encore aucun exemple du premier scénario.",
+      "bid": "b48"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Agentivité massive",
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "Que vous construisiez l’analogie simple d’une fourmi qui fait des allers-retours pour vous rapporter des ressources, un processus plus évolué, ou un extracteur de données qui dépose ses résultats dans une base de données, vous pourriez imaginer bâtir un système d’exploitation agentique d’une complexité et d’une sophistication folles pour votre organisation, simplement en sélectionnant et en reliant ces machines simples dans un écosystème robuste, qui est ensuite orchestré, visualisé, évalué et amélioré en fonction de votre rétroaction.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC est peu coûteux : la plupart des appels ne coûtent que quelques sous chacun.",
+      "author_verbatim": true,
+      "bid": "b51"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une exécution de chacun des 35 flux de travail de départ a coûté entre 0,01 $ et 0,78 $ en dollars américains au prix affiché, et douze des 35 ont coûté 0,02 $ en dollars américains ou moins.",
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC est hautement parallèle. Vous pouvez avoir jusqu’à 32 étapes qui s’exécutent en parallèle dans un flux de travail, quatre par défaut, et 100 flux de travail qui fonctionnent simultanément. Comme chacun prend de quelques secondes à quelques minutes, des dizaines de milliers peuvent s’exécuter en une seule journée sur un service infonuagique.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lors d’un test de charge avec un vrai modèle, 100 utilisateurs de test ont lancé 2 259 exécutions en moins de cinq minutes, et aucune n’a échoué. La durée médiane d’une exécution a été de 2,6 secondes.",
+      "bid": "b54"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce qu’il vous reste, c’est une capacité d’action massive sur un vaste domaine d’exploitation, orchestrée par l’auto-activation, avec les agents de codage comme vos agriculteurs et vos ouvriers agricoles, qui veillent sur ce grand parc. Toute action que vous pourriez imaginer déclencher dans une fenêtre de clavardage peut être déléguée à un flux de travail ABC.",
+      "author_verbatim": true,
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un flux de travail est explicable, vérifiable et reproductible, et il atteint un niveau de fidélité et de constance supérieur à celui des humains qui dialoguent avec une IA. Un flux de travail ne meurt pas de la perte de savoir organisationnel lorsqu’une personne particulièrement douée pour la formulation de requêtes quitte l’organisation. L’écosystème peut survivre à cette personne et fonctionner pendant des années, en remplaçant les modèles par des solutions open source ou par les plus récents modèles de pointe, tout en préservant la fidélité de ses opérations longtemps, dans un format ouvert et avec un outil open source.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si l’on opte pour du matériel entièrement en propre, les seuls coûts d’intrant sont le coût d’investissement du matériel et l’électricité. Ces coûts peuvent être importants, mais ils peuvent aussi être réduits au minimum en exécutant des agents open source sur un seul poste de travail. ABC permettrait ce type d’orchestration au moyen d’une passerelle de modèles qui dessert ces modèles. Aujourd’hui, ABC offre les modèles Claude, Gemini, Grok et GPT par l’entremise de la passerelle gouvernementale, et une personne peut changer le modèle utilisé à n’importe quelle étape.",
+      "author_verbatim": true,
+      "bid": "b57"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Agents autonomes",
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hermes et OpenClaw entrent dans le domaine du délestage cognitif, et ils ne sont pas incompatibles avec ABC. Votre Hermes, votre OpenClaw, votre Grok Bot ou votre agent Muse pourrait simplement orchestrer vos flux de travail ABC, un peu comme un agent de codage pourrait mesurer, exploiter et soutenir chacun de ces petits flux de travail organiques.",
+      "author_verbatim": true,
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "La différence, c’est que si vous dépendez de votre Grok Bot, de votre agent Muse ou de votre OpenClaw pour découvrir et comprendre tout par eux-mêmes, vous serez limité par l’imagination et la capacité de ces systèmes. Pourquoi ne pas semer les graines directement dans le champ et les laisser devenir la récolte? Cela correspond bien davantage au fonctionnement d’ABC.",
+      "author_verbatim": true,
+      "bid": "b60"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.7",
+      "title": "Des graines dans le champ",
+      "caption": "Un agent autonome fouille un champ vide. Un agriculteur sème des graines dans le champ, et les premiers rangs ont donné une récolte de petites machines.",
+      "image": {
+        "src": "public/images/abc5m/fr/fig-seeds.jpg",
+        "alt": "Une illustration d’une prairie en deux moitiés. À gauche, une grande machine marchante tient une lanterne au-dessus d’un sol nu. À droite, un agriculteur agenouillé sème des graines dans des sillons, et derrière lui des rangs de petites machines de la taille d’une lanterne ont poussé comme une récolte.",
+        "image_prompt": "An editorial illustration in two halves of one prairie landscape. On the left, a single tall, elaborate walking machine stands at the edge of an empty field, holding a lantern and searching the bare ground. On the right, a farmer kneels and plants small seeds directly in furrows, and behind the farmer the earlier rows have already grown into a full crop of small simple machines the size of lanterns. Muted Alberta cream palette, deep navy line work, rust accents on the seeds and the grown crop, archival print quality. Wide aspect. No text, no lettering, no logos. All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "cover"
+      },
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vous pouvez créer des flux de travail hautement répétables, individuels ou composés, statiques ou en auto-évolution. Vous pouvez en bâtir tout un écosystème, puis utiliser votre bot autonome pour y appliquer vos évaluations ou pour en recueillir les fruits et vous les apporter. Vous créez un réseau de livraison stratifié doté d’une grande explicabilité, d’une forte répétabilité et d’une véritable cohérence.",
+      "author_verbatim": true,
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "Voyez les flux de travail comme votre corps, vos organes et vos opérations, jumelés à une couche d’intelligence très autonome, votre cortex préfrontal. Vous ne voulez pas avoir à penser à activer chaque respiration et chaque battement de cœur. Une partie de votre système nerveux exécute ces processus autonomes selon leurs propres déclencheurs et leurs propres cycles. Cela vous laisse la liberté de penser et d’agir, et vous ne perdez pas conscience parce que vous avez oublié d’augmenter votre rythme cardiaque quand votre taux d’oxygène est devenu trop bas.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.8",
+      "title": "Organes et opérations",
+      "caption": "Les flux de travail s’exécutent selon leurs propres déclencheurs et cycles, et une couche d’intelligence autonome applique les évaluations et recueille les résultats.",
+      "image": {
+        "src": "public/images/abc5m/fr/fig-body.jpg",
+        "alt": "Un diagramme. En haut, une boîte : Une couche d’intelligence autonome, le cortex préfrontal. Des flèches pointillées descendent vers quatre boîtes : Selon un horaire, Par webhook, Sur appel, Lancé par un agent.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model). All text labels in Canadian French. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous devons dépasser la pensée agentique complexe et profonde pour aller vers la curation de l’activité agentique : cette approche d’écosystème où des organismes simples ou avancés travaillent ensemble dans un environnement harmonieux.",
+      "author_verbatim": true,
+      "bid": "b65"
+    },
+    {
+      "type": "paragraph",
+      "text": "De peur que l’on soit tenté d’écarter la console ABC comme un outil simpliste où l’on glisse de petites boîtes sur un canevas pour les relier entre elles, l’auteur en implore chacun : ne l’écartez pas. Ne rejetez pas ce qui semble simple. Une bactérie ou une plante peut sembler simple, mais, ensemble, elles bâtissent un écosystème robuste.",
+      "author_verbatim": true,
+      "bid": "b66"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce jeu de l’utilisation de l’IA ne se gagnera pas grâce au fonctionnement de haut niveau d’agents avancés qui tentent de retenir dans leur fenêtre de contexte, aussi impressionnante soit-elle, la totalité des choses et des fonctions. De la même façon, vous ne pouvez pas consciemment diviser votre intelligence dans chaque domaine. Si vous essayiez, vous seriez surchargé.",
+      "author_verbatim": true,
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "Misez sur de petites machines simples et élégantes. Elles se trouvent à l’opposé d’une application. Elles se trouvent à l’opposé de l’IAG. Elles se trouvent à l’opposé des robots autonomes qui vous réveillent à quatre heures du matin pour vous parler de quelque chose qui pourrait, selon eux, vous intéresser. Il s’agit ici de constance plutôt que d’intensité, et de curation plutôt que de chaos. Il s’agit d’avoir des systèmes d’autodétermination et de pérennité face à une intelligence émergente incertaine.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "pullquote",
+      "text": "La constance plutôt que l’intensité. La curation plutôt que le chaos.",
+      "cite": "Livre blanc 32 · ABC : les machines simples de l’intelligence",
+      "author_verbatim": true,
+      "bid": "b69"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si vous les construisez correctement, vous pourrez bâtir les machines de l’avenir, qui portent en elles de petites perles d’intelligence : réfléchies dans les tâches critiques, constantes dans la répétition et puissantes dans l’ensemble. Elles pourront soutenir votre organisation et vous-même pendant des décennies, lorsque la structure et la constance seront nécessaires à la survie.",
+      "author_verbatim": true,
+      "bid": "b70"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "L’adoption et le langage visuel",
+      "bid": "b71"
+    },
+    {
+      "type": "paragraph",
+      "text": "La première version est née du besoin d’expliquer les systèmes agentiques aux personnes au-delà du clavardage. Nous avons sondé les gens à la fin, et l’auteur se souvient qu’environ 20 % d’entre eux appréciaient la console ABC, tandis que la plupart préféraient la fenêtre de clavardage.",
+      "author_verbatim": true,
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il était difficile de rejoindre ces personnes et de leur montrer l’occasion qui s’offrait à elles. Les gens ne comprenaient pas vraiment la console ABC et revenaient au clavardage, à de simples étapes à agent unique ou à des requêtes enregistrées.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’outil lui-même en était en partie responsable. À l’époque, la console ABC n’était autorisée que pour les données publiques, elle n’était pas intégrée à nos systèmes et ne pouvait pas être appelée par d’autres agents. Un grand nombre de ces fonctionnalités à valeur ajoutée étaient absentes, de sorte que nous ne pouvions pas former les gens à la plateforme de façon suffisante.",
+      "author_verbatim": true,
+      "bid": "b74"
+    },
+    {
+      "type": "paragraph",
+      "text": "La première version de la console ABC exécutait chaque flux de travail dans le navigateur de la personne, sans ouverture de session et sans flux de travail enregistrés.",
+      "bid": "b75"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’autre défi reste entier. L’auteur ne croit pas qu’ABC ait abouti quant à la façon dont nous voulons visualiser tout cela. On peut visualiser un flux de travail et le voir s’exécuter, mais il nous faut un tout nouveau langage de communication visuelle pour cet écosystème, un langage que les gens puissent comprendre intuitivement et voir en action.",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "section_heading",
+      "n": "11",
+      "title": "ABC aujourd’hui",
+      "bid": "b77"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC est revenue au niveau 2, relancée dans l’environnement albertain, et occupe une place importante dans le nouveau contenu de l’Académie de niveau 2. Le présent livre blanc et la refonte de l’Académie font partie de cette relance.",
+      "author_verbatim": true,
+      "bid": "b78"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sept modules terminés de niveau 2 enseignent ABC : une vue d’ensemble, les flux de travail agentiques, les scripts, les horaires, les déclencheurs avec webhooks et le serveur MCP, les flux de travail complexes, ainsi que les sorties enrichies avec les applications publiées. Les dix flux de travail présentés dans ces leçons ont été conçus et exécutés pour moins de 10 dollars américains au total.",
+      "bid": "b79"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC fait partie de nos suites d’applications qui évoluent d’elles-mêmes.",
+      "author_verbatim": true,
+      "bid": "b80"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous avons bâti la version relancée d’ABC sur le harnais Keystone. Les personnes et les agents soumettent des billets à propos d’ABC, ABC soumet un billet pour chacune de ses propres défaillances, et toutes les cinq minutes, ABC analyse ses propres journaux à la recherche de défaillances que son code n’a pas détectées. [Les applications autoréparatrices et l’avenir du maintien en service](/paper/sh3al) (livre blanc 33) décrit cette couche de soutien.",
+      "bid": "b81"
+    },
+    {
+      "type": "table",
+      "title": "ABC au moment de la relance",
+      "columns": [
+        "Quoi",
+        "Chiffre"
+      ],
+      "rows": [
+        [
+          "Blocs qu’une personne peut utiliser",
+          "29 outils d’agent, 43 fonctions et 11 gabarits d’agent"
+        ],
+        [
+          "Outils que le serveur MCP met à la disposition d’un agent",
+          "34"
+        ],
+        [
+          "Flux de travail de démarrage dans la galerie",
+          "35, chacun exécuté dans le service de production avant d’y être ajouté"
+        ],
+        [
+          "Coût d’une exécution d’un flux de travail de démarrage",
+          "0,01 $ US à 0,78 $ US, aux prix affichés"
+        ],
+        [
+          "Durée d’une exécution d’un flux de travail de démarrage",
+          "3 à 117 secondes"
+        ],
+        [
+          "Essai de charge avec un modèle réel",
+          "100 utilisateurs d’essai, 2 259 exécutions, aucun échec, exécution médiane de 2,6 secondes"
+        ],
+        [
+          "Essais de la console ABC elle-même",
+          "15 suites et 1 015 cas"
+        ],
+        [
+          "Modules de niveau 2 qui enseignent la console ABC",
+          "7"
+        ],
+        [
+          "Licence",
+          "MIT, droit d’auteur du gouvernement de l’Alberta"
+        ]
+      ],
+      "caption": "La relance est en cours, et nous n’avons pas encore recensé les personnes, les flux de travail et les exécutions en production.",
+      "source": "Dépôt de la console Agent Builder Console et plan de cours du niveau 2 de l’Académie de l’IA de l’Alberta, novembre 2026.",
+      "bid": "b82"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous relançons ABC maintenant. Ce que nous voulons, c’est que les gens reviennent et commencent à apprendre à imaginer à l’aide de ces outils.",
+      "author_verbatim": true,
+      "bid": "b83"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC sera probablement l’outil le plus utile pour le plus grand nombre de fonctionnaires dans un avenir prévisible. L’auteur s’attend à ce qu’ABC leur donne des résultats d’une qualité comparable à ce qu’ils peuvent obtenir d’un agent de codage, avec des capacités fiables pour une fraction d’un dollar. Ils peuvent automatiser tout processus qui peut l’être, intégrer n’importe quelle base de données et relier n’importe quel processus répétable.",
+      "author_verbatim": true,
+      "bid": "b84"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC est un terrain d’entente sécuritaire pour les personnes qui passent de ce que l’auteur estime à 10 % de productivité offerte par le clavardage aux 10 fois plus de productivité offertes par les agents de codage, d’une manière beaucoup plus fiable, cohérente, structurée, vérifiable et interprétable.",
+      "author_verbatim": true,
+      "bid": "b85"
+    },
+    {
+      "type": "section_heading",
+      "n": "12",
+      "title": "Prochaines étapes",
+      "bid": "b86"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous étendrons ABC à nos environnements Microsoft 365 avec délégation, afin que des agents délégués puissent travailler dans les environnements auxquels vous pouvez vous connecter.",
+      "author_verbatim": true,
+      "bid": "b88"
+    },
+    {
+      "type": "paragraph",
+      "text": "La connexion déléguée à Outlook, Teams, OneDrive et SharePoint est construite et testée, et elle demeure désactivée jusqu’à ce qu’ABC soit enregistré dans le locataire du gouvernement.",
+      "bid": "b89"
+    },
+    {
+      "type": "paragraph",
+      "text": "Puisqu’ABC est open source et conçu par nous, il n’y a pas de licence à payer. Il n’y a pas de limite supérieure au déploiement d’ABC auprès d’environ 30 000 fonctionnaires, et nous prévoyons de partager ABC en tant que logiciel libre sous licence MIT avec l’ensemble de la fonction publique.",
+      "author_verbatim": true,
+      "bid": "b90"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une organisation qui adopte ABC a besoin de sa propre passerelle d’authentification et de sa propre passerelle de modèles, puisqu’ABC ne contient aucun code de fournisseur et que la passerelle du gouvernement de l’Alberta n’est pas ouverte à d’autres organisations.",
+      "bid": "b91"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous allons continuer d’investir dans des plateformes comme ABC. L’open source nous est utile ici : de l’avis de l’auteur, ABC est un outil plus puissant que tout ce que nous avons rencontré, et pourtant ABC est conceptuellement simple à offrir et à déployer. Avec le bon plan d’intégration et la bonne feuille de route, l’auteur s’attend à ce qu’ABC soit l’un des domaines où le gain de productivité sera le plus important.",
+      "author_verbatim": true,
+      "bid": "b92"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nous sommes enthousiastes à l’idée de lancer cet outil. Avec la bonne formation, et utilisée correctement, la console ABC va, selon nous, vraiment changer la donne. Nous espérons que le personnel comprendra comment, avec un peu d’imagination, il peut étendre cette capacité à presque tous les aspects de ses activités.",
+      "author_verbatim": true,
+      "bid": "b93"
+    },
+    {
+      "type": "table",
+      "title": "Documents connexes",
+      "columns": [
+        "Document",
+        "Pourquoi il est connexe"
+      ],
+      "rows": [
+        [
+          "[Le maximaliste](/paper/jslrf) (livre blanc 23)",
+          "Pourquoi le clavardage est une façon dysfonctionnelle de maximiser la productivité, et la cohorte qui met ABC à l’essai en premier"
+        ],
+        [
+          "[Rebâtir l’Académie](/paper/r8kvd) (livre blanc 36)",
+          "Les niveaux 1, 2 et 3, et la place d’ABC dans le nouveau contenu du niveau 2"
+        ],
+        [
+          "[Les applications autoréparatrices et l’avenir du maintien en service](/paper/sh3al) (livre blanc 33)",
+          "La couche de soutien qui signale et corrige les défauts d’ABC"
+        ],
+        [
+          "[La méthode de l’escalade et l’auto-amélioration récursive](/paper/spd47) (livre blanc 25)",
+          "Les évaluations, et l’amélioration d’une exécution à la suivante"
+        ],
+        [
+          "[L’orchestration massive d’agents](/paper/ilfkw) (livre blanc 24)",
+          "Des agents qui travaillent sans qu’une personne intervienne à tour de rôle"
+        ]
+      ],
+      "caption": "",
+      "bid": "b95"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "workflows",
+        "agents",
+        "academy",
+        "systems thinking",
+        "open source"
+      ],
+      "bid": "b96"
+    },
+    {
+      "type": "related",
+      "bid": "b97"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "jslrf",
+    "r8kvd",
+    "sh3al",
+    "spd47",
+    "ilfkw"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "32",
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "2297857614",
+  "audio": {
+    "src": "public/audio/fr/abc5m.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/fr/abc5m-seg/title.mp3",
+        "dur": 4,
+        "hash": "fd42c06922b9",
+        "chars": 53
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/fr/abc5m-seg/subtitle.mp3",
+        "dur": 9,
+        "hash": "ec2446167b56",
+        "chars": 160
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/fr/abc5m-seg/abstract.mp3",
+        "dur": 17,
+        "hash": "ca09c5378048",
+        "chars": 292
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/fr/abc5m-seg/b1.mp3",
+        "dur": 1,
+        "hash": "993afc78a370",
+        "chars": 7
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/fr/abc5m-seg/b2.mp3",
+        "dur": 26,
+        "hash": "ac43db52103f",
+        "chars": 450
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/fr/abc5m-seg/b3.mp3",
+        "dur": 28,
+        "hash": "5241289a5be0",
+        "chars": 488
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/fr/abc5m-seg/b4.mp3",
+        "dur": 16,
+        "hash": "93a846b7b4a2",
+        "chars": 291
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/fr/abc5m-seg/b6.mp3",
+        "dur": 3,
+        "hash": "2418637770d9",
+        "chars": 44
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/fr/abc5m-seg/b7.mp3",
+        "dur": 22,
+        "hash": "8ab89af8e849",
+        "chars": 418
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/fr/abc5m-seg/b8.mp3",
+        "dur": 10,
+        "hash": "97439c5fd55f",
+        "chars": 175
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/fr/abc5m-seg/b9.mp3",
+        "dur": 22,
+        "hash": "ad0bab038422",
+        "chars": 384
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/fr/abc5m-seg/b10.mp3",
+        "dur": 21,
+        "hash": "0d5c8f0c5956",
+        "chars": 385
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/fr/abc5m-seg/b12.mp3",
+        "dur": 20,
+        "hash": "3e50dc074943",
+        "chars": 352
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/fr/abc5m-seg/b13.mp3",
+        "dur": 11,
+        "hash": "2ce03633ccf7",
+        "chars": 193
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/fr/abc5m-seg/b14.mp3",
+        "dur": 2,
+        "hash": "0a1c5f577dee",
+        "chars": 22
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/fr/abc5m-seg/b15.mp3",
+        "dur": 8,
+        "hash": "1afe055b97a8",
+        "chars": 134
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/fr/abc5m-seg/b16.mp3",
+        "dur": 25,
+        "hash": "1e53d932b3bf",
+        "chars": 425
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/fr/abc5m-seg/b18.mp3",
+        "dur": 24,
+        "hash": "aa1c3635a0f2",
+        "chars": 418
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/fr/abc5m-seg/b19.mp3",
+        "dur": 25,
+        "hash": "b6026420f961",
+        "chars": 423
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/fr/abc5m-seg/b21.mp3",
+        "dur": 30,
+        "hash": "166ec7e01786",
+        "chars": 469
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/fr/abc5m-seg/b22.mp3",
+        "dur": 1,
+        "hash": "ad9ce62c3d6d",
+        "chars": 8
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/fr/abc5m-seg/b23.mp3",
+        "dur": 18,
+        "hash": "c4b3b2ace3ec",
+        "chars": 320
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/fr/abc5m-seg/b24.mp3",
+        "dur": 15,
+        "hash": "32d48abd9a00",
+        "chars": 261
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/fr/abc5m-seg/b25.mp3",
+        "dur": 21,
+        "hash": "60be78741436",
+        "chars": 364
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/fr/abc5m-seg/b26.mp3",
+        "dur": 34,
+        "hash": "30c14c5f16a7",
+        "chars": 551
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/fr/abc5m-seg/b28.mp3",
+        "dur": 10,
+        "hash": "cb44f203850f",
+        "chars": 181
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/fr/abc5m-seg/b29.mp3",
+        "dur": 24,
+        "hash": "73124aff3758",
+        "chars": 388
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/fr/abc5m-seg/b31.mp3",
+        "dur": 15,
+        "hash": "105a125747c7",
+        "chars": 278
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/fr/abc5m-seg/b32.mp3",
+        "dur": 14,
+        "hash": "d8db0bd7a62d",
+        "chars": 250
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/fr/abc5m-seg/b33.mp3",
+        "dur": 2,
+        "hash": "2ededb8d9bec",
+        "chars": 21
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/fr/abc5m-seg/b34.mp3",
+        "dur": 26,
+        "hash": "99ffb8a8c9f0",
+        "chars": 448
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/fr/abc5m-seg/b35.mp3",
+        "dur": 23,
+        "hash": "4449c3716d5c",
+        "chars": 412
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/fr/abc5m-seg/b36.mp3",
+        "dur": 14,
+        "hash": "329f0894cccc",
+        "chars": 245
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/fr/abc5m-seg/b38.mp3",
+        "dur": 31,
+        "hash": "5eed3e594394",
+        "chars": 558
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/fr/abc5m-seg/b39.mp3",
+        "dur": 2,
+        "hash": "ccd9922ffeb4",
+        "chars": 17
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/fr/abc5m-seg/b40.mp3",
+        "dur": 27,
+        "hash": "1720fcef5430",
+        "chars": 484
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/fr/abc5m-seg/b41.mp3",
+        "dur": 22,
+        "hash": "9c0a365c8fd2",
+        "chars": 401
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/fr/abc5m-seg/b42.mp3",
+        "dur": 1,
+        "hash": "84fd855b42ed",
+        "chars": 12
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/fr/abc5m-seg/b43.mp3",
+        "dur": 28,
+        "hash": "5c84d0cd8bb4",
+        "chars": 516
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/fr/abc5m-seg/b44.mp3",
+        "dur": 20,
+        "hash": "92b7ff0f8268",
+        "chars": 358
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/fr/abc5m-seg/b46.mp3",
+        "dur": 31,
+        "hash": "9adda64206c9",
+        "chars": 535
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/fr/abc5m-seg/b48.mp3",
+        "dur": 18,
+        "hash": "33b98c5e7696",
+        "chars": 291
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/fr/abc5m-seg/b49.mp3",
+        "dur": 2,
+        "hash": "1e00cfb92b5c",
+        "chars": 19
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/fr/abc5m-seg/b50.mp3",
+        "dur": 30,
+        "hash": "08b8d4067baf",
+        "chars": 541
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/fr/abc5m-seg/b51.mp3",
+        "dur": 5,
+        "hash": "3df27464f6b3",
+        "chars": 80
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/fr/abc5m-seg/b52.mp3",
+        "dur": 16,
+        "hash": "f485b9f7e710",
+        "chars": 191
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/fr/abc5m-seg/b53.mp3",
+        "dur": 19,
+        "hash": "ffcbd0551ce7",
+        "chars": 346
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/fr/abc5m-seg/b54.mp3",
+        "dur": 14,
+        "hash": "93ebb42e3d91",
+        "chars": 201
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/fr/abc5m-seg/b55.mp3",
+        "dur": 21,
+        "hash": "51eaa9a308cb",
+        "chars": 362
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/fr/abc5m-seg/b56.mp3",
+        "dur": 34,
+        "hash": "22b3cbd533e0",
+        "chars": 631
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/fr/abc5m-seg/b57.mp3",
+        "dur": 33,
+        "hash": "3dd3397aa759",
+        "chars": 574
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/fr/abc5m-seg/b58.mp3",
+        "dur": 1,
+        "hash": "d7b14a9cb437",
+        "chars": 17
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/fr/abc5m-seg/b59.mp3",
+        "dur": 21,
+        "hash": "03e045678bf1",
+        "chars": 350
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/fr/abc5m-seg/b60.mp3",
+        "dur": 21,
+        "hash": "da2f539d351c",
+        "chars": 369
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/fr/abc5m-seg/b62.mp3",
+        "dur": 25,
+        "hash": "8664409693a1",
+        "chars": 410
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/fr/abc5m-seg/b63.mp3",
+        "dur": 30,
+        "hash": "9032721f9d97",
+        "chars": 561
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/fr/abc5m-seg/b65.mp3",
+        "dur": 14,
+        "hash": "e9abc56cdee6",
+        "chars": 235
+      },
+      {
+        "seg": "b66",
+        "src": "public/audio/fr/abc5m-seg/b66.mp3",
+        "dur": 21,
+        "hash": "b5b78b5e90d6",
+        "chars": 341
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/fr/abc5m-seg/b67.mp3",
+        "dur": 21,
+        "hash": "bb680060958e",
+        "chars": 372
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/fr/abc5m-seg/b68.mp3",
+        "dur": 27,
+        "hash": "ae30e69d522b",
+        "chars": 509
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/fr/abc5m-seg/b70.mp3",
+        "dur": 20,
+        "hash": "5a49e9a8f613",
+        "chars": 385
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/fr/abc5m-seg/b71.mp3",
+        "dur": 3,
+        "hash": "0e8958471cc5",
+        "chars": 32
+      },
+      {
+        "seg": "b72",
+        "src": "public/audio/fr/abc5m-seg/b72.mp3",
+        "dur": 16,
+        "hash": "0e8b2edbbccf",
+        "chars": 287
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/fr/abc5m-seg/b73.mp3",
+        "dur": 13,
+        "hash": "c3316b64b9f1",
+        "chars": 247
+      },
+      {
+        "seg": "b74",
+        "src": "public/audio/fr/abc5m-seg/b74.mp3",
+        "dur": 20,
+        "hash": "087d04dd89a3",
+        "chars": 379
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/fr/abc5m-seg/b75.mp3",
+        "dur": 9,
+        "hash": "67d0f07f8841",
+        "chars": 168
+      },
+      {
+        "seg": "b76",
+        "src": "public/audio/fr/abc5m-seg/b76.mp3",
+        "dur": 19,
+        "hash": "a6a9b526028f",
+        "chars": 350
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/fr/abc5m-seg/b77.mp3",
+        "dur": 2,
+        "hash": "8f9841cbd47a",
+        "chars": 16
+      },
+      {
+        "seg": "b78",
+        "src": "public/audio/fr/abc5m-seg/b78.mp3",
+        "dur": 12,
+        "hash": "2cdea572835e",
+        "chars": 232
+      },
+      {
+        "seg": "b79",
+        "src": "public/audio/fr/abc5m-seg/b79.mp3",
+        "dur": 24,
+        "hash": "c6a855fb898e",
+        "chars": 397
+      },
+      {
+        "seg": "b80",
+        "src": "public/audio/fr/abc5m-seg/b80.mp3",
+        "dur": 4,
+        "hash": "d157b2128f3f",
+        "chars": 72
+      },
+      {
+        "seg": "b81",
+        "src": "public/audio/fr/abc5m-seg/b81.mp3",
+        "dur": 25,
+        "hash": "6c4a640df146",
+        "chars": 454
+      },
+      {
+        "seg": "b83",
+        "src": "public/audio/fr/abc5m-seg/b83.mp3",
+        "dur": 8,
+        "hash": "d15d05ada0d5",
+        "chars": 142
+      },
+      {
+        "seg": "b84",
+        "src": "public/audio/fr/abc5m-seg/b84.mp3",
+        "dur": 24,
+        "hash": "7ac327123e5b",
+        "chars": 446
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/fr/abc5m-seg/b85.mp3",
+        "dur": 18,
+        "hash": "acabdab81c3d",
+        "chars": 302
+      },
+      {
+        "seg": "b86",
+        "src": "public/audio/fr/abc5m-seg/b86.mp3",
+        "dur": 1,
+        "hash": "938e9f182e48",
+        "chars": 18
+      },
+      {
+        "seg": "b88",
+        "src": "public/audio/fr/abc5m-seg/b88.mp3",
+        "dur": 11,
+        "hash": "3f7b31b545b0",
+        "chars": 180
+      },
+      {
+        "seg": "b89",
+        "src": "public/audio/fr/abc5m-seg/b89.mp3",
+        "dur": 11,
+        "hash": "62f932becae4",
+        "chars": 184
+      },
+      {
+        "seg": "b90",
+        "src": "public/audio/fr/abc5m-seg/b90.mp3",
+        "dur": 16,
+        "hash": "63b9b458c68a",
+        "chars": 292
+      },
+      {
+        "seg": "b91",
+        "src": "public/audio/fr/abc5m-seg/b91.mp3",
+        "dur": 15,
+        "hash": "c6d3852aa016",
+        "chars": 265
+      },
+      {
+        "seg": "b92",
+        "src": "public/audio/fr/abc5m-seg/b92.mp3",
+        "dur": 24,
+        "hash": "4768f4868b67",
+        "chars": 424
+      },
+      {
+        "seg": "b93",
+        "src": "public/audio/fr/abc5m-seg/b93.mp3",
+        "dur": 19,
+        "hash": "da2ad128670d",
+        "chars": 318
+      }
+    ],
+    "duration_sec": 1385
+  },
+  "reading_min": 23
+}

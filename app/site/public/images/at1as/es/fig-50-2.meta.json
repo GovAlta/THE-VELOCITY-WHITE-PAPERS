@@ -1,0 +1,312 @@
+{
+  "paper_id": "at1as",
+  "locale": "es",
+  "slot": "fig-50-2",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/at1as/es/fig-50-2.jpg",
+    "height": 1040,
+    "lanes": [
+      {
+        "x": 30,
+        "y": 60,
+        "w": 240,
+        "h": 900,
+        "label": "PERSONAS"
+      },
+      {
+        "x": 300,
+        "y": 60,
+        "w": 540,
+        "h": 900,
+        "label": "SERVICIO ATLAS · MONTRÉAL"
+      },
+      {
+        "x": 960,
+        "y": 60,
+        "w": 610,
+        "h": 420,
+        "label": "SISTEMAS EXISTENTES"
+      },
+      {
+        "x": 960,
+        "y": 500,
+        "w": 610,
+        "h": 210,
+        "label": "MODELOS"
+      },
+      {
+        "x": 960,
+        "y": 730,
+        "w": 610,
+        "h": 230,
+        "label": "GRUPO DE CÓDIGO"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "person",
+        "x": 50,
+        "y": 125,
+        "w": 200,
+        "h": 110,
+        "title": "Funcionario público",
+        "lines": [
+          "inicia sesión con",
+          "Microsoft"
+        ]
+      },
+      {
+        "id": "agent",
+        "x": 330,
+        "y": 125,
+        "w": 480,
+        "h": 110,
+        "title": "El agente Atlas",
+        "lines": [
+          "voz o escritura; un bucle de programa,",
+          "un catálogo de 243 herramientas"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "gate",
+        "x": 330,
+        "y": 305,
+        "w": 480,
+        "h": 110,
+        "title": "El sí de la persona",
+        "lines": [
+          "una vista previa, luego un sí, antes de una herramienta",
+          "comparte, envía, archiva, elimina o inicia el trabajo"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "vault",
+        "x": 330,
+        "y": 500,
+        "w": 225,
+        "h": 120,
+        "title": "Bóveda de credenciales",
+        "lines": [
+          "las claves propias",
+          "de la persona, cifradas"
+        ]
+      },
+      {
+        "id": "db",
+        "x": 585,
+        "y": 500,
+        "w": 225,
+        "h": 120,
+        "title": "Atlas Prime",
+        "lines": [
+          "base de datos y",
+          "auditoría de solo anexado"
+        ]
+      },
+      {
+        "id": "ctl",
+        "x": 330,
+        "y": 730,
+        "w": 480,
+        "h": 120,
+        "title": "Despachador de equipo y relé de modelos",
+        "lines": [
+          "activa a los miembros del equipo, añade claves de modelo,",
+          "cuenta cada llamada, mantiene el límite diario"
+        ]
+      },
+      {
+        "id": "m365",
+        "x": 990,
+        "y": 115,
+        "w": 550,
+        "h": 76,
+        "title": "Microsoft 365",
+        "lines": [
+          "correo, calendario, Teams, OneNote, SharePoint"
+        ]
+      },
+      {
+        "id": "sor",
+        "x": 990,
+        "y": 205,
+        "w": 550,
+        "h": 76,
+        "title": "Sistemas de registro",
+        "lines": [
+          "GitHub, Jira, Confluence, ServiceNow"
+        ]
+      },
+      {
+        "id": "mcp",
+        "x": 990,
+        "y": 295,
+        "w": 550,
+        "h": 76,
+        "title": "Otros servicios",
+        "lines": [
+          "añadidos a través del Model Context Protocol"
+        ]
+      },
+      {
+        "id": "others",
+        "x": 990,
+        "y": 385,
+        "w": 550,
+        "h": 76,
+        "title": "Atlas de otras personas",
+        "lines": [
+          "en un chat de Teams, bajo un acta"
+        ]
+      },
+      {
+        "id": "vertex",
+        "x": 990,
+        "y": 550,
+        "w": 265,
+        "h": 130,
+        "title": "Vertex AI",
+        "lines": [
+          "Claude y Gemini,",
+          "gestionado por Google"
+        ]
+      },
+      {
+        "id": "ent",
+        "x": 1275,
+        "y": 550,
+        "w": 265,
+        "h": 130,
+        "title": "Ent Tools, OpenAI",
+        "lines": [
+          "Grok y búsqueda web;",
+          "Codex"
+        ]
+      },
+      {
+        "id": "pool",
+        "x": 1070,
+        "y": 800,
+        "w": 250,
+        "h": 130,
+        "title": "Contenedores de código",
+        "lines": [
+          "una ejecución cada uno,",
+          "hasta 200 a la vez"
+        ]
+      },
+      {
+        "id": "bucket",
+        "x": 1350,
+        "y": 800,
+        "w": 195,
+        "h": 130,
+        "title": "Almacenamiento",
+        "lines": [
+          "un bucket privado",
+          "para cada persona"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "person",
+        "to": "agent",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "agent",
+        "to": "gate",
+        "fromSide": "b",
+        "toSide": "t"
+      },
+      {
+        "from": "gate",
+        "to": "vault",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 460
+      },
+      {
+        "from": "gate",
+        "to": "db",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 460
+      },
+      {
+        "from": "gate",
+        "to": "m365",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 900
+      },
+      {
+        "from": "gate",
+        "to": "sor",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 900
+      },
+      {
+        "from": "gate",
+        "to": "mcp",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 900
+      },
+      {
+        "from": "gate",
+        "to": "others",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 900
+      },
+      {
+        "from": "agent",
+        "to": "vertex",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 870
+      },
+      {
+        "from": "ctl",
+        "to": "pool",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 930
+      },
+      {
+        "from": "pool",
+        "to": "bucket",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "pool",
+        "to": "vertex",
+        "fromSide": "t",
+        "toSide": "b",
+        "mid": 722
+      },
+      {
+        "from": "ctl",
+        "to": "ent",
+        "fromSide": "t",
+        "toSide": "b",
+        "tone": "rust",
+        "dashed": true,
+        "mid": 700
+      }
+    ],
+    "note": "ATLAS LLAMA A LOS SISTEMAS EXISTENTES COMO LA PERSONA CONECTADA. NINGUNA CLAVE SE GUARDA EN UN CONTENEDOR DE CÓDIGO."
+  },
+  "generated_at": "2026-12-07T12:54:10.852Z",
+  "bytes_jpg": 207183,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

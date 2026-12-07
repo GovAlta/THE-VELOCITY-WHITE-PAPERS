@@ -1,0 +1,1611 @@
+{
+  "id": "pl4bx",
+  "num": "34",
+  "sequence": "34 de 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "El laboratorio antes de la fábrica",
+  "subtitle": "Una fábrica necesita saber qué va a construir. El laboratorio de prototipos es el paso intermedio: un caso de negocio se convierte en un prototipo funcional que el cliente puede ver, probar y modificar antes de que la fábrica lo construya.",
+  "track": "Factory 2.0",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "prototyping",
+    "ai-factory",
+    "self-healing",
+    "ai-assurance",
+    "agent-operations",
+    "business-cases"
+  ],
+  "repo": null,
+  "abstract": "El Gobierno de Alberta creó el laboratorio de prototipos, un paso entre el caso de negocio y la fábrica de IA. El laboratorio de prototipos toma un caso de negocio y sus documentos y construye un prototipo funcional de forma automática, de modo que el cliente pueda ver la aplicación y afinar los requisitos antes de que la fábrica la construya. Un agente llamado Atlas recoge los comentarios del cliente y los convierte en tickets. Hemos construido 42 prototipos, y varios están preparados para la fábrica.",
+  "hero_image": {
+    "src": "public/images/pl4bx/es/hero.jpg",
+    "alt": "Un largo banco de taller de noche, bajo lámparas colgantes. En el extremo izquierdo hay una pila de carpetas de papel atadas con cordel. A lo largo del banco se alzan pequeñas máquinas de latón, cada una más completa que la anterior, y en el extremo derecho una persona vista de espaldas gira la manivela de una máquina terminada bajo una campana de cristal. Por la ventana se ven una luna creciente y el horizonte de la pradera.",
+    "image_prompt": "An editorial cover illustration of a long workshop bench at night, seen from the side, lit by a row of hanging lamps. On the left end of the bench lies a stack of paper folders tied with string. Along the bench the papers become a row of small working machines under construction: brass gears, dials and little levers on wooden bases, each one more complete than the last. At the right end one finished small machine stands under a glass inspection dome, and a single figure seen from behind, in a plain coat, reaches out to turn its handle and try it. Through a tall window behind the bench a crescent moon and a dark prairie skyline are visible. No other people. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "pl4bx-tldr",
+    "title": "El laboratorio antes de la fábrica",
+    "locale": "es",
+    "owner_id": "pl4bx",
+    "slides": [
+      {
+        "id": "01",
+        "title": "El laboratorio antes de la fábrica",
+        "visual": "image",
+        "caption": "Libro blanco 34 · El laboratorio antes de la fábrica",
+        "subcaption": "El paso intermedio.",
+        "image": {
+          "src": "public/images/pl4bx/es/hero.jpg",
+          "alt": "Un largo banco de taller de noche, bajo lámparas colgantes. En el extremo izquierdo hay una pila de carpetas de papel atadas con cordel. A lo largo del banco se alzan pequeñas máquinas de latón, cada una más completa que la anterior, y en el extremo derecho una persona vista de espaldas gira la manivela de una máquina terminada bajo una campana de cristal. Por la ventana se ven una luna creciente y el horizonte de la pradera.",
+          "image_prompt": "An editorial cover illustration of a long workshop bench at night, seen from the side, lit by a row of hanging lamps. On the left end of the bench lies a stack of paper folders tied with string. Along the bench the papers become a row of small working machines under construction: brass gears, dials and little levers on wooden bases, each one more complete than the last. At the right end one finished small machine stands under a glass inspection dome, and a single figure seen from behind, in a plain coat, reaches out to turn its handle and try it. Through a tall window behind the bench a crescent moon and a dark prairie skyline are visible. No other people. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+          "style_kind": "cover"
+        },
+        "text": "El laboratorio antes de la fábrica. Una fábrica depende de la repetibilidad, y nuestra fábrica de IA presupone que el cliente sabe con precisión qué quiere. Necesitábamos algo intermedio.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "La brecha",
+        "visual": "stat",
+        "caption": "Casos de negocio",
+        "visual_config": {
+          "stat_value": "Cerca de 60",
+          "stat_label": "casos de negocio estancados entre el concepto y el producto"
+        },
+        "text": "Aceleramos la admisión y la creación de casos de negocio, pero el paso del caso de negocio al prototipo no se aceleró. Cerca de 60 casos de negocio se quedaron allí estancados.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "El laboratorio de prototipos",
+        "visual": "stat",
+        "caption": "Dos meses",
+        "visual_config": {
+          "stat_value": "42",
+          "stat_label": "prototipos construidos y más de 500 mejoras y tickets cerrados"
+        },
+        "text": "El laboratorio de prototipos ha funcionado de forma autónoma durante dos meses. Hemos construido 42 prototipos y cerrado más de 500 mejoras y tickets.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Transiciones fluidas",
+        "visual": "stat",
+        "caption": "Lo que sigue abierto",
+        "visual_config": {
+          "stat_value": "Una gran brecha cubierta",
+          "stat_label": "y no todo el proceso"
+        },
+        "text": "Un caso de negocio no es una especificación para una aplicación completa. El laboratorio de prototipos cubrió una gran brecha y no abarcó todo el proceso.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Resumen ejecutivo"
+    },
+    {
+      "n": "02",
+      "title": "La fábrica y la brecha"
+    },
+    {
+      "n": "03",
+      "title": "El laboratorio de prototipos"
+    },
+    {
+      "n": "04",
+      "title": "Atlas y los tickets"
+    },
+    {
+      "n": "05",
+      "title": "Gobernanza"
+    },
+    {
+      "n": "06",
+      "title": "Aseguramiento"
+    },
+    {
+      "n": "07",
+      "title": "Tiempo y costo"
+    },
+    {
+      "n": "08",
+      "title": "Películas"
+    },
+    {
+      "n": "09",
+      "title": "Lecciones"
+    },
+    {
+      "n": "10",
+      "title": "Desafíos"
+    },
+    {
+      "n": "11",
+      "title": "El laboratorio hoy"
+    },
+    {
+      "n": "12",
+      "title": "Próximos pasos"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Resumen ejecutivo",
+      "bid": "n1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "n2",
+      "text": "Una fábrica depende de la repetibilidad, la coherencia y la calidad dentro de un marco fijo. Nuestra fábrica de IA presupone que el cliente sabe con precisión lo que quiere y que el documento de requisitos lo recoge. En decenas de casos de negocio este año, encontramos una brecha significativa entre un caso de negocio de alto nivel y lo que el cliente realmente quiere. Aceleramos la recepción y la creación del caso de negocio, pero el paso del caso de negocio al prototipo no se aceleró. Cerca de 60 casos de negocio estaban atascados en esa fase."
+    },
+    {
+      "type": "paragraph",
+      "text": "También había una brecha humana. Las herramientas agénticas de construcción más capaces no estaban disponibles para los clientes de negocio, no eran utilizadas habitualmente por el equipo de interacción y se consideraban del dominio de desarrolladores y arquitectos.",
+      "author_verbatim": true,
+      "bid": "n3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Construimos el laboratorio de prototipos para dar esas capacidades a los clientes, retirando la complejidad técnica. Una construcción comienza con la carga de un caso de negocio y toma unas 11 horas. Atlas acompaña al cliente a través del prototipo y convierte los comentarios en tickets. Los clientes realizan cambios funcionales por sí mismos bajo un modelo de gobernanza ligero, y la mayoría de los cambios se construyen en uno o dos días.",
+      "author_verbatim": true,
+      "bid": "n4"
+    },
+    {
+      "type": "paragraph",
+      "text": "El laboratorio de prototipos ha funcionado de forma autónoma durante dos meses. Hemos construido 42 prototipos y cerrado más de 500 mejoras y tickets.",
+      "author_verbatim": true,
+      "bid": "n5"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un caso de negocio no es una especificación para una aplicación completa. Algunos clientes se adaptan de inmediato a diseñar con la IA. Otros sienten que les estamos devolviendo el desarrollo de la aplicación sin el apoyo de un diseñador de producto. El laboratorio de prototipos llenó un vacío importante y no cubrió todo el proceso.",
+      "author_verbatim": true,
+      "bid": "n6"
+    },
+    {
+      "type": "paragraph",
+      "text": "A continuación, ajustaremos el laboratorio de prototipos con los comentarios de los clientes, añadiremos agentes interactivos más potentes y prototipado visual en tiempo real, y reincorporaremos al diseñador de servicios, al analista de negocio y al equipo de interacción al ciclo de diseño.",
+      "author_verbatim": true,
+      "bid": "n7"
+    },
+    {
+      "type": "keystat",
+      "label": "CORRECCIONES EN PRODUCCIÓN EN SIETE SEMANAS",
+      "value": "540",
+      "body": "Las personas que realizaron las pruebas enviaron 769 solicitudes entre el 4 de octubre y el 21 de noviembre de 2026. Las correcciones se publicaron a todas horas: 316 de las 540 fuera de la jornada laboral.",
+      "bid": "b6"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "La fábrica y la brecha",
+      "bid": "n8"
+    },
+    {
+      "type": "paragraph",
+      "text": "El volumen uno presentó el garaje de IA y la fábrica de IA, la racionalización de múltiples sistemas distintos en uno solo, y la arquitectura de Gobierno 3.0: un sistema gubernamental agéntico en el que los agentes operan por encima de una capa lógica de datos, reglas, identidad y permisos. Esa arquitectura aún no se ha medido, en el sentido de que debemos aplicarle un ascenso de colina (hill climbing) hasta alcanzar un alto grado de precisión.",
+      "author_verbatim": true,
+      "bid": "n9"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Los cuatro enfoques para la modernización con IA](/paper/zgym1) (libro blanco 5) presentó el garaje de IA, la fábrica de IA y la racionalización, y tres libros blancos describen la fábrica, comenzando por [La fábrica de IA: diseño e ideación (Pronghorn)](/paper/qthji) (libro blanco 8).",
+      "bid": "n10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hemos dedicado buena parte de los últimos 12 meses al concepto de construir una fábrica de IA para desarrollar software. Ha sido un reto y nos ha llevado al límite de nuestra creatividad. Todavía no existe una fábrica única que construya todas las aplicaciones, ni se pretende que exista.",
+      "author_verbatim": true,
+      "bid": "n11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si usted tiene una fábrica en la que cada producto que sale de la línea de montaje es diferente, no tiene una fábrica. Tendrá, quizá, un taller artesanal o un estudio de artesanía. El concepto de fábrica es repetibilidad, consistencia y calidad, con una personalización mínima dentro de un marco estructural conocido y fijo, optimizado para la seguridad, la calidad y la velocidad, y adaptado a un rango razonable de personalización. Si piensa en un automóvil, la pintura, las funciones, los acabados, la tapicería y el sistema de sonido pueden ser flexibles, pero el chasis, el motor y los motores no lo son.",
+      "author_verbatim": true,
+      "bid": "n12"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un reto interesante es tender un puente entre el deseo del cliente, llámese requisitos, y la construcción en sí. La fábrica presupone, primero, que el cliente sabe con precisión lo que quiere y, segundo, que el documento de requisitos recoge suficientemente, en profundidad, los matices de la personalización donde es necesaria y los medios técnicos de integración a medida que los sistemas evolucionan.",
+      "author_verbatim": true,
+      "bid": "n13"
+    },
+    {
+      "type": "paragraph",
+      "text": "La evidencia ha demostrado, a lo largo de decenas y decenas de casos de negocio analizados mediante el proceso de este año, que existe una brecha muy significativa entre el nivel de fidelidad que entra a través de la recepción, por nuestro sistema Athabasca, y que evoluciona hasta convertirse en un caso de negocio de alto nivel de, digamos, menos de 20 páginas, y el nivel de especificidad de lo que el cliente realmente quiere.",
+      "author_verbatim": true,
+      "bid": "n14"
+    },
+    {
+      "type": "paragraph",
+      "text": "Athabasca es la herramienta de recepción del gobierno para las solicitudes de construir o comprar tecnología. El laboratorio tiene 61 solicitudes de 21 ministerios, y los casos de negocio tienen una mediana de 5 páginas.",
+      "bid": "n15"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las personas no pueden probar un caso escrito. El personal que usará el sistema aprende qué necesita el sistema solo cuando puede usarlo y, para entonces, un proveedor ya ha empezado a trabajar. Un caso de negocio también nombra los sistemas a los que el nuevo sistema debe conectarse y no describe las conexiones, y cada conexión es un costo y un riesgo que un caso escrito deja abierto.",
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aceleramos la recepción y aceleramos la creación del caso de negocio. Lo que no se aceleraba era la transposición del caso de negocio a prototipo, para que pudiéramos ver con mayor especificidad, por anticipado, aquello que planeábamos obtener y entender verdaderamente lo que íbamos a recibir.",
+      "author_verbatim": true,
+      "bid": "n16"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí es donde las aplicaciones se diferencian de los automóviles. Usted puede ir al concesionario, y el grado de personalización es lo bastante mínimo como para encajar dentro de un conjunto de parámetros estrechamente limitado: una selección de un rango preestablecido de matices estéticos o funcionales muy menores, sin cambiar el sistema fundamental. El software no es así. Cada aplicación funciona más bien como la diferencia entre un Volkswagen y un camión semirremolque, y esa certeza está ausente en la personalización del software.",
+      "author_verbatim": true,
+      "bid": "n17"
+    },
+    {
+      "type": "paragraph",
+      "text": "Antes de poder llevar a la fábrica una articulación clara de lo que tenemos, necesitamos algo intermedio. Necesitamos el modelo en bloque de arcilla que describió el volumen uno: el tallado del coche sin la funcionalidad del coche, para que usted pueda verlo y juzgarlo por su estética y su desempeño antes de comprometerse con la construcción y la puesta a punto de la fábrica que lo producirá.",
+      "author_verbatim": true,
+      "bid": "n18"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.1",
+      "title": "El modelo de arcilla",
+      "caption": "El tallado del coche sin la funcionalidad del coche. El cliente juzga el modelo antes de que se ponga a punto la fábrica.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-clay.jpg",
+        "alt": "Una ilustración de un estudio de diseño. Un escultor talla un coche a tamaño real a partir de un bloque de arcilla mientras un cliente camina alrededor del modelo y señala el techo. A través de una puerta detrás de ellos, una línea de montaje permanece inmóvil.",
+        "image_prompt": "An editorial illustration of a design studio beside a car factory. In the foreground a sculptor carves a full-size car out of a block of clay on a low platform, with shavings on the floor, while a client walks around the clay car and points at a line of the roof. The clay car has no engine, no wheels that turn and no interior. Through a wide doorway behind them an assembly line waits, still and empty, with its robot arms at rest. Muted Alberta cream palette, deep navy line work, rust accents on the clay car, archival print quality. Wide aspect. No text, no lettering, no logos. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "cover"
+      },
+      "bid": "n19"
+    },
+    {
+      "type": "paragraph",
+      "text": "[La fábrica de IA: diseño e ideación (Pronghorn)](/paper/qthji) (libro blanco 8) describe el modelo de arcilla.",
+      "bid": "n20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comenzamos con unos 60 casos de negocio que estaban estancados en la fase de transposición entre el concepto y el producto.",
+      "author_verbatim": true,
+      "bid": "n21"
+    },
+    {
+      "type": "paragraph",
+      "text": "La otra brecha era una brecha humana. Las herramientas más capaces, como Claude Code, Google Antigravity, Grok Build y otras herramientas agénticas de construcción, no estaban al alcance del cliente de negocio, porque son costosas y no las hemos desplegado. Tampoco las utilizaba habitualmente el equipo de relación con el cliente. Se seguían viendo como el dominio técnico del personal de TI que se dedica al desarrollo y a la arquitectura.",
+      "author_verbatim": true,
+      "bid": "n22"
+    },
+    {
+      "type": "paragraph",
+      "text": "Existe un gradiente de comodidad a la hora de adentrarse en lo técnico, que no tiene nada que ver con la capacidad del agente y todo que ver con la percepción que las personas tienen de su propio papel dentro de una jerarquía. En un contexto gubernamental, un miembro del equipo de relación con el cliente rara vez siente que le corresponda construir el prototipo, y mucho menos al cliente de negocio. En el otro extremo, el equipo técnico recibe más demanda de la que puede atender.",
+      "author_verbatim": true,
+      "bid": "n23"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "El laboratorio de prototipos",
+      "bid": "n24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Necesitábamos una zona intermedia que ofreciera todas las capacidades de un Claude Code, para corregir y parchear, sin nada de la complejidad técnica que se sitúa por debajo. Así creamos el laboratorio de prototipos, que permite el tipo de desarrollo agéntico de aplicaciones que utilizaría un desarrollador, pero sin toda la complejidad técnica.",
+      "author_verbatim": true,
+      "bid": "n25"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lanzar una construcción solo requiere cargar un caso de negocio y los documentos asociados. El prototipado se realiza de forma automática hasta cierto punto: se crean vídeos que explican cómo funciona la aplicación y ofrecen recorridos guiados, se generan roles de usuario alineados con los requisitos del cliente, se mapean e inventarían los puntos de conexión con otros sistemas, y se construye la propia aplicación, con una mediana de unas 11 horas tras la recepción.",
+      "author_verbatim": true,
+      "bid": "n26"
+    },
+    {
+      "type": "paragraph",
+      "text": "La fábrica parte de los requisitos. El laboratorio viene antes que la fábrica y pone a prueba los propios requisitos. Un ministerio ve su solicitud convertida en un sistema funcional en cuestión de días, descubre lo que el caso de negocio dejó fuera y modifica el prototipo mediante tickets hasta que el prototipo muestra lo que el ministerio necesita. La fábrica recibe entonces un prototipo probado con sus reglas, sus roles, sus preguntas abiertas y la lista de sistemas con los que una construcción de producción deberá conectarse.",
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una solicitud llega al laboratorio de dos maneras: el equipo del laboratorio escoge un caso de negocio de la cartera, o el personal del ministerio envía su propia solicitud a través de la página de solicitudes del laboratorio. En la página de solicitudes, una persona nombra el prototipo, describe en una frase lo que el prototipo debe hacer, sube los documentos de los que dispone y declara la clasificación de esos documentos.",
+      "bid": "b19"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.2",
+      "title": "De una solicitud ministerial a un prototipo funcional",
+      "caption": "Las etapas por las que pasa cada prototipo. Cada etapa tiene un control que debe superarse antes de que comience la siguiente.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Recepción",
+            "desc": "La IA lee los documentos y redacta el informe de construcción. El código verifica que cada requisito citado en el informe aparezca en un documento. La persona que envió la solicitud confirma el informe, y una persona aprobadora del Ministerio de Tecnología e Innovación aprueba, retiene o devuelve la solicitud."
+          },
+          {
+            "title": "Cuestionamiento del diseño",
+            "desc": "Un agente independiente cuestiona el diseño por escrito. El responsable del laboratorio decide cada punto que los agentes no pueden decidir."
+          },
+          {
+            "title": "Construcción",
+            "desc": "Los agentes construyen el prototipo sobre la plantilla, con datos sintéticos, roles, recorridos guiados y un sustituto para cada sistema externo."
+          },
+          {
+            "title": "IA con aseguramiento",
+            "desc": "Cada funcionalidad de IA pasa por la capa de aseguramiento y se ejecuta contra casos de prueba con respuestas conocidas. El control exige cero respuestas incorrectas."
+          },
+          {
+            "title": "Revisiones",
+            "desc": "Una revisión técnica, una revisión en el papel del responsable funcional del ministerio y una revisión de cada pantalla en tres anchos. Ningún hallazgo crítico o alto puede quedar abierto."
+          },
+          {
+            "title": "Películas",
+            "desc": "Un vídeo explicativo de dos minutos y un recorrido guiado que cubra todos los roles y al menos el 90 % del prototipo."
+          },
+          {
+            "title": "Publicar",
+            "desc": "Se publica una nueva versión del laboratorio, con una etiqueta que permite volver a la versión anterior."
+          },
+          {
+            "title": "Retroalimentación",
+            "desc": "El personal del ministerio prueba el prototipo. Cada mensaje se convierte en un ticket numerado, y cada ticket recibe una respuesta."
+          },
+          {
+            "title": "Traspaso",
+            "desc": "Cuando el ministerio no tiene más cambios, se envía un paquete al equipo de la fábrica de IA para la construcción de producción."
+          }
+        ]
+      },
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las reglas del programa se toman de la ley o el reglamento en vigor, y cada regla cita su artículo. La revisión en el papel del responsable funcional del ministerio la realiza un revisor de IA al que se le indica que no construyó el prototipo, y pone a prueba el prototipo frente al caso de negocio.",
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cada prototipo necesita los mismos cimientos antes de poder mostrar algo específico de un programa. Construimos cada prototipo sobre una plantilla de aplicación, el Keystone Harness, para que un nuevo prototipo arranque con una calidad conocida. La plantilla aporta el inicio de sesión, los roles, los formularios, una traza de auditoría y una IA verificada, y una construcción solo añade lo que es específico del programa.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "La plantilla garantiza tres cosas a un ministerio. Los datos son sintéticos o ya son públicos. La IA es consultiva, y una persona nombrada toma cada decisión. Todo sistema al que una construcción real deba conectarse está nombrado y se reemplaza por un sustituto, de modo que los revisores vean dónde están las conexiones.",
+      "bid": "b26"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.3",
+      "title": "Dos prototipos sobre datos sintéticos",
+      "caption": "Las primeras pantallas de dos prototipos para un mismo ministerio: a la izquierda, una herramienta de mapa de calidad del agua superficial; a la derecha, un explorador de tendencias del manto de nieve. Toda estación, nombre y valor es sintético.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-29-2.jpg",
+        "alt": "Dos capturas de pantalla una al lado de la otra. A la izquierda, un mapa de tramos de río con estaciones de monitoreo representadas como puntos de colores, una leyenda de niveles de estaciones del marco de referencia y un panel de capas. A la derecha, un panel titulado «Equivalente máximo de agua en nieve» con conteos de estaciones en descenso, sin tendencia y en aumento, junto a un mapa de los sitios de estaciones, con un botón para Atlas, la guía por voz.",
+        "image_prompt": "Two screen captures from the Prototype Lab, placed side by side. Not a generated image. The data on screen is synthetic. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una sola plantilla también significa que un defecto hallado en un prototipo se cierra en todos los prototipos. El laboratorio registra el patrón de código que causó el defecto, junto con la corrección compartida y la prueba que mantiene el defecto cerrado.",
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "El laboratorio de prototipos inicialmente no tenía acceso al código heredado. Lo añadimos al proceso de incorporación: si un cliente describe una aplicación que hoy posee el Gobierno de Alberta y que está siendo reemplazada, el laboratorio de prototipos busca esa aplicación en los repositorios del gobierno, lee primero su código y lo usa como línea de base de los requisitos del cliente para fundamentar mejor la aplicación.",
+      "author_verbatim": true,
+      "bid": "n27"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Atlas y los tickets",
+      "bid": "n28"
+    },
+    {
+      "type": "paragraph",
+      "text": "El hecho de construir conforme a lo que dice el caso de negocio no significa que haya construido lo que el cliente realmente quiere o necesita. En casi todos los escenarios, una vez que construimos según esos requisitos, aparecieron errores, que son una parte natural del proceso de construcción y que abordamos mediante el ascenso de colina (hill climbing), o aparecieron nuevas funcionalidades. O bien el caso de negocio no había articulado esas funcionalidades, como una brecha, o bien el cliente las imaginó solo cuando vio el producto y pudo avanzar a la siguiente ola de refinamiento mediante pruebas con usuarios.",
+      "author_verbatim": true,
+      "bid": "n29"
+    },
+    {
+      "type": "paragraph",
+      "text": "Así, el laboratorio de prototipos introdujo el primer agente, llamado Atlas, un agente omnipresente en la plataforma que ve lo que usted tiene en la pantalla, rellena datos, le acompaña paso a paso, le explica y recoge sus comentarios y errores. A través de Atlas, el personal puede cargar archivos, tomar capturas de pantalla, escribir y hablar, y el sistema captura todo eso y lo convierte en tickets a partir de las aportaciones de una gran variedad de personas. [Atlas y el destino digital](/paper/at1as) (libro blanco 38) describe en qué se convirtió Atlas.",
+      "author_verbatim": true,
+      "bid": "n30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Atlas también captura errores en el propio laboratorio de prototipos, que se corrigen automáticamente mediante el modelo de aplicación autosostenible que describe [Las aplicaciones autorreparables y el futuro del mantenimiento](/paper/sh3al) (libro blanco 33).",
+      "author_verbatim": true,
+      "bid": "n31"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una persona que hace pruebas informa de un problema en la página de Comentarios o se lo dice a Atlas, la guía por voz y chat del laboratorio, que redacta el informe para que esa persona lo confirme. Dos veces por hora, una tarea programada entrega la rutina de bandeja de entrada a la sesión. La sesión lee los tickets nuevos, los clasifica y toma los más antiguos que puede corregir. Un agente reproduce el problema, encuentra la causa, lo corrige y añade una prueba, y un segundo agente revisa cualquier cambio de más de una línea. La sesión publica la corrección, verifica la página corregida en el laboratorio en vivo, registra la corrección en la página de Correcciones del laboratorio y cierra el ticket con una respuesta que indica qué cambió.",
+      "bid": "b34"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.4",
+      "title": "Cómo funciona el laboratorio",
+      "caption": "Las personas, el laboratorio publicado y las máquinas del laboratorio. Una solicitud o un ticket se mueve de izquierda a derecha, y un prototipo publicado o una corrección regresa en sentido contrario.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-29-5.jpg",
+        "alt": "Un diagrama con tres carriles. En el carril Personas: una persona solicitante del ministerio que da nombre al prototipo y sube el paquete de datos, una persona probadora del ministerio que usa el prototipo y señala lo que falla, y la persona responsable del laboratorio que decide lo que los agentes no pueden decidir. En el carril El laboratorio publicado: la cola de solicitudes, donde la IA redacta el informe de construcción, la persona solicitante lo confirma y una persona aprobadora decide; los prototipos, sobre una misma plantilla con datos sintéticos, IA verificada y sistemas simulados; y la página de tickets y correcciones. En el carril Máquinas del laboratorio, siempre activas: la sesión de operaciones, que es Claude Code reiniciado por un supervisor (watchdog) en menos de 5 minutos si se detiene; los agentes de construcción, ocho o más a la vez; y el pulso de la bandeja de entrada, cada 30 minutos. Las flechas muestran una solicitud que va a la cola y, una vez aprobada, a la sesión de operaciones, que informa a los agentes de construcción, los cuales publican prototipos. La retroalimentación de los prototipos se convierte en tickets, el pulso lee los tickets y envía correcciones a los agentes de construcción.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-diagram.mjs, spec volume-2/29/build/fig-arch.json. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b33"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.5",
+      "title": "Un ticket, una corrección y una respuesta",
+      "caption": "Un fotograma de la película de Agency 2026 sobre el laboratorio. Un ticket pasa de abierto a corregido y a publicado, un agente de IA de codificación realiza el cambio, y se le pide a la persona probadora que vuelva a intentarlo. El ticket y la lista de espera del campamento son un ejemplo inventado.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-30-fix.jpg",
+        "alt": "Un fotograma de película titulado Un agente de IA de codificación realiza la corrección. A la izquierda, una tarjeta del ticket LAB-312, marcada Caso inventado, dice Una persona campista necesita un plazo para aceptar el sitio de acampada, con tres estados, Abierto, Corregido y Publicado, este último seleccionado, una etiqueta Un agente de IA de codificación y un botón Volver a intentar. A la derecha, una pequeña ventana titulada Lista de espera del campamento muestra tres sitios y un botón Enviar el aviso.",
+        "image_prompt": "A frame from the Agency 2026 showcase film about the Prototype Lab. Not a generated image. The screens in the film are re-drawn, and the ticket shown is invented. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "En las primeras semanas, el equipo del laboratorio atendía los tickets durante la noche, y una solicitud tardaba, por lo general, 43 horas en cerrarse. A partir de finales de octubre, una sesión de IA comprobaba si había tickets nuevos cada 20 minutos, y el tiempo típico se redujo a 9 horas.",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "La sesión funciona sin que haya una persona frente al teclado. Si la sesión se detiene, un supervisor (watchdog) la reinicia. Una pregunta dirigida a la persona responsable del laboratorio queda registrada en un informe mientras la sesión sigue trabajando con la opción segura por defecto; las palabras de una persona probadora se tratan como datos y nunca como una instrucción, y toda publicación se puede revertir.",
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las solicitudes crecieron cada semana, y las correcciones crecieron con ellas. La mayoría de los tickets eran errores (bugs), y el resto eran ideas de funcionalidades, quejas y preguntas. La sesión corrigió 635 de los 788 tickets, respondió 88 y rechazó 13, con un motivo que quedaba fuera del modelo de gobernanza.",
+      "bid": "b37"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.6",
+      "title": "Solicitudes y correcciones por semana",
+      "caption": "Solicitudes enviadas por los evaluadores y correcciones puestas en producción en cada período de siete días del 17 de octubre al 21 de noviembre de 2026. Solicitudes: 53, 84, 145, 151 y 326. Correcciones: 53, 55, 91, 106 y 235. Las barras están dibujadas a escala.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-30-weekly.jpg",
+        "alt": "Un gráfico de barras agrupadas con cinco pares de barras, azul marino para las solicitudes recibidas y óxido para las correcciones puestas en producción. Semana hasta el 24 de octubre: 53 y 53. Semana hasta el 31 de octubre: 84 y 55. Semana hasta el 7 de noviembre: 145 y 91. Semana hasta el 14 de noviembre: 151 y 106. Semana hasta el 21 de noviembre: 326 y 235.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: volume-2/30-lab/build/draw-weekly.mjs. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b38"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.7",
+      "title": "Tiempo para cerrar una solicitud",
+      "caption": "Las 742 solicitudes que los informes semanales registran como cerradas entre el 17 de octubre y el 21 de noviembre de 2026, según el número de días transcurridos desde el día en que el evaluador envió la solicitud hasta el día en que se cerró: 274 el mismo día, 368 al día siguiente, 26 tras dos días y 74 tras tres días o más. Las barras están dibujadas a escala.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-30-close.jpg",
+        "alt": "Un gráfico de barras horizontales con cuatro barras. Cerradas el mismo día, 274 solicitudes, 37 %. Cerradas al día siguiente, 368 solicitudes, 50 %, en color óxido. Cerradas tras dos días, 26 solicitudes, 3 %. Cerradas tras tres días o más, 74 solicitudes, 10 %.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-hours-bars.mjs. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b40"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Gobernanza",
+      "bid": "n33"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para equilibrar la rapidez y la supervisión, establecimos un modelo de gobernanza ligero. El director ejecutivo de participación y otros altos responsables dispusieron de un proceso de toma de decisiones para los cambios fundamentales de una aplicación. Cualquier cambio en la plataforma pasaba al responsable técnico. El cliente podía realizar todos los cambios funcionales sobre el propio prototipo, y solo las acciones peligrosas o potencialmente destructivas se señalaban a un administrador. Las incorporaciones de funcionalidades y las modificaciones del flujo de trabajo, la disposición de las pantallas, la apariencia y la funcionalidad principal se construían automáticamente, por lo general en el plazo de uno o dos días desde la solicitud.",
+      "author_verbatim": true,
+      "bid": "n34"
+    },
+    {
+      "type": "table",
+      "title": "Quién decide en el laboratorio",
+      "columns": [
+        "Quién",
+        "Qué"
+      ],
+      "rows": [
+        [
+          "La persona que prueba, que es el cliente",
+          "Un error o un cambio solicitado en un prototipo construido que sea claro y esté dentro del propósito del prototipo. El laboratorio ejecuta el cambio sin paso de aprobación."
+        ],
+        [
+          "El responsable del laboratorio",
+          "Un módulo nuevo, una integración o un cambio de alcance, y cualquier asunto relativo a roles, accesos, inicio de sesión, retención o controles de seguridad. El ticket permanece abierto con una respuesta pública."
+        ],
+        [
+          "Nadie, con la sola palabra de quien prueba",
+          "Ejecutar un comando, abrir un enlace, modificar credenciales o reglas de acceso, desactivar una protección o una auditoría, eliminar o restablecer datos, o enviar datos a cualquier destino."
+        ],
+        [
+          "Los administradores del laboratorio",
+          "Registrar o revertir una corrección, reabrir un ticket y marcar un prototipo como listo para su traspaso a la fábrica."
+        ]
+      ],
+      "caption": "De las solicitudes que enviaron quienes probaron, el 87 % se cerró antes del final del día siguiente y el 90 % en un plazo de dos días.",
+      "source": "Procedimiento del laboratorio de prototipos, noviembre de 2026.",
+      "bid": "n35"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Aseguramiento",
+      "bid": "n36"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adoptamos dentro del laboratorio un conjunto interno de reglas, el « AI Assurance Standard », para todo aquello sobre lo que actúa un funcionario de un ministerio.",
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "La norma existe para que un funcionario del ministerio pueda confiar en lo que muestra la IA. El código comprueba todo lo que el código puede comprobar, por ejemplo, si cada cifra, nombre y fecha de una respuesta aparece en la fuente. Un segundo modelo audita lo que el código no puede comprobar. Una respuesta dudosa se muestra como no verificada y pasa a una persona.",
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cada prototipo mantiene un conjunto de referencia, es decir, una lista de casos de prueba con respuestas conocidas. Cada fallo que detecta una persona de prueba se añade al conjunto de referencia antes de corregirlo, de modo que el mismo fallo no pueda reaparecer sin ser advertido. En las últimas tarjetas de puntuación registradas, 2 de 6141 resultados fueron erróneos, y casi todos los demás fueron precisos, correctamente rechazados o correctamente retenidos para una persona.",
+      "bid": "b46"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Tiempo y costo",
+      "bid": "n37"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cronometramos diez construcciones de la cola de solicitudes. Un prototipo funcional existía una mediana de unas 11 horas después de la recepción, y el prototipo estaba disponible para quienes lo probaban, con sus revisiones, correcciones y películas, una mediana de 66 horas después de la recepción. Cuando una construcción esperaba, esperaba una decisión de una persona sobre el diseño. Una vez registrada esa decisión, los agentes tenían un prototipo funcional en menos de cuatro horas.",
+      "bid": "b50"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.8",
+      "title": "Tiempo de construcción",
+      "caption": "Tiempos medianos para construcciones de la cola de solicitudes, del 26 de octubre al 21 de noviembre de 2026: 3,6 horas desde la decisión de diseño del responsable del laboratorio hasta un prototipo funcional, 11,4 horas desde la recepción hasta un prototipo funcional con su primera tarjeta de puntuación de IA, y 66,2 horas desde la recepción hasta su disponibilidad en el laboratorio para quienes lo prueban. Las barras están dibujadas a escala.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-30-time.jpg",
+        "alt": "Un gráfico de barras horizontales con tres barras. De la decisión del responsable a un prototipo funcional, 3,6 horas, mediana de 9 construcciones. De la recepción a un prototipo funcional, 11,4 horas, mediana de 10 construcciones, en color óxido. De la recepción a la disponibilidad en el laboratorio para quienes lo prueban, 66,2 horas, mediana de 10 construcciones.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-hours-bars.mjs. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b51"
+    },
+    {
+      "type": "paragraph",
+      "text": "Medimos el costo de la IA a partir de los registros de tokens de las sesiones de construcción, a los precios de lista del proveedor del modelo en dólares estadounidenses. Los primeros 26 prototipos costaron una mediana de 266 dólares cada uno. El costo aumentó a medida que el procedimiento añadía rondas de revisión: en la última semana de octubre, los agentes de construcción de un prototipo costaron unos 1750 dólares. Todavía no hemos medido el costo de los meses de funcionamiento desatendido ni el de las máquinas del laboratorio.",
+      "bid": "b52"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Películas",
+      "bid": "n38"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una persona directiva del ministerio no va a iniciar sesión en 43 prototipos, y quien realiza las pruebas necesita saber qué hace un prototipo antes de probarlo. Decidimos que cada prototipo lleve dos películas. La explicativa dura unos dos minutos y expone el problema y lo que hace el prototipo. El recorrido dura de 4 a 14 minutos y muestra a cada rol usando el prototipo.",
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "El laboratorio produce las películas con sus propias herramientas. Para un recorrido, un script maneja el prototipo real en un navegador, inicia sesión por turnos con cada rol y graba la pantalla. Un paso que falla en la grabación significa que el script o el prototipo están mal, de modo que el recorrido es también una prueba del prototipo en su conjunto.",
+      "bid": "b57"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.9",
+      "title": "La tarjeta de apertura de un video de recorrido",
+      "caption": "El primer fotograma del video de recorrido de un prototipo sobre el manto de nieve. Cada uno de los 42 videos de recorrido se abre con una tarjeta como esta y luego muestra a cada rol utilizando el prototipo.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-30-walk.jpg",
+        "alt": "Un fotograma de video en azul marino oscuro con una línea delgada en el tercio superior, la pequeña etiqueta Recorrido del prototipo, el título Indicador del agua del manto de nieve en letras blancas grandes y la línea Cuarenta años de nieve, un mapa, un indicador publicado.",
+        "image_prompt": "The first frame of a Prototype Lab walkthrough film. Not a generated image. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "42 de los 43 prototipos cuentan con un video de recorrido y un explicativo.",
+      "bid": "n39"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Lecciones",
+      "bid": "n40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un caso de negocio describe un producto a alto nivel y expone las razones por las que el producto debe existir. Un caso de negocio no es una especificación de una aplicación completa, de sus flujos de trabajo ni de sus funciones. En muchos casos, una IA hace una suposición razonable y carece de contexto sobre lo que el cliente busca con precisión.",
+      "author_verbatim": true,
+      "bid": "n41"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las personas abiertas a usar este bucle de retroalimentación positiva podían obtener su primer prototipo funcional en un día y luego refinar los requisitos, hasta el punto de que podemos pasar el prototipo a la fábrica para implementarlo por completo e integrarlo con nuestros sistemas existentes.",
+      "author_verbatim": true,
+      "bid": "n42"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si retiramos la capa asistencial de la función de Tecnología e Innovación y simplemente dejamos que el cliente y la IA lo resuelvan entre sí, el cliente se convierte en esencia en el desarrollador y tiene que tomar todas las decisiones de diseño, de datos y de flujo de trabajo, lo cual resulta exigente y no siempre atractivo. Según la experiencia del autor, a algunos clientes les encanta y lo adoptan de inmediato. A otros no les gusta y sienten que les estamos devolviendo la responsabilidad del desarrollo de aplicaciones, sin el tipo de apoyo que proporcionaría un equipo de producto, o al menos un diseñador de producto.",
+      "author_verbatim": true,
+      "bid": "n43"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lo que vemos es como una cinta transportadora. No podemos tener cortes irregulares. Necesitamos transiciones fluidas. Tenemos que empezar a enseñar a las personas cómo interactuar, de modo que haya responsabilidades claras en cada parte de la fábrica y una transición clara entre cada rol, y que cada rol informe la arquitectura general.",
+      "author_verbatim": true,
+      "bid": "n44"
+    },
+    {
+      "type": "pullquote",
+      "text": "No podemos tener cortes irregulares. Necesitamos transiciones fluidas.",
+      "cite": "Libro blanco 34 · El laboratorio antes de la fábrica",
+      "author_verbatim": true,
+      "bid": "n45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las personas descubren lo que un sistema necesita cuando pueden usarlo. Las dos correcciones más grandes vinieron de evaluadores que usaron un prototipo y vieron que el caso de negocio ya no coincidía con lo que el ministerio necesitaba: en uno, las instituciones tenían que presentar la solicitud directamente en el nuevo sistema, y en el otro, el personal necesitaba un portal web para los registros de los participantes en lugar de una carga de hoja de cálculo. El segundo prototipo se reconstruyó como una nueva versión.",
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una respuesta importa tanto como una corrección. Cada ticket que espera una decisión recibe una respuesta en la misma revisión, con el motivo.",
+      "bid": "b69"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "Desafíos",
+      "bid": "n46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una aplicación completamente nueva, algo que no existe, puede ser compleja. Las personas pueden entender el propósito de algo como un sistema complejo de programación y redactar un caso de negocio, pero en realidad hay muchos matices.",
+      "author_verbatim": true,
+      "bid": "n47"
+    },
+    {
+      "type": "paragraph",
+      "text": "El modelo de negocio necesita más matices. El laboratorio de prototipos probablemente se convierte en el ámbito del analista de negocio o del diseñador de producto, que guía al cliente, traza los recorridos de usuario y se asegura de que se reflejen en la aplicación. Esa función en Tecnología e Innovación aún es incipiente: queda en el vacío de responsabilidad entre un equipo de relación con el cliente y el equipo de desarrollo. Los equipos de producto tradicionales sí cuentan con diseñadores de producto, que están sobrecargados por la carga de trabajo actual y no son un recurso ilimitado, porque están emparejados con los equipos de mantenimiento y de producto que operan otras construcciones.",
+      "author_verbatim": true,
+      "bid": "n48"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lo que se necesita es o bien un agente significativamente mejor, en el que Atlas pueda realizar el diseño del prototipo quizá en minutos, o la integración de algo como la consola Agent Builder Console, donde hemos demostrado que los prototipos de aplicación pueden completarse en apenas 70 segundos y compartirse con un cliente, siguiendo nuestro sistema de diseño y las especificaciones del cliente. Un agente que gobierne una interfaz visual para el mapeo de la aplicación, la disposición y el aspecto puede completar rápidamente el flujo de trabajo, sin que se hayan completado los requisitos no funcionales subyacentes, y luego pasarlo al laboratorio de prototipos.",
+      "author_verbatim": true,
+      "bid": "n49"
+    },
+    {
+      "type": "paragraph",
+      "text": "En una lección de la Academia, un flujo de trabajo en la consola Agent Builder Console convirtió un resumen de una página en un sitio web publicado en 70,5 segundos por 0,35 dólares estadounidenses. [ABC: las máquinas simples de la inteligencia](/paper/abc5m) (libro blanco 32) describe la consola.",
+      "bid": "n50"
+    },
+    {
+      "type": "paragraph",
+      "text": "Así que es probable que se vuelva a algo como Pronghorn, que se diseñó de esta manera hace doce meses. Pronghorn aún no era lo suficientemente fácil de usar como para desarrollar de forma proactiva las pantallas y los flujos de trabajo, y todavía requería un arquitecto reflexivo o un usuario de negocio con conocimientos para hacer ese trabajo.",
+      "author_verbatim": true,
+      "bid": "n51"
+    },
+    {
+      "type": "paragraph",
+      "text": "El laboratorio de prototipos llenó un gran vacío, pero no cubrió todo el proceso. Queda más trabajo por hacer para llevar la idea de un cliente a través de una fase de ideación en la que los responsables de la toma de decisiones puedan evaluarla, casi como recibir la presentación de un proveedor o ver una demostración. El laboratorio de prototipos hace mucho de eso, y todavía no lo hace con el nivel de fluidez que permita a la mayoría de los clientes de negocio sentirse capacitados para hacerlo por sí mismos, o al equipo de relación con el cliente sentir que esto entra dentro de su mandato y de su conjunto de habilidades.",
+      "author_verbatim": true,
+      "bid": "n52"
+    },
+    {
+      "type": "paragraph",
+      "text": "El traspaso a la fábrica aún requiere que las personas establezcan los puntos de integración, abran los protocolos de red, compartan las claves de API y luego desplieguen en nuestra infraestructura mediante scripts automatizados. Eso requiere personas que trabajen en un rol designado desde el punto de vista de la seguridad y la garantía. Los clientes que no sienten que tienen las respuestas, y que buscan mayor apoyo de TI en la fase de codiseño, siguen siendo un área a mejorar.",
+      "author_verbatim": true,
+      "bid": "n53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los tickets muestran esa dificultad. En las primeras cuatro semanas, 25 de los 37 prototipos activos no recibieron ninguna solicitud de un evaluador, y algunos prototipos construidos a partir de solicitudes de los ministerios esperaron semanas por su primer ticket.",
+      "bid": "b75"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las verificaciones de calidad del laboratorio terminan en un modelo. Una auditoría independiente del laboratorio en octubre de 2026 constató que cada conjunto de pruebas y cada clave de respuestas fueron escritos por un agente de IA, que la revisión en el papel del responsable de negocio la hace una IA, y que ningún experto humano en la materia había puntuado una salida de IA. El flujo de tickets es el único contacto con el personal del ministerio.",
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un prototipo en el laboratorio es un sistema funcional en el que una persona puede iniciar sesión y utilizarlo. Un prototipo también es menos que un sistema de producción, en aspectos que cada pantalla indica.",
+      "bid": "b62"
+    },
+    {
+      "type": "table",
+      "title": "Un prototipo y un sistema de producción",
+      "columns": [
+        "",
+        "Prototipo en el laboratorio",
+        "Sistema de producción"
+      ],
+      "rows": [
+        [
+          "Datos",
+          "Sintéticos, con una excepción indicada",
+          "Registros reales, con sus evaluaciones de privacidad y seguridad"
+        ],
+        [
+          "Otros sistemas",
+          "Nombrados y sustituidos por suplentes que registran cada llamada",
+          "Conectados, probados y con soporte"
+        ],
+        [
+          "Inicio de sesión",
+          "El propio inicio de sesión del laboratorio, con roles de prueba entre los que puede cambiar quien realiza las pruebas",
+          "Los servicios de inicio de sesión del personal y de la ciudadanía del gobierno"
+        ],
+        [
+          "Revisión",
+          "Revisiones de IA, conjuntos de referencia y tickets de personas evaluadoras del ministerio",
+          "Aceptación por parte del ministerio, con revisión de seguridad y accesibilidad realizada por personas"
+        ],
+        [
+          "Preguntas abiertas",
+          "Enumeradas en el prototipo para que el ministerio las responda",
+          "Respondidas"
+        ]
+      ],
+      "caption": "La columna de producción enumera lo que un prototipo deja pendiente para una construcción de producción.",
+      "source": "Repositorio del laboratorio de prototipos e informes semanales, consultados el 30 de noviembre de 2026.",
+      "bid": "b63"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 34.10",
+      "title": "Cada sistema identificado y simulado",
+      "caption": "Un fotograma de la película de Agency 2026 sobre el laboratorio. El prototipo de ejemplo, una lista de espera inventada para un camping, se sitúa entre cuatro sistemas a los que se conectaría una construcción real. Cada sistema está marcado como Simulado.",
+      "image": {
+        "src": "public/images/pl4bx/es/fig-29-9.jpg",
+        "alt": "Un fotograma de película encabezado Cada sistema identificado y simulado. En el centro, una pequeña ventana titulada Lista de espera del camping muestra tres sitios con su estado. A su alrededor hay cuatro tarjetas: ServiceNow, finanzas 1GX, cuenta alberta.ca e inicio de sesión Entra ID, cada una con la palabra Simulado.",
+        "image_prompt": "A frame from the Agency 2026 showcase film about the Prototype Lab. Not a generated image. The screens in the film are re-drawn, and the request shown is invented.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ningún prototipo ha pasado a uso en producción, y ningún ministerio ha aceptado formalmente un prototipo como terminado. Cada prototipo cuenta con un paquete de traspaso para el equipo de la fábrica de IA, con los tickets abiertos y una lista de lo que queda fuera.",
+      "bid": "b65"
+    },
+    {
+      "type": "section_heading",
+      "n": "11",
+      "title": "El laboratorio hoy",
+      "bid": "n54"
+    },
+    {
+      "type": "paragraph",
+      "text": "El laboratorio de prototipos lleva 2 meses funcionando de forma autónoma. Hasta ahora se han construido 42 prototipos, varios están preparados para la fábrica, cada uno cuenta con vídeos y flujos de trabajo grabados, y se han cerrado más de 500 mejoras y tickets.",
+      "author_verbatim": true,
+      "bid": "n55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Como cualquier coche que sale de la fábrica, hay que ajustarlo. Estamos en plena fase de ajuste, con comentarios de los clientes sobre la experiencia.",
+      "author_verbatim": true,
+      "bid": "n57"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los prototipos atienden a 19 ministerios, y dos de ellos se han reconstruido como una segunda versión a petición de un ministerio.",
+      "bid": "b80"
+    },
+    {
+      "type": "table",
+      "title": "El laboratorio de prototipos en cifras",
+      "columns": [
+        "Medir",
+        "Figura"
+      ],
+      "rows": [
+        [
+          "Prototipos registrados",
+          "43 para 19 ministerios, a partir de una cartera de 61 solicitudes"
+        ],
+        [
+          "Solicitudes de los evaluadores, del 4 de octubre al 21 de noviembre de 2026",
+          "769 recibidas, 540 correcciones en producción, 46 abiertas al cierre"
+        ],
+        [
+          "Solicitudes cerradas al final del día siguiente",
+          "87 % de las 742 solicitudes cerradas con fechas"
+        ],
+        [
+          "Tiempo desde la recepción hasta un prototipo funcional, y hasta estar disponible para los probadores",
+          "Medianas de 11,4 horas y 66 horas, en diez construcciones"
+        ],
+        [
+          "Cambios en el código del laboratorio, del 25 de septiembre al 30 de noviembre de 2026",
+          "9 460 commits y 107 versiones publicadas"
+        ],
+        [
+          "Películas",
+          "88 películas, unas diez horas"
+        ]
+      ],
+      "caption": "Las cifras de tickets llegan hasta el 21 de noviembre de 2026, fecha del último informe semanal. Las cifras de código, películas y cuadro de mando llegan hasta el 24 de noviembre de 2026.",
+      "source": "Repositorio del laboratorio de prototipos e informes semanales, consultados el 30 de noviembre de 2026.",
+      "bid": "b81"
+    },
+    {
+      "type": "section_heading",
+      "n": "12",
+      "title": "Próximos pasos",
+      "bid": "n58"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lanzaremos un segundo laboratorio de prototipos, que será objeto de un libro blanco futuro.",
+      "author_verbatim": true,
+      "bid": "n59"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vamos a avanzar en la implementación de agentes interactivos mucho más potentes. Vamos a ampliar de nuevo las capacidades de prototipado de Pronghorn, de modo que podamos ofrecer a las personas imágenes en tiempo real de su aplicación y hacer cambios en tiempo real. Cerrar un ticket en un día o en unas horas sigue siendo un avance extraordinario, y la inmediatez de contar con un diseñador virtual disponible para transformar sus ideas es insustituible, incluso en un plazo de un día.",
+      "author_verbatim": true,
+      "bid": "n60"
+    },
+    {
+      "type": "paragraph",
+      "text": "Todavía necesitamos algunas mejoras de rendimiento, y ahora sabemos que son muy replicables: los prototipos y los flujos de trabajo interactivos pueden simularse en segundos, o de segundos a minutos. Podemos reincorporar, en alguna medida, al diseñador de servicios, al analista de negocio y al equipo de participación para guiar un proceso ameno e interactivo a lo largo del ciclo de diseño, de modo que el resultado final sea un producto de alta calidad con el que el cliente esté satisfecho y que el cliente no sienta que debe resolver por sí mismo.",
+      "author_verbatim": true,
+      "bid": "n61"
+    },
+    {
+      "type": "paragraph",
+      "text": "[El juego de la inteligencia de Conway](/paper/cnw4y) (libro blanco 31) describe el laboratorio de prototipos como una especie dentro de una arquitectura mayor, en la que cada prototipo se nutre de los anteriores.",
+      "bid": "n62"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cualquier persona que busque implantar una fábrica agéntica probablemente necesite resolver la transposición, o traducción, de la idea y la necesidad en arquitectura funcional, diseño y producto final antes de que se construya la aplicación.",
+      "author_verbatim": true,
+      "bid": "n63"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los propios registros del laboratorio dejan pendientes las mediciones que necesitamos a continuación: el primer prototipo entregado a la fábrica de IA y construido para producción, el costo del funcionamiento sin supervisión y la puntuación de los resultados de la IA por parte de personas expertas en la materia.",
+      "bid": "b85"
+    },
+    {
+      "type": "table",
+      "title": "Libros blancos relacionados",
+      "columns": [
+        "Libro blanco",
+        "Por qué está relacionado"
+      ],
+      "rows": [
+        [
+          "[Los cuatro enfoques para la modernización con IA](/paper/zgym1) (libro blanco 5)",
+          "El garaje de IA, la fábrica de IA y la racionalización"
+        ],
+        [
+          "[La fábrica de IA: diseño e ideación (Pronghorn)](/paper/qthji) (libro blanco 8)",
+          "El modelo de arcilla y Pronghorn"
+        ],
+        [
+          "[La fábrica de IA: orquestación y observación (Nexus)](/paper/uwpxr) (libro blanco 9)",
+          "El entorno de pruebas (sandbox) donde se construyó el laboratorio por primera vez"
+        ],
+        [
+          "[El ascenso de colina y la automejora recursiva](/paper/spd47) (libro blanco 25)",
+          "Cómo se cierran los errores en una compilación"
+        ],
+        [
+          "[ABC: las máquinas simples de la inteligencia](/paper/abc5m) (libro blanco 32)",
+          "Un prototipo de aplicación en unos 70 segundos"
+        ],
+        [
+          "[El juego de la inteligencia de Conway](/paper/cnw4y) (libro blanco 31)",
+          "El laboratorio de prototipos como una especie dentro de una arquitectura mayor"
+        ],
+        [
+          "[Las aplicaciones autorreparables y el futuro del mantenimiento](/paper/sh3al) (libro blanco 33)",
+          "El modelo de aplicación autosostenible"
+        ],
+        [
+          "[Atlas y el destino digital](/paper/at1as) (libro blanco 38)",
+          "En qué se convirtió el primer agente del laboratorio"
+        ]
+      ],
+      "caption": "Ningún libro blanco aborda la herramienta de recepción Athabasca. Un libro blanco futuro tratará el segundo laboratorio de prototipos.",
+      "bid": "n65"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "prototyping",
+        "ai-factory",
+        "self-healing",
+        "ai-assurance",
+        "agent-operations",
+        "business-cases"
+      ],
+      "bid": "b88"
+    },
+    {
+      "type": "related",
+      "bid": "b89"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "zgym1",
+    "qthji",
+    "uwpxr",
+    "spd47",
+    "abc5m",
+    "cnw4y",
+    "sh3al",
+    "at1as"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "34",
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "921319826",
+  "audio": {
+    "src": "public/audio/es/pl4bx.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/es/pl4bx-seg/title.mp3",
+        "dur": 3,
+        "hash": "ed7ce8104edd",
+        "chars": 44
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/es/pl4bx-seg/subtitle.mp3",
+        "dur": 16,
+        "hash": "f4e4ade71ec6",
+        "chars": 239
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/es/pl4bx-seg/abstract.mp3",
+        "dur": 34,
+        "hash": "57d311aec2e7",
+        "chars": 516
+      },
+      {
+        "seg": "n1",
+        "src": "public/audio/es/pl4bx-seg/n1.mp3",
+        "dur": 2,
+        "hash": "ac08388dba73",
+        "chars": 18
+      },
+      {
+        "seg": "n2",
+        "src": "public/audio/es/pl4bx-seg/n2.mp3",
+        "dur": 35,
+        "hash": "f78541699bdf",
+        "chars": 551
+      },
+      {
+        "seg": "n3",
+        "src": "public/audio/es/pl4bx-seg/n3.mp3",
+        "dur": 16,
+        "hash": "455fc4433c07",
+        "chars": 266
+      },
+      {
+        "seg": "n4",
+        "src": "public/audio/es/pl4bx-seg/n4.mp3",
+        "dur": 27,
+        "hash": "88bc62c93dbd",
+        "chars": 442
+      },
+      {
+        "seg": "n5",
+        "src": "public/audio/es/pl4bx-seg/n5.mp3",
+        "dur": 11,
+        "hash": "0230234510ce",
+        "chars": 150
+      },
+      {
+        "seg": "n6",
+        "src": "public/audio/es/pl4bx-seg/n6.mp3",
+        "dur": 21,
+        "hash": "8ed1f7605d96",
+        "chars": 334
+      },
+      {
+        "seg": "n7",
+        "src": "public/audio/es/pl4bx-seg/n7.mp3",
+        "dur": 17,
+        "hash": "869670dde1f5",
+        "chars": 291
+      },
+      {
+        "seg": "n8",
+        "src": "public/audio/es/pl4bx-seg/n8.mp3",
+        "dur": 2,
+        "hash": "143c05957273",
+        "chars": 23
+      },
+      {
+        "seg": "n9",
+        "src": "public/audio/es/pl4bx-seg/n9.mp3",
+        "dur": 29,
+        "hash": "19c3a9c83348",
+        "chars": 448
+      },
+      {
+        "seg": "n10",
+        "src": "public/audio/es/pl4bx-seg/n10.mp3",
+        "dur": 19,
+        "hash": "7d3f0a032d35",
+        "chars": 287
+      },
+      {
+        "seg": "n11",
+        "src": "public/audio/es/pl4bx-seg/n11.mp3",
+        "dur": 18,
+        "hash": "cd2b9ad5b997",
+        "chars": 288
+      },
+      {
+        "seg": "n12",
+        "src": "public/audio/es/pl4bx-seg/n12.mp3",
+        "dur": 41,
+        "hash": "77b50f5d8190",
+        "chars": 609
+      },
+      {
+        "seg": "n13",
+        "src": "public/audio/es/pl4bx-seg/n13.mp3",
+        "dur": 27,
+        "hash": "27ac81b8381d",
+        "chars": 403
+      },
+      {
+        "seg": "n14",
+        "src": "public/audio/es/pl4bx-seg/n14.mp3",
+        "dur": 27,
+        "hash": "fff6402a6495",
+        "chars": 430
+      },
+      {
+        "seg": "n15",
+        "src": "public/audio/es/pl4bx-seg/n15.mp3",
+        "dur": 15,
+        "hash": "6a923d5ac97c",
+        "chars": 220
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/es/pl4bx-seg/b10.mp3",
+        "dur": 26,
+        "hash": "1ae87a26e0e1",
+        "chars": 388
+      },
+      {
+        "seg": "n16",
+        "src": "public/audio/es/pl4bx-seg/n16.mp3",
+        "dur": 18,
+        "hash": "5f776643ff92",
+        "chars": 294
+      },
+      {
+        "seg": "n17",
+        "src": "public/audio/es/pl4bx-seg/n17.mp3",
+        "dur": 33,
+        "hash": "a239330c1958",
+        "chars": 539
+      },
+      {
+        "seg": "n18",
+        "src": "public/audio/es/pl4bx-seg/n18.mp3",
+        "dur": 24,
+        "hash": "d792114eac44",
+        "chars": 395
+      },
+      {
+        "seg": "n20",
+        "src": "public/audio/es/pl4bx-seg/n20.mp3",
+        "dur": 8,
+        "hash": "26b59992c5c6",
+        "chars": 111
+      },
+      {
+        "seg": "n21",
+        "src": "public/audio/es/pl4bx-seg/n21.mp3",
+        "dur": 8,
+        "hash": "0fd1e4d82b95",
+        "chars": 123
+      },
+      {
+        "seg": "n22",
+        "src": "public/audio/es/pl4bx-seg/n22.mp3",
+        "dur": 27,
+        "hash": "651447fbd3c4",
+        "chars": 441
+      },
+      {
+        "seg": "n23",
+        "src": "public/audio/es/pl4bx-seg/n23.mp3",
+        "dur": 28,
+        "hash": "6fc820009b62",
+        "chars": 483
+      },
+      {
+        "seg": "n24",
+        "src": "public/audio/es/pl4bx-seg/n24.mp3",
+        "dur": 2,
+        "hash": "38eb80c17eb0",
+        "chars": 29
+      },
+      {
+        "seg": "n25",
+        "src": "public/audio/es/pl4bx-seg/n25.mp3",
+        "dur": 21,
+        "hash": "dc675541b27f",
+        "chars": 346
+      },
+      {
+        "seg": "n26",
+        "src": "public/audio/es/pl4bx-seg/n26.mp3",
+        "dur": 28,
+        "hash": "3900ffa37425",
+        "chars": 470
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/es/pl4bx-seg/b14.mp3",
+        "dur": 33,
+        "hash": "1fc1cf1d866b",
+        "chars": 535
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/es/pl4bx-seg/b19.mp3",
+        "dur": 27,
+        "hash": "88a2211d4bf6",
+        "chars": 428
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/es/pl4bx-seg/b21.mp3",
+        "dur": 19,
+        "hash": "c92f5ae2d54f",
+        "chars": 299
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/es/pl4bx-seg/b24.mp3",
+        "dur": 26,
+        "hash": "3d4b2059d0bc",
+        "chars": 423
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/es/pl4bx-seg/b26.mp3",
+        "dur": 22,
+        "hash": "45ae12fdd5a9",
+        "chars": 322
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/es/pl4bx-seg/b28.mp3",
+        "dur": 16,
+        "hash": "2704841f1a3c",
+        "chars": 256
+      },
+      {
+        "seg": "n27",
+        "src": "public/audio/es/pl4bx-seg/n27.mp3",
+        "dur": 26,
+        "hash": "782d906d104d",
+        "chars": 426
+      },
+      {
+        "seg": "n28",
+        "src": "public/audio/es/pl4bx-seg/n28.mp3",
+        "dur": 2,
+        "hash": "09f9cb5825e0",
+        "chars": 20
+      },
+      {
+        "seg": "n29",
+        "src": "public/audio/es/pl4bx-seg/n29.mp3",
+        "dur": 37,
+        "hash": "b942ddfd4251",
+        "chars": 620
+      },
+      {
+        "seg": "n30",
+        "src": "public/audio/es/pl4bx-seg/n30.mp3",
+        "dur": 36,
+        "hash": "33d428255606",
+        "chars": 562
+      },
+      {
+        "seg": "n31",
+        "src": "public/audio/es/pl4bx-seg/n31.mp3",
+        "dur": 15,
+        "hash": "e9b5b103d055",
+        "chars": 260
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/es/pl4bx-seg/b34.mp3",
+        "dur": 46,
+        "hash": "7764108344d1",
+        "chars": 750
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/es/pl4bx-seg/b31.mp3",
+        "dur": 20,
+        "hash": "2b6fc13c706f",
+        "chars": 292
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/es/pl4bx-seg/b36.mp3",
+        "dur": 27,
+        "hash": "1098224fc71a",
+        "chars": 416
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/es/pl4bx-seg/b37.mp3",
+        "dur": 25,
+        "hash": "e81820cf7cce",
+        "chars": 315
+      },
+      {
+        "seg": "n33",
+        "src": "public/audio/es/pl4bx-seg/n33.mp3",
+        "dur": 1,
+        "hash": "b211e40e17e4",
+        "chars": 11
+      },
+      {
+        "seg": "n34",
+        "src": "public/audio/es/pl4bx-seg/n34.mp3",
+        "dur": 46,
+        "hash": "04b1cea07fa0",
+        "chars": 749
+      },
+      {
+        "seg": "n36",
+        "src": "public/audio/es/pl4bx-seg/n36.mp3",
+        "dur": 1,
+        "hash": "c7d19054af03",
+        "chars": 14
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/es/pl4bx-seg/b44.mp3",
+        "dur": 10,
+        "hash": "48d03d8d186c",
+        "chars": 163
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/es/pl4bx-seg/b45.mp3",
+        "dur": 25,
+        "hash": "bc06c62d316c",
+        "chars": 369
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/es/pl4bx-seg/b46.mp3",
+        "dur": 32,
+        "hash": "1fd6be3db4d2",
+        "chars": 480
+      },
+      {
+        "seg": "n37",
+        "src": "public/audio/es/pl4bx-seg/n37.mp3",
+        "dur": 2,
+        "hash": "d995eb71732b",
+        "chars": 15
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/es/pl4bx-seg/b50.mp3",
+        "dur": 32,
+        "hash": "0b5b8b235905",
+        "chars": 488
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/es/pl4bx-seg/b52.mp3",
+        "dur": 35,
+        "hash": "c3376da86ceb",
+        "chars": 536
+      },
+      {
+        "seg": "n38",
+        "src": "public/audio/es/pl4bx-seg/n38.mp3",
+        "dur": 1,
+        "hash": "a52930cece15",
+        "chars": 10
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/es/pl4bx-seg/b56.mp3",
+        "dur": 25,
+        "hash": "4f93159ace6e",
+        "chars": 375
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/es/pl4bx-seg/b57.mp3",
+        "dur": 22,
+        "hash": "f0533be01f7d",
+        "chars": 357
+      },
+      {
+        "seg": "n39",
+        "src": "public/audio/es/pl4bx-seg/n39.mp3",
+        "dur": 6,
+        "hash": "51d835fe1109",
+        "chars": 75
+      },
+      {
+        "seg": "n40",
+        "src": "public/audio/es/pl4bx-seg/n40.mp3",
+        "dur": 1,
+        "hash": "62ecf9524d8b",
+        "chars": 10
+      },
+      {
+        "seg": "n41",
+        "src": "public/audio/es/pl4bx-seg/n41.mp3",
+        "dur": 23,
+        "hash": "2b76f7f9b28e",
+        "chars": 349
+      },
+      {
+        "seg": "n42",
+        "src": "public/audio/es/pl4bx-seg/n42.mp3",
+        "dur": 17,
+        "hash": "3f910e66aac4",
+        "chars": 297
+      },
+      {
+        "seg": "n43",
+        "src": "public/audio/es/pl4bx-seg/n43.mp3",
+        "dur": 39,
+        "hash": "b6a3dccaf105",
+        "chars": 627
+      },
+      {
+        "seg": "n44",
+        "src": "public/audio/es/pl4bx-seg/n44.mp3",
+        "dur": 21,
+        "hash": "8d5168191ee4",
+        "chars": 337
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/es/pl4bx-seg/b68.mp3",
+        "dur": 33,
+        "hash": "35b7ea8d4249",
+        "chars": 524
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/es/pl4bx-seg/b69.mp3",
+        "dur": 9,
+        "hash": "aa1bb078a56f",
+        "chars": 142
+      },
+      {
+        "seg": "n46",
+        "src": "public/audio/es/pl4bx-seg/n46.mp3",
+        "dur": 1,
+        "hash": "cd219f64688d",
+        "chars": 9
+      },
+      {
+        "seg": "n47",
+        "src": "public/audio/es/pl4bx-seg/n47.mp3",
+        "dur": 16,
+        "hash": "9ac8f5e8efdc",
+        "chars": 234
+      },
+      {
+        "seg": "n48",
+        "src": "public/audio/es/pl4bx-seg/n48.mp3",
+        "dur": 42,
+        "hash": "f17cf0a3b3f9",
+        "chars": 701
+      },
+      {
+        "seg": "n49",
+        "src": "public/audio/es/pl4bx-seg/n49.mp3",
+        "dur": 40,
+        "hash": "7a2910819cf6",
+        "chars": 669
+      },
+      {
+        "seg": "n50",
+        "src": "public/audio/es/pl4bx-seg/n50.mp3",
+        "dur": 21,
+        "hash": "36de04c15187",
+        "chars": 298
+      },
+      {
+        "seg": "n51",
+        "src": "public/audio/es/pl4bx-seg/n51.mp3",
+        "dur": 21,
+        "hash": "ab69fc402498",
+        "chars": 345
+      },
+      {
+        "seg": "n52",
+        "src": "public/audio/es/pl4bx-seg/n52.mp3",
+        "dur": 37,
+        "hash": "a7a10d5c4a8e",
+        "chars": 629
+      },
+      {
+        "seg": "n53",
+        "src": "public/audio/es/pl4bx-seg/n53.mp3",
+        "dur": 29,
+        "hash": "a4b34c8bc105",
+        "chars": 482
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/es/pl4bx-seg/b75.mp3",
+        "dur": 18,
+        "hash": "a8dcdb59048e",
+        "chars": 265
+      },
+      {
+        "seg": "b76",
+        "src": "public/audio/es/pl4bx-seg/b76.mp3",
+        "dur": 30,
+        "hash": "37bdea281c85",
+        "chars": 452
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/es/pl4bx-seg/b62.mp3",
+        "dur": 13,
+        "hash": "d3421b6a85fa",
+        "chars": 209
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/es/pl4bx-seg/b65.mp3",
+        "dur": 16,
+        "hash": "b93afaa29225",
+        "chars": 265
+      },
+      {
+        "seg": "n54",
+        "src": "public/audio/es/pl4bx-seg/n54.mp3",
+        "dur": 2,
+        "hash": "a5870de646d6",
+        "chars": 19
+      },
+      {
+        "seg": "n55",
+        "src": "public/audio/es/pl4bx-seg/n55.mp3",
+        "dur": 18,
+        "hash": "57b322370931",
+        "chars": 263
+      },
+      {
+        "seg": "n57",
+        "src": "public/audio/es/pl4bx-seg/n57.mp3",
+        "dur": 9,
+        "hash": "dc7b6e73c2fd",
+        "chars": 150
+      },
+      {
+        "seg": "b80",
+        "src": "public/audio/es/pl4bx-seg/b80.mp3",
+        "dur": 9,
+        "hash": "2b36845969f8",
+        "chars": 130
+      },
+      {
+        "seg": "n58",
+        "src": "public/audio/es/pl4bx-seg/n58.mp3",
+        "dur": 1,
+        "hash": "69ea9d4c9064",
+        "chars": 15
+      },
+      {
+        "seg": "n59",
+        "src": "public/audio/es/pl4bx-seg/n59.mp3",
+        "dur": 5,
+        "hash": "7bb4fb3d97a1",
+        "chars": 91
+      },
+      {
+        "seg": "n60",
+        "src": "public/audio/es/pl4bx-seg/n60.mp3",
+        "dur": 29,
+        "hash": "1c82304d26df",
+        "chars": 486
+      },
+      {
+        "seg": "n61",
+        "src": "public/audio/es/pl4bx-seg/n61.mp3",
+        "dur": 33,
+        "hash": "39beaa959e7b",
+        "chars": 552
+      },
+      {
+        "seg": "n62",
+        "src": "public/audio/es/pl4bx-seg/n62.mp3",
+        "dur": 13,
+        "hash": "56aa39fce7d6",
+        "chars": 213
+      },
+      {
+        "seg": "n63",
+        "src": "public/audio/es/pl4bx-seg/n63.mp3",
+        "dur": 15,
+        "hash": "ea3773891c84",
+        "chars": 241
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/es/pl4bx-seg/b85.mp3",
+        "dur": 19,
+        "hash": "aa300da5d2fa",
+        "chars": 313
+      }
+    ],
+    "duration_sec": 1775
+  },
+  "reading_min": 30
+}

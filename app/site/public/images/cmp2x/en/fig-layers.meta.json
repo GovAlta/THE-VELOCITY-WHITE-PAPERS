@@ -1,0 +1,102 @@
+{
+  "paper_id": "cmp2x",
+  "locale": "en",
+  "slot": "fig-layers",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/cmp2x/en/fig-layers.jpg",
+    "height": 760,
+    "nodes": [
+      {
+        "id": "h",
+        "x": 500,
+        "y": 30,
+        "w": 600,
+        "h": 95,
+        "title": "The returning human",
+        "lines": [
+          "reads a morning brief of about 800 words"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "d",
+        "x": 425,
+        "y": 175,
+        "w": 750,
+        "h": 95,
+        "title": "The day summary",
+        "lines": [
+          "634 words, written once a day"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "c",
+        "x": 325,
+        "y": 320,
+        "w": 950,
+        "h": 95,
+        "title": "The chronicle",
+        "lines": [
+          "a recorder agent writes one phase every 30 to 60 minutes: 292 kilobytes"
+        ]
+      },
+      {
+        "id": "db",
+        "x": 200,
+        "y": 465,
+        "w": 1200,
+        "h": 95,
+        "title": "A database copy of every session",
+        "lines": [
+          "word for word, kept by a script"
+        ]
+      },
+      {
+        "id": "r",
+        "x": 60,
+        "y": 610,
+        "w": 1480,
+        "h": 95,
+        "title": "Every chattery thought",
+        "lines": [
+          "the raw session logs of the agents for one day: 630 megabytes, 7,887 messages"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "r",
+        "to": "db",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "db",
+        "to": "c",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "c",
+        "to": "d",
+        "fromSide": "t",
+        "toSide": "b",
+        "label": "2,157 to 1",
+        "labelDx": 110,
+        "labelDy": -60
+      },
+      {
+        "from": "d",
+        "to": "h",
+        "fromSide": "t",
+        "toSide": "b"
+      }
+    ]
+  },
+  "generated_at": "2026-12-01T00:33:34.058Z",
+  "bytes_jpg": 71101,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

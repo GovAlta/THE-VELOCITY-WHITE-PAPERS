@@ -1,0 +1,988 @@
+{
+  "id": "gr4ge",
+  "num": "28",
+  "sequence": "28 de 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "El garaje de IA 2.0",
+  "subtitle": "La IA puede encontrar y corregir vulnerabilidades en todo nuestro parque de código. La ingeniería más difícil es el sistema de entrega que lleva cada parche a producción de forma segura.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "status": "Published",
+  "tags": [
+    "ai-garage",
+    "remediation",
+    "vulnerabilities",
+    "delivery",
+    "assurance"
+  ],
+  "repo": null,
+  "abstract": "El Gobierno de Alberta utiliza la IA para corregir vulnerabilidades en los sistemas cuyo código nos pertenece, y está construyendo los sistemas de entrega que llevan cada parche a producción de forma segura. El garaje de IA, presentado en el volumen uno en el libro blanco sobre los cuatro enfoques para la modernización, ha pasado de entender qué está mal a corregirlo a escala.",
+  "hero_image": {
+    "src": "public/images/gr4ge/es/hero.jpg",
+    "alt": "Un gran taller mecánico de noche visto desde su puerta abierta. Un sedán antiguo está elevado sobre un elevador hidráulico, iluminado desde abajo por lámparas de trabajo, mientras dos mecánicos trabajan debajo y un tercero lee un portapapeles junto a una caja de herramientas. Un gato y caballetes descansan en el suelo, y filas de vehículos esperan detrás.",
+    "image_prompt": "An editorial cover illustration of a large workshop garage at night seen from the open doorway. Rows of vehicles stretch into the distance, and one old sedan in the foreground is raised on a hydraulic hoist with its underside lit by work lamps. Two mechanics in coveralls work beneath it while a third reads a clipboard beside a rolling tool chest; a jack and stands rest on the floor. Prairie night sky and distant mountains through the high windows. Muted Alberta cream palette, deep navy line work, rust accents on the hoist and the work lamps, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "gr4ge-tldr",
+    "title": "El garaje de IA 2.0",
+    "locale": "es",
+    "owner_id": "gr4ge",
+    "slides": [
+      {
+        "id": "01",
+        "title": "El garaje de IA 2.0",
+        "visual": "image",
+        "caption": "Libro blanco 28 · El garaje de IA 2.0",
+        "subcaption": "Escribir un parche es una cosa; aplicarlo es más difícil.",
+        "image": {
+          "src": "public/images/gr4ge/es/hero.jpg",
+          "alt": "Un gran taller mecánico de noche visto desde su puerta abierta. Un sedán antiguo está elevado sobre un elevador hidráulico, iluminado desde abajo por lámparas de trabajo, mientras dos mecánicos trabajan debajo y un tercero lee un portapapeles junto a una caja de herramientas. Un gato y caballetes descansan en el suelo, y filas de vehículos esperan detrás.",
+          "image_prompt": "An editorial cover illustration of a large workshop garage at night seen from the open doorway. Rows of vehicles stretch into the distance, and one old sedan in the foreground is raised on a hydraulic hoist with its underside lit by work lamps. Two mechanics in coveralls work beneath it while a third reads a clipboard beside a rolling tool chest; a jack and stands rest on the floor. Prairie night sky and distant mountains through the high windows. Muted Alberta cream palette, deep navy line work, rust accents on the hoist and the work lamps, archival print quality. Wide cover aspect. No text, no lettering, no logos. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+          "style_kind": "cover"
+        },
+        "text": "El garaje de IA 2.0. El garaje de IA ha pasado de entender qué está mal a corregirlo a escala.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Todo el patrimonio",
+        "visual": "stat",
+        "caption": "Una ejecución en agosto de 2026",
+        "visual_config": {
+          "stat_value": "55,275",
+          "stat_label": "hallazgos cerrados en 3750 repositorios en 42,9 horas, por 125 621 dólares"
+        },
+        "text": "En una sola ejecución en agosto, el garaje de IA procesó 3750 repositorios a través de su cadena y cerró 55 275 hallazgos. Los hallazgos críticos bajaron de 13 191 a 251."
+      },
+      {
+        "id": "03",
+        "title": "Evidencia para cada corrección",
+        "visual": "stat",
+        "caption": "No confiamos en la IA de forma implícita",
+        "visual_config": {
+          "stat_value": "87.5 %",
+          "stat_label": "de las correcciones de esa ejecución se comprobaron mediante una verificación automática"
+        },
+        "text": "No confiamos en la IA de forma implícita. Necesitamos evidencia de que el remedio no sea peor que el mal. Cuando todas las verificaciones pasan, no hemos encontrado fallos posteriores.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Sistemas de entrega",
+        "visual": "stat",
+        "caption": "El enfoque para 2027",
+        "visual_config": {
+          "stat_value": "27 %",
+          "stat_label": "de los repositorios contaba con una canalización de CI capaz de validar un parche por sí sola"
+        },
+        "text": "Escribir un parche resultó ser más fácil que aplicarlo. Los sistemas de entrega son nuestro principal foco de ingeniería para 2027, y las aplicaciones autorreparables son la arquitectura cumbre hacia la que se dirige esto a continuación.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Resumen ejecutivo"
+    },
+    {
+      "n": "02",
+      "title": "El coche y el elevador"
+    },
+    {
+      "n": "03",
+      "title": "De la comprensión a la entrega"
+    },
+    {
+      "n": "04",
+      "title": "Evidencia para cada corrección"
+    },
+    {
+      "n": "05",
+      "title": "Lecciones"
+    },
+    {
+      "n": "06",
+      "title": "Desafíos"
+    },
+    {
+      "n": "07",
+      "title": "El garaje hoy"
+    },
+    {
+      "n": "08",
+      "title": "Próximos pasos"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Resumen ejecutivo",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "Desde antes de la publicación del volumen uno, hemos trabajado sin descanso para remediar las vulnerabilidades de nuestros sistemas. La primera versión del garaje de IA, Git Insights Hub, nos aportó una comprensión técnica de lo que estaba mal. De mayo a agosto, aplicamos la IA a gran escala: una oleada automatizada tomó unas 43 horas, costó cerca de 125 000 dólares y parchó decenas de miles de vulnerabilidades. En octubre contábamos con un equipo dedicado del garaje de IA, y ya hemos completado los parches de dependencias en aproximadamente 3700 de nuestros 4000 repositorios."
+    },
+    {
+      "type": "paragraph",
+      "text": "No confiamos en la IA de forma implícita, por lo que necesitamos evidencia de que el remedio no es peor que la enfermedad. La IA releyó nuestro código y añadió documentación, evaluaciones y canalizaciones de CI a casi todos los repositorios, y construimos un marco de aseguramiento y pruebas en torno a cada parche. Cuando todas las comprobaciones pasan, no hemos encontrado fallas posteriores.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Escribir un parche resultó ser más fácil que aplicarlo. Los métodos de entrega están anticuados y persiste una brecha residual en los sistemas heredados que aún dependen de compilaciones manuales y de personas para implementar la corrección. Los sistemas de entrega son nuestro foco principal de ingeniería para 2027, y las aplicaciones autorreparables son la arquitectura cumbre hacia la que se dirige esto.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "HALLAZGOS CRÍTICOS EN TODO EL PATRIMONIO TECNOLÓGICO",
+      "value": "de 13 191 a 251",
+      "body": "En una ejecución de 42,9 horas en agosto de 2026, el garaje de IA procesó 3750 repositorios a través de su canalización y resolvió el 98 % de los hallazgos críticos, con un costo de cómputo de 125 621 dólares.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "El coche y el elevador",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Los cuatro enfoques para la modernización con IA](/paper/zgym1) (libro blanco 5) expuso cuatro formas de modernizar un sistema gubernamental con IA. La primera es el garaje de IA, que repara y reemplaza los sistemas uno a uno. Este libro blanco continúa la historia del garaje de IA.",
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "Siguiendo con el tema de [Cyber 2.0](/paper/cyb2r) (libro blanco 27), todo se reduce a cómo la IA resulta útil para remediar nuestros sistemas. Desde antes de publicar el volumen uno de los libros blancos, hemos estado trabajando sin descanso para remediar tantas vulnerabilidades como sea posible en nuestros sistemas existentes, y nos hemos vuelto muy buenos haciéndolo.",
+      "author_verbatim": true,
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "El equipo ha automatizado numerosos parches que cierran principalmente vulnerabilidades de dependencias, y en menor medida vulnerabilidades de código, en los sistemas existentes cuyo código nos pertenece y del que somos responsables. Una dependencia es una biblioteca de la que depende una aplicación, y una vulnerabilidad de dependencia es una falla conocida en una de esas bibliotecas.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "Escribir un parche es una cosa; aplicarlo es, de hecho, más difícil. Aplicar un parche requiere tanta o más ingeniería cuando el sistema no tiene canalización de CI ni automatización integrada. Una canalización de CI es una ruta automatizada que compila y prueba cada cambio.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una cosa es saber que el coche está averiado y otra es saber cómo arreglarlo. Pero todo el asunto puede ser en vano si no se dispone de un gato o un elevador para levantar el coche y ponerse a trabajar en él.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ahora podemos detectar una pluralidad infinita de vulnerabilidades en cualquier sistema. Modelos como Mythos parecen incansables a la hora de encontrar estas vulnerabilidades. Lo mucho más difícil es orquestar la cultura de cambio necesaria para que la transformación pueda producirse en primer lugar.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "De la comprensión a la entrega",
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "La primera versión fue Git Insights Hub, que ofrecía una comprensión técnica de lo que estaba mal. [Git Insights](/paper/bbkac) (libro blanco 3) describe esa herramienta, que escanea todo el patrimonio de código e informa sobre el estado de cada repositorio. El garaje de IA lee los hallazgos que Git Insights Hub almacena y los repara. A lo largo del verano y hasta el otoño transformamos esa comprensión en un sistema de entrega capaz de remediar lo que encuentra.",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "De mayo a agosto fue la principal oportunidad para aplicar estos métodos a gran escala y cerrar esas vulnerabilidades.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "En agosto, una ola automatizada hizo pasar cada repositorio del patrimonio tecnológico por un proceso de compilación y corrección. La ejecución partió de una premisa deliberada: no confiar en ningún visto bueno anterior. Preparamos 3 750 repositorios, y el 99,9 % alcanzó un estado final.",
+      "bid": "b16"
+    },
+    {
+      "type": "table",
+      "title": "La ejecución sobre todo el patrimonio tecnológico",
+      "columns": [
+        "Medida",
+        "Cifra"
+      ],
+      "rows": [
+        [
+          "Repositorios preparados",
+          "3,750"
+        ],
+        [
+          "Hallazgos cerrados",
+          "32 479 vulnerabilidades distintas: 29 273 en dependencias y 3 206 en código"
+        ],
+        [
+          "Hallazgos críticos",
+          "13 191 antes de la ejecución y 251 después (un 98 % menos)"
+        ],
+        [
+          "Duración de la ejecución",
+          "42,9 horas, en 30 máquinas con hasta cerca de 300 repositorios en trabajo al mismo tiempo"
+        ],
+        [
+          "Costo de cómputo",
+          "125 621 dólares estadounidenses a precios de lista, unos 34 dólares por cada repositorio"
+        ],
+        [
+          "Correcciones comprobadas por una verificación automática",
+          "31 007 de 35 453 (87,5 %)"
+        ]
+      ],
+      "caption": "Cada cambio se retuvo para revisión y no se publicó nada durante la ejecución.",
+      "source": "Informe de la ejecución del garaje de IA sobre todo el patrimonio, 9 de agosto de 2026.",
+      "bid": "b17"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.1",
+      "title": "Antes y después de la ejecución",
+      "caption": "Las vulnerabilidades de dependencias en todo el patrimonio bajaron de 109 170 a 4 791, y los hallazgos críticos bajaron de 13 191 a 251.",
+      "image": {
+        "src": "public/images/gr4ge/es/fig-28-1.jpg",
+        "alt": "Cuatro barras horizontales dibujadas a escala: vulnerabilidades de dependencias antes, 109 170; después, 4 791, en color óxido; hallazgos críticos antes, 13 191; después, 251, una franja delgada.",
+        "image_prompt": "Drawn by code, not by an image model, so the bars are to scale. Script: scripts/draw-hours-bars.mjs. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cada repositorio siguió los mismos pasos. Un consejo de cinco planificadores Claude y cinco planificadores Gemini acordó un plan antes de cualquier cambio. Un conductor dirigió el bucle de corrección. Un modelo del otro proveedor revisó el código en busca de fallas que los escáneres de patrones no detectan, un escáner volvió a comprobar el código y una revisión final cerró la ejecución. Cada cambio se conservó como un parche y se retuvo.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Esas vulnerabilidades se cerraron antes de que se detectaran las brechas críticas, y ahí fue donde el trabajo cobró enorme relevancia.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "La tarea de ingeniería más grande fue comprender la correspondencia entre todos nuestros sistemas, nuestros ministerios, nuestros programas, nuestras bases de datos y nuestra infraestructura, y construir los métodos para aplicar las correcciones con rapidez, de modo que, una vez lista una corrección, tuviéramos un sistema de entrega.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Evidencia para cada corrección",
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si confiáramos en la IA, las correcciones estarían listas para usarse. No confiamos en la IA de forma implícita. Necesitamos evidencia, lo que significa que debemos evaluar qué ocurre con la corrección y demostrar que el remedio no es peor que la enfermedad.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ejecutamos esto como tradicionalmente lo ha hecho el área de TI: con muchas evaluaciones y muchas pruebas. La mayoría de nuestros sistemas no tenían evaluaciones suficientes, carecían de canalizaciones de integración continua (CI) y no contaban con la documentación requerida, de modo que esas tres cosas se añadieron de forma automática a casi todos los repositorios. Hicimos que la IA releyera cada línea de código que pudimos y elaborara la documentación y el mapeo: qué es cada sistema, dónde están sus dependencias, cuál es su stack tecnológico y qué remediación necesita.",
+      "author_verbatim": true,
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "Esa diligencia debida nos permitió primero establecer un marco de aseguramiento en torno a las correcciones y luego construir un ecosistema de pruebas.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "No confiamos en la IA, entonces, ¿en qué hemos confiado durante años, además de en nuestras pruebas? Hemos confiado en si el código compila, en si la aplicación abre, en si las pruebas pasan y en si todas las funciones críticas funcionan.",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.2",
+      "title": "Lo que debe superar una corrección",
+      "caption": "Las verificaciones en las que confiamos, en el orden en que una corrección debe superarlas.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "El código compila",
+            "desc": "La aplicación corregida compila y abre."
+          },
+          {
+            "title": "Las pruebas unitarias pasan",
+            "desc": "Cada regla del código sigue arrojando el resultado correcto."
+          },
+          {
+            "title": "Las pruebas de la canalización de IC pasan",
+            "desc": "La propia canalización automatizada del repositorio acepta el cambio."
+          },
+          {
+            "title": "Los arneses agénticos pasan",
+            "desc": "Los agentes que verifican los estándares, la calidad y la documentación no encuentran ninguna falla."
+          },
+          {
+            "title": "Los equipos rojo y azul pasan",
+            "desc": "El agente atacante no encuentra ninguna nueva vía de acceso y el agente defensor confirma los controles."
+          }
+        ]
+      },
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "A medida que tira del hilo de la vulnerabilidad, para llegar a una solución que tenga sentido tiene que recorrer todo el camino, lo que significa mapear estos sistemas y construir las pruebas y la infraestructura de pruebas.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ahora estamos construyendo pruebas de sistema integradas totalmente agénticas. Mantenemos un optimismo prudente sobre la capacidad de la IA para remediar estos sistemas. Lo que sí confiaremos es en que todas las pruebas pasen, que la aplicación funcione y que los datos y todo lo demás estén intactos, con la IA guiándonos a través de ese proceso.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "table",
+      "title": "Quién puede probar una corrección",
+      "columns": [
+        "",
+        "Repositorios con una canalización de IC",
+        "Repositorios sin ella"
+      ],
+      "rows": [
+        [
+          "Proporción del parque tecnológico en agosto de 2026",
+          "1001 repositorios, aproximadamente el 27 %",
+          "2728 repositorios, aproximadamente el 73 %"
+        ],
+        [
+          "Qué ocurre con un parche preparado",
+          "La propia canalización del repositorio valida el parche antes de la fusión",
+          "El parche se prepara, pero no puede validarse por sí mismo"
+        ],
+        [
+          "Lo que la ejecución añadió por el camino",
+          "Pruebas en 994 repositorios",
+          "Documentación redactada o mejorada en 2055 repositorios"
+        ]
+      ],
+      "caption": "La canalización de CI de un repositorio fue el factor individual más determinante para que un cambio estuviera listo para fusionarse.",
+      "source": "Informe de la ejecución sobre todo el patrimonio del garaje de IA, 9 de agosto de 2026.",
+      "bid": "b30"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Lecciones",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "Como en todas las cosas, llegar al prototipo fue la parte fácil, y construir el equipo a su alrededor resultó más difícil.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tuvimos que ir más despacio para avanzar más rápido. Podíamos aplicar el parche, pero el parche no valía nada si no se unía a la canalización.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "pullquote",
+      "text": "La reparación vale lo que vale su disposición a dejar que el mecánico la ejecute.",
+      "cite": "Libro blanco 28 · El garaje de IA 2.0",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los métodos de entrega están anticuados y, sin lugar a dudas, debemos centrarnos en los sistemas de entrega como nuestro foco principal de ingeniería en este ámbito en 2027.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Desafíos",
+      "bid": "b36"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hemos tenido un éxito enorme al aplicar modelos como Mythos y Opus. La mayor dificultad es la aplicación continua de recursos de ingeniería para construir toda la infraestructura que los rodea.",
+      "author_verbatim": true,
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "Todavía tenemos manuales de compilación (build books) y sistemas de entrega que no están automatizados, y necesitamos traerlos con nosotros a 2027. Un manual de compilación es un conjunto escrito de pasos que una persona sigue para compilar y publicar una aplicación a mano.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "Eso significa transformar radicalmente un statu quo « cómodo », cómodo en el sentido de familiar. La alternativa es lanzarse y adoptar un enfoque maximalista: existe aquí una oportunidad de automatización de extremo a extremo, y es una oportunidad generacional para dejar atrás, de una vez por todas, una deuda técnica importante, y para pasar de sistemas sostenidos por personas a sistemas parcheados automáticamente.",
+      "author_verbatim": true,
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "Este problema de ingeniería es novedoso. Nos exige trasladar nuestro conocimiento humano tácito y nuestros procesos no documentados o documentados de forma insuficiente, y aprender el lenguaje de la automatización, para que la IA pueda tomar las riendas y nunca más tengamos un sistema cuya modernización dependa de meses de trabajo humano.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Persiste una brecha residual en nuestros sistemas heredados para las personas que hacen la implementación. El gran desafío es la gestión del cambio humano en la capa de negocio, con nuestros socios proveedores y con nuestro propio personal, y el esfuerzo de ingeniería en torno a la capa de aseguramiento. Ese esfuerzo tiene que lograr que nuestra confianza en la solución sea más sólida que nuestra disposición a seguir sin parchear frente a un incidente de ciberseguridad de 10 sobre 10.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "El garaje hoy",
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para octubre nos habíamos reorganizado para crear un equipo dedicado del garaje de IA y para dotarlo de las herramientas y el apoyo que necesita. El trabajo se dirige ahora en producción a través de Digital Delivery and Design.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ya hemos completado los parches de vulnerabilidades de dependencias en aproximadamente 3700 de los 4000 repositorios de nuestro entorno empresarial principal en GitHub Enterprise.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para el código propio, hemos aceptado parchearlo automáticamente, y el proceso ha sido « bastante fluido ». En aproximadamente un tercio de los casos, donde existe una cadena de CI, cuando los parches se superan, las pruebas unitarias se superan, las pruebas de la cadena de CI se superan, nuestros arneses agénticos se superan y los equipos rojo y azul se superan, no hemos encontrado situaciones que resulten en una falla posterior.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Equilibramos la urgencia del momento con la capacidad de parchearlo todo en una sola noche.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Compartimos la metodología del garaje de IA fuera de Alberta. No hemos compartido el código fuente en sí.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Próximos pasos",
+      "bid": "b48"
+    },
+    {
+      "type": "paragraph",
+      "text": "Usted va conduciendo por la carretera y se enciende la luz del aceite en el coche. Eso suele significar que quizá tiene minutos, o tal vez horas, pero rara vez días. O el termómetro empieza a dispararse, y literalmente tiene minutos antes de que el motor se sobrecaliente y reviente el radiador. Tiene que detenerse y atenderlo.",
+      "author_verbatim": true,
+      "bid": "b49"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.3",
+      "title": "La luz de advertencia",
+      "caption": "Una luz de advertencia deja minutos u horas para actuar. Queremos la misma inmediatez en nuestras aplicaciones.",
+      "image": {
+        "src": "public/images/gr4ge/es/fig-28-3.jpg",
+        "alt": "Una ilustración desde el asiento del conductor de un coche en una carretera de la pradera al atardecer. Unas manos sujetan el volante y una pequeña luz de advertencia brilla en color rojo óxido en el tablero, mientras la aguja de un indicador sube.",
+        "image_prompt": "An editorial illustration from the driver's seat of a car on a prairie highway at dusk: hands on the steering wheel, the road running straight to the horizon, and on the instrument panel one small warning light glowing rust red while the temperature needle climbs. Muted Alberta cream palette, deep navy line work, the single rust accent on the warning light, archival print quality. Wide aspect. Absolutely no text, no labels, no numbers, no lettering, no logos. All text labels in es. Match the composition of the source image exactly; only the text labels change.",
+        "style_kind": "cover"
+      },
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "Queremos la misma inmediatez y capacidad de respuesta en nuestras aplicaciones. Cuando hay un indicador de compromiso y el agente que da soporte a la aplicación descubre que esta es vulnerable, no hay demora. La aplicación comienza a reescribirse a medianoche, se prueba a las dos de la mañana y pasa a las pruebas de aceptación por parte de los usuarios a las cuatro. A las seis de la mañana, antes de que el primer miembro del personal consulte su correo, el sistema simplemente le informa de que había una vulnerabilidad y que ya se ha subsanado.",
+      "author_verbatim": true,
+      "bid": "b51"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 28.4",
+      "title": "Una noche en una aplicación autorreparable",
+      "caption": "La ilustración del autor sobre aquello hacia lo que estamos diseñando. Los horarios son un ejemplo.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Medianoche",
+            "desc": "El agente que da soporte a la aplicación detecta un indicador de compromiso y comienza a reescribir el código afectado."
+          },
+          {
+            "title": "2 a. m.",
+            "desc": "La aplicación se somete a pruebas por sí misma."
+          },
+          {
+            "title": "4 a. m.",
+            "desc": "La aplicación parcheada pasa a las pruebas de aceptación del usuario, con evidencia de que es estable y de que todas las pruebas se han superado."
+          },
+          {
+            "title": "6 a. m.",
+            "desc": "Se despliega el parche. El sistema informa al personal de que había una vulnerabilidad y de que se ha corregido."
+          }
+        ]
+      },
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "Está bien parchear el problema del día. Si eso requiere un esfuerzo hercúleo, no podremos repetirlo el martes, el miércoles y el jueves, una y otra vez, hasta que la IA deje de mejorar, lo que quizá no ocurra nunca. Tenemos que diseñar el sistema para que reciba estos problemas y se parchee a sí mismo. Ese es el apoyo que buscamos de nuestros socios proveedores: dejar la deuda técnica atrás de forma permanente.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adoptar la aplicación autorreparable sigue siendo la arquitectura cumbre hacia la que apunta todo esto. [Las aplicaciones autorreparables y el futuro del mantenimiento](/paper/sh3al) (libro blanco 33) lo describe.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "table",
+      "title": "Libros blancos relacionados",
+      "columns": [
+        "Libro blanco",
+        "Por qué está relacionado"
+      ],
+      "rows": [
+        [
+          "[Los cuatro enfoques para la modernización con IA](/paper/zgym1) (libro blanco 5)",
+          "Presentó el garaje de IA"
+        ],
+        [
+          "[Git Insights](/paper/bbkac) (libro blanco 3)",
+          "El análisis que mostró lo que estaba mal"
+        ],
+        [
+          "[Cyber 2.0](/paper/cyb2r) (libro blanco 27)",
+          "La urgencia y el camino desde el parche hasta la producción"
+        ],
+        [
+          "[Las aplicaciones autorreparables y el futuro del mantenimiento](/paper/sh3al) (libro blanco 33)",
+          "Aplicaciones autorreparables"
+        ],
+        [
+          "[El maximalista](/paper/jslrf) (libro blanco 23)",
+          "El enfoque maximalista"
+        ]
+      ],
+      "caption": "",
+      "bid": "b57"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "ai-garage",
+        "remediation",
+        "vulnerabilities",
+        "delivery",
+        "assurance"
+      ],
+      "bid": "b58"
+    },
+    {
+      "type": "related",
+      "bid": "b59"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "zgym1",
+    "bbkac",
+    "cyb2r",
+    "jslrf",
+    "sh3al"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title",
+      "abstract"
+    ],
+    "num_override": "28",
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "translated_from": {
+      "source_locale": "en",
+      "tier": "opus",
+      "translated_at": "2026-12-07"
+    }
+  },
+  "translation_status": "draft",
+  "source_signature": "2942036595",
+  "audio": {
+    "src": "public/audio/es/gr4ge.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/es/gr4ge-seg/title.mp3",
+        "dur": 4,
+        "hash": "fac98508eb4f",
+        "chars": 29
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/es/gr4ge-seg/subtitle.mp3",
+        "dur": 12,
+        "hash": "ac54532a94ad",
+        "chars": 186
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/es/gr4ge-seg/abstract.mp3",
+        "dur": 24,
+        "hash": "9f234a47ebb3",
+        "chars": 388
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/es/gr4ge-seg/b1.mp3",
+        "dur": 2,
+        "hash": "ac08388dba73",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/es/gr4ge-seg/b2.mp3",
+        "dur": 39,
+        "hash": "da86e7843930",
+        "chars": 583
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/es/gr4ge-seg/b3.mp3",
+        "dur": 26,
+        "hash": "28782c92c102",
+        "chars": 394
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/es/gr4ge-seg/b4.mp3",
+        "dur": 25,
+        "hash": "bb8355fc353b",
+        "chars": 408
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/es/gr4ge-seg/b6.mp3",
+        "dur": 2,
+        "hash": "fac91e769e4b",
+        "chars": 23
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/es/gr4ge-seg/b7.mp3",
+        "dur": 19,
+        "hash": "de698028d9f0",
+        "chars": 284
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/es/gr4ge-seg/b8.mp3",
+        "dur": 23,
+        "hash": "88d67d11a671",
+        "chars": 372
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/es/gr4ge-seg/b9.mp3",
+        "dur": 24,
+        "hash": "f0ab84c6bae1",
+        "chars": 387
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/es/gr4ge-seg/b10.mp3",
+        "dur": 19,
+        "hash": "d2846f8b35d8",
+        "chars": 275
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/es/gr4ge-seg/b11.mp3",
+        "dur": 14,
+        "hash": "04fb479768f5",
+        "chars": 208
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/es/gr4ge-seg/b12.mp3",
+        "dur": 18,
+        "hash": "ebae15d8fe9f",
+        "chars": 301
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/es/gr4ge-seg/b13.mp3",
+        "dur": 2,
+        "hash": "f8acb32bbb51",
+        "chars": 31
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/es/gr4ge-seg/b14.mp3",
+        "dur": 29,
+        "hash": "3add16ebcf66",
+        "chars": 466
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/es/gr4ge-seg/b15.mp3",
+        "dur": 7,
+        "hash": "e9744251bca4",
+        "chars": 118
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/es/gr4ge-seg/b16.mp3",
+        "dur": 22,
+        "hash": "8dbbb8083b52",
+        "chars": 288
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/es/gr4ge-seg/b19.mp3",
+        "dur": 28,
+        "hash": "8cab431b824c",
+        "chars": 441
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/es/gr4ge-seg/b20.mp3",
+        "dur": 9,
+        "hash": "f764043f43df",
+        "chars": 134
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/es/gr4ge-seg/b21.mp3",
+        "dur": 20,
+        "hash": "a8d554c91b27",
+        "chars": 335
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/es/gr4ge-seg/b22.mp3",
+        "dur": 2,
+        "hash": "2305fe07887d",
+        "chars": 31
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/es/gr4ge-seg/b23.mp3",
+        "dur": 17,
+        "hash": "147f9917cdef",
+        "chars": 258
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/es/gr4ge-seg/b24.mp3",
+        "dur": 36,
+        "hash": "12a6d59696d1",
+        "chars": 577
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/es/gr4ge-seg/b25.mp3",
+        "dur": 10,
+        "hash": "dd3e55101922",
+        "chars": 151
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/es/gr4ge-seg/b26.mp3",
+        "dur": 15,
+        "hash": "1d81c020c399",
+        "chars": 238
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/es/gr4ge-seg/b28.mp3",
+        "dur": 13,
+        "hash": "79a54a6c885d",
+        "chars": 224
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/es/gr4ge-seg/b29.mp3",
+        "dur": 22,
+        "hash": "9d8449756ee3",
+        "chars": 347
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/es/gr4ge-seg/b31.mp3",
+        "dur": 1,
+        "hash": "62ecf9524d8b",
+        "chars": 10
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/es/gr4ge-seg/b32.mp3",
+        "dur": 8,
+        "hash": "5c710340a300",
+        "chars": 122
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/es/gr4ge-seg/b33.mp3",
+        "dur": 10,
+        "hash": "5f46811026e7",
+        "chars": 142
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/es/gr4ge-seg/b35.mp3",
+        "dur": 11,
+        "hash": "847d4a806285",
+        "chars": 173
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/es/gr4ge-seg/b36.mp3",
+        "dur": 1,
+        "hash": "cd219f64688d",
+        "chars": 9
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/es/gr4ge-seg/b37.mp3",
+        "dur": 13,
+        "hash": "cdff84fffe03",
+        "chars": 193
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/es/gr4ge-seg/b38.mp3",
+        "dur": 18,
+        "hash": "92cc2e3518c7",
+        "chars": 274
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/es/gr4ge-seg/b39.mp3",
+        "dur": 27,
+        "hash": "8c3cd83689cf",
+        "chars": 418
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/es/gr4ge-seg/b40.mp3",
+        "dur": 21,
+        "hash": "b376d1210ee3",
+        "chars": 340
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/es/gr4ge-seg/b41.mp3",
+        "dur": 29,
+        "hash": "88521dca1def",
+        "chars": 489
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/es/gr4ge-seg/b42.mp3",
+        "dur": 1,
+        "hash": "33a277f93287",
+        "chars": 14
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/es/gr4ge-seg/b43.mp3",
+        "dur": 14,
+        "hash": "3690790a789b",
+        "chars": 227
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/es/gr4ge-seg/b44.mp3",
+        "dur": 12,
+        "hash": "9638999f98db",
+        "chars": 179
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/es/gr4ge-seg/b45.mp3",
+        "dur": 27,
+        "hash": "557c58851cea",
+        "chars": 434
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/es/gr4ge-seg/b46.mp3",
+        "dur": 6,
+        "hash": "058c2fc8a34e",
+        "chars": 91
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/es/gr4ge-seg/b47.mp3",
+        "dur": 7,
+        "hash": "1c27dc0278b4",
+        "chars": 105
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/es/gr4ge-seg/b48.mp3",
+        "dur": 1,
+        "hash": "69ea9d4c9064",
+        "chars": 15
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/es/gr4ge-seg/b49.mp3",
+        "dur": 22,
+        "hash": "239a8ffc5dd7",
+        "chars": 328
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/es/gr4ge-seg/b51.mp3",
+        "dur": 32,
+        "hash": "86b53a7b5207",
+        "chars": 549
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/es/gr4ge-seg/b53.mp3",
+        "dur": 27,
+        "hash": "95bd023dbfa6",
+        "chars": 414
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/es/gr4ge-seg/b54.mp3",
+        "dur": 12,
+        "hash": "ba151198961e",
+        "chars": 213
+      }
+    ],
+    "duration_sec": 783
+  },
+  "reading_min": 13
+}

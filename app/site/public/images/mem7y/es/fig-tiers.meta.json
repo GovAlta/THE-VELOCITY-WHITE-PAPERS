@@ -1,0 +1,118 @@
+{
+  "paper_id": "mem7y",
+  "locale": "es",
+  "slot": "fig-tiers",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/mem7y/es/fig-tiers.jpg",
+    "height": 900,
+    "nodes": [
+      {
+        "id": "t1",
+        "x": 550,
+        "y": 30,
+        "w": 500,
+        "h": 95,
+        "title": "1. La misión",
+        "lines": [
+          "redactada únicamente por el autor"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "t2",
+        "x": 460,
+        "y": 175,
+        "w": 680,
+        "h": 95,
+        "title": "2. El registro de decisiones",
+        "lines": [
+          "1855 decisiones; una fila se reemplaza, nunca se edita"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "t3",
+        "x": 370,
+        "y": 320,
+        "w": 860,
+        "h": 95,
+        "title": "3. Memoria compartida",
+        "lines": [
+          "las lecciones y reglas del equipo, custodiadas por Atalanta"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "t4",
+        "x": 280,
+        "y": 465,
+        "w": 1040,
+        "h": 95,
+        "title": "4. Memoria personal",
+        "lines": [
+          "cada miembro: un índice de menos de 150 líneas y un archivo de traspaso de menos de 10 kilobytes"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "t5",
+        "x": 170,
+        "y": 610,
+        "w": 1260,
+        "h": 95,
+        "title": "5. La narrativa",
+        "lines": [
+          "una crónica en tres niveles y una nota diaria para cada miembro, escrita por Atalanta"
+        ]
+      },
+      {
+        "id": "t6",
+        "x": 60,
+        "y": 755,
+        "w": 1480,
+        "h": 95,
+        "title": "6. El registro completo",
+        "lines": [
+          "cada mensaje y cada sesión, palabra por palabra, guardados por máquinas"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "t6",
+        "to": "t5",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "t5",
+        "to": "t4",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "t4",
+        "to": "t3",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "t3",
+        "to": "t2",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "t2",
+        "to": "t1",
+        "fromSide": "t",
+        "toSide": "b"
+      }
+    ]
+  },
+  "generated_at": "2026-12-07T05:36:59.025Z",
+  "bytes_jpg": 88977,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

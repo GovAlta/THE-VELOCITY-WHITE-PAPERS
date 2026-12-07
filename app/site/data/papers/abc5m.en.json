@@ -1,0 +1,1466 @@
+{
+  "id": "abc5m",
+  "num": "32",
+  "sequence": "32 of 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "ABC: Simple Machines of Intelligence",
+  "subtitle": "Workflows as the anti-app: small, simple, reliable agentic machines that a public servant can build, run again and share.",
+  "track": "The Academy",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 22,
+  "status": "Published",
+  "tags": [
+    "workflows",
+    "agents",
+    "academy",
+    "systems thinking",
+    "open source"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta has relaunched Agent Builder Console, an open source tool where public servants build repeatable agentic workflows and learn systems thinking between chat and coding agents.",
+  "hero_image": {
+    "src": "public/images/abc5m/en/hero.jpg",
+    "alt": "A prairie farm at sunrise. Rows of small brass machines, each with a glowing pearl inside, grow in a field like a crop. Lines of ants carry small parcels between the machines and a stone storehouse. One farm hand kneels to adjust a machine and two others walk between the rows with baskets.",
+    "image_prompt": "An editorial cover illustration of a wide prairie farm estate seen from a low hill at early morning. In the fields, in place of crops, grow long orderly rows of small, simple, beautiful brass-and-wood machines, each no bigger than a lantern, each with a single small glowing pearl at its centre. Thin lines of ants carry tiny parcels between the machines and a storehouse. Three farm hands in work clothes walk between the rows, one kneeling to adjust a machine, one carrying a basket of what the machines have produced. No large robot, no factory, no screens. Muted Alberta cream palette, deep navy line work, rust accents on the pearls and the storehouse roof, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "abc5m-tldr",
+    "title": "ABC: Simple Machines of Intelligence",
+    "locale": "en",
+    "owner_id": "abc5m",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Simple Machines of Intelligence",
+        "visual": "image",
+        "caption": "Paper 32 · ABC: Simple Machines of Intelligence",
+        "subcaption": "Workflows as the anti-app.",
+        "image": {
+          "src": "public/images/abc5m/en/hero.jpg",
+          "alt": "A prairie farm at sunrise. Rows of small brass machines, each with a glowing pearl inside, grow in a field like a crop. Lines of ants carry small parcels between the machines and a stone storehouse. One farm hand kneels to adjust a machine and two others walk between the rows with baskets.",
+          "image_prompt": "An editorial cover illustration of a wide prairie farm estate seen from a low hill at early morning. In the fields, in place of crops, grow long orderly rows of small, simple, beautiful brass-and-wood machines, each no bigger than a lantern, each with a single small glowing pearl at its centre. Thin lines of ants carry tiny parcels between the machines and a storehouse. Three farm hands in work clothes walk between the rows, one kneeling to adjust a machine, one carrying a basket of what the machines have produced. No large robot, no factory, no screens. Muted Alberta cream palette, deep navy line work, rust accents on the pearls and the storehouse roof, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "ABC: Simple Machines of Intelligence. Chat is how most people met AI, and the move from chat to building your own tools is hard for anyone who has never built something that runs end to end.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Agent Builder Console",
+        "visual": "stat",
+        "caption": "The gallery",
+        "visual_config": {
+          "stat_value": "35",
+          "stat_label": "starter workflows, each costing US$0.01 to US$0.78 to run"
+        },
+        "text": "Agent Builder Console is a visual tool where a person joins blocks of logic and agents into a workflow that is repeatable, measurable and shareable, and that teaches systems thinking.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "The relaunch",
+        "visual": "stat",
+        "caption": "For an agent",
+        "visual_config": {
+          "stat_value": "34",
+          "stat_label": "tools that let an agent build, run and change a workflow"
+        },
+        "text": "We relaunched the tool, added an MCP server so an agent can build and run a workflow, and added webhook and time triggers.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Simple machines",
+        "visual": "stat",
+        "caption": "The argument",
+        "visual_config": {
+          "stat_value": "Consistency over intensity",
+          "stat_label": "curation over chaos"
+        },
+        "text": "Small, simple, reliable agentic machines, connected and curated, will sustain an organization better than one advanced agent that tries to hold everything in its context window.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Gulf Between Chat and Building"
+    },
+    {
+      "n": "03",
+      "title": "Agent Builder Console"
+    },
+    {
+      "n": "04",
+      "title": "Relaunch"
+    },
+    {
+      "n": "05",
+      "title": "Webhooks and Schedules"
+    },
+    {
+      "n": "06",
+      "title": "Simple Machines"
+    },
+    {
+      "n": "07",
+      "title": "Generations"
+    },
+    {
+      "n": "08",
+      "title": "Mass Agency"
+    },
+    {
+      "n": "09",
+      "title": "Autonomous Agents"
+    },
+    {
+      "n": "10",
+      "title": "Adoption and Visual Language"
+    },
+    {
+      "n": "11",
+      "title": "ABC Today"
+    },
+    {
+      "n": "12",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "Chat is how most people met AI, and the move from chat to building your own tools is hard for anyone who has never built something that runs end to end. Agent Builder Console is a visual tool where a person joins blocks of logic and agents into a workflow that is repeatable, measurable and shareable, and that teaches systems thinking."
+    },
+    {
+      "type": "paragraph",
+      "text": "About 20 percent of learners liked the first Agent Builder Console, which handled public data only. We relaunched the tool for workloads up to Protected B, added an MCP server so an agent can build and run a workflow, and added webhook and time triggers. Workflows are fast, cheap, repeatable and shareable, and they connect into a larger ecosystem.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The author argues that small, simple, reliable agentic machines, connected and curated, will sustain an organization better than one advanced agent that tries to hold everything in its context window. We plan to release Agent Builder Console as open source.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "STARTER WORKFLOWS IN THE GALLERY",
+      "value": "35",
+      "body": "One run of each starter workflow cost between US$0.01 and US$0.78 at list prices and took between 3 and 117 seconds.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Gulf Between Chat and Building",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "When we teach people AI, we struggle to teach them to understand what they can do with the technology. AI presented itself initially as a chat tool, and the world has gotten stuck on this concept of chat. As [The Maximalist](/paper/jslrf) (Paper 23) describes, chat is a highly dysfunctional means of maximizing your productivity and getting the outcomes you are looking for.",
+      "author_verbatim": true,
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can chat with a tool, but when the real work happens, the chatting needs to stop and the working needs to begin, and the modality is often wrong for that.",
+      "author_verbatim": true,
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Level 1 of the Alberta AI Academy is chat. Level 3 is building your own tools, in which the modality does not matter: intelligence is packaged up through any number of interfaces and tasked to take on any aspect of a complex workflow. [Rebuilding the Academy](/paper/r8kvd) (Paper 36) covers the three levels.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "In between, the transition is very difficult for people, especially if they are not a systems thinker, an architect, or someone who has gone through the process of building something that has to run end to end, whether an app, a machine or a process that people follow. A lot of concepts lie in the gulf between Level 1 and Level 3.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.1",
+      "title": "The gulf",
+      "caption": "Chat is on one side and building your own tools is on the other. A workflow is built one block at a time.",
+      "image": {
+        "src": "public/images/abc5m/en/fig-gulf.jpg",
+        "alt": "An illustration of a gulf between two cliffs. On the left cliff a person sits at a desk and talks to a speech bubble. On the right cliff people build tools in a workshop. Between them a person walks across a bridge made of blocks of different shapes joined end to end, carrying the next block.",
+        "image_prompt": "An editorial illustration of a wide gulf between two cliffs. On the left cliff, a person sits at a small desk talking to a speech bubble shape, alone. On the right cliff stands a busy workshop where people build their own tools at benches. Across the gulf, a second person walks on a bridge made of square building blocks joined end to end by short connecting rods, each block a different simple shape, placing the next block ahead as they go. Muted Alberta cream palette, deep navy line work, rust accents on the blocks of the bridge, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Level 2 does a lot of double duty. Level 2 introduces people to agents, and more importantly it introduces them to systems thinking: how to work within a system of AI probabilistic and logical deterministic checks, where the two play off the strengths of each other and deliver something valuable and delightful.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "A probabilistic step is a model, which can give a different answer each time. A deterministic check is ordinary logic, which gives the same answer every time.",
+      "bid": "b13"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Agent Builder Console",
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the Academy, the team has used a learning tool for agentic operations called Agent Builder Console, or ABC for short.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is a visual, no-code, low-code tool where you drag different blocks of logical and agentic capabilities onto the table. For example, a Brave or Perplexity search of the internet is married with an agent that reads the results and a strategist agent that prepares a strategy, then an image generation step creates an infographic, paired with a database retrieval that populates a table.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.2",
+      "title": "The example workflow",
+      "caption": "A search, two agents, an image generation step and a database retrieval, tied together step by step.",
+      "image": {
+        "src": "public/images/abc5m/en/fig-workflow.jpg",
+        "alt": "A diagram of six blocks joined by arrows. Top row: Web search, Reader agent, Strategist agent, Image generation. Bottom row: Database retrieval, Table. The Strategist agent also points to the Table.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "You tie these blocks together step by step into a process, and so design and build repeatable systems that have a significantly higher fidelity and repeatability than chat and that can be shared and studied like a blueprint. A well-engineered workflow becomes a learning vehicle for others to ease their way into systems thinking.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC remains one of our favourite tools, both for pedagogy through the Academy and for laying down systems thinking concepts. ABC brings a more powerful agentic experience than most tools that staff have used if they are familiar with chat, like Copilot and Gemini, and ABC is a prototype concept brought to life for how a future application may be built with AI.",
+      "author_verbatim": true,
+      "bid": "b19"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.3",
+      "title": "The canvas",
+      "caption": "A workflow on the canvas of ABC: an input, two researchers that run side by side, a reviewer, a merge step and a brief writer. The screenshot uses example data.",
+      "image": {
+        "src": "public/images/abc5m/en/shot-canvas.jpg",
+        "alt": "A screenshot of the Agent Builder Console canvas. An input box on the left connects to a Research stage with two agents, then a Review stage with a reviewer and a merge function, then a Brief stage with a brief writer. A yellow note sits above the stages.",
+        "image_prompt": "The screenshot was taken against mock data. The workflow, the question and the findings in the picture are examples, not government records. A screenshot of the Agent Builder Console from its repository: docs/screenshots/canvas-builder-1440x900-light.png, cropped to the builder (ImageMagick). No image model.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "A person builds a workflow from four kinds of block: an agent, a function, a script step in Python or JavaScript, and a note. ABC offers 29 tools that an agent can use, 43 functions and 11 agent templates, such as a researcher, a fact checker and a strategist. Two builders edit the same workflow, stacked cards and a canvas, and a simple view shows only the input, the run and the output.",
+      "bid": "b21"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Relaunch",
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "The relaunched ABC addresses many of the shortcomings of the first version. The first version was a public, unclassified version to help people learn. Now the tool is fully integrated into our government ecosystem and is built for workloads up to Protected B.",
+      "author_verbatim": true,
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nobody chooses a classification in ABC. The limit of a workflow is the lowest limit among the models, tools and functions that the workflow uses, so a web search lowers a workflow to Unclassified.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "More importantly, we added an MCP server. Instead of expecting people to know how to orchestrate their entire system, they can ask their AI agent to build out their workflow, do trial and error, and then see the canvas of all of the steps, sequences, prompts and tool calls brought to life in real time and executed.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "An MCP server is a standard connection that lets an AI agent operate a tool. The MCP server of ABC gives an agent 34 tools. With these tools an agent builds a workflow from a description, checks the workflow, saves it, runs it, reads each step with its output and its cost, and changes the workflow. An outside coding agent built three workflows with only the guide to work from. Inside ABC, an Assistant does the same for a person who describes the workflow they want.",
+      "bid": "b26"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.4",
+      "title": "The Assistant",
+      "caption": "A person describes a workflow and the Assistant builds it on the canvas while the person watches. The screenshot uses example data.",
+      "image": {
+        "src": "public/images/abc5m/en/shot-assistant.jpg",
+        "alt": "A screenshot of the Agent Builder Console. On the left a workflow has a Research stage with a Researcher agent and a Write stage with a Brief writer agent. On the right the Assistant panel shows the request, Build a workflow that researches a topic and writes a one-page brief, and a list of four changes it made.",
+        "image_prompt": "The screenshot was taken against mock data. The workflow, the question and the findings in the picture are examples, not government records. A screenshot of the Agent Builder Console from its repository: docs/screenshots/assistant-mid-build-1440x900-light.png, cropped to the builder (ImageMagick). No image model.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is fast because it supports parallel operations: four different calls can go out in the same second, and an operator can raise that to 32.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC integrates everything together in a way that enables understanding, ideation and conception. ABC records every step of a run with its output, its tokens and an estimated cost, scores the quality of the model performance where the builder adds a judge step, and provides immediate feedback, often in seconds, around what is working and what is not.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.5",
+      "title": "A run in progress",
+      "caption": "Two researchers run at the same time and their findings appear as they arrive. The screenshot uses example data.",
+      "image": {
+        "src": "public/images/abc5m/en/shot-run.jpg",
+        "alt": "A screenshot of the Agent Builder Console during a run. On the left a Research stage holds two agents marked Running. On the right the Run panel shows the findings of each agent and the model each one used.",
+        "image_prompt": "The screenshot was taken against mock data. The workflow, the question and the findings in the picture are examples, not government records. A screenshot of the Agent Builder Console from its repository: docs/screenshots/stacked-builder-mid-run-1440x900-light.png, cropped to the builder (ImageMagick). No image model.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because a workflow is highly repeatable, an agent can rerun it through the MCP server tens to hundreds of times and detect consistency and accuracy across those runs in a way that a chat-based interface cannot.",
+      "author_verbatim": true,
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "This drives a much more responsible way of working with AI, because you are applying an evals methodology, a verify before trust methodology, to what the AI is doing, and the value of your methods is shareable.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Webhooks and Schedules",
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the first version, and in the broken chat paradigm, a run requires a human sitting in front of a computer, in front of a browser window, connected to a network, to trigger the execution. We really dislike this. Sitting in front of a computer for your whole life, as the meat proxy who presses a button that activates an AI to do a thing, is not appealing to anybody as a future career.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "So we set workflows up to be activated by webhook and to respond on completion to another system by webhook. A webhook is a sort of API call that activates a process and then announces its completion. With another system or an agent as the link between runs, you can create chains of these workflows, all together as an ecosystem.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can also trigger a workflow based on time: every day, every hour, every five minutes. Your little organism wakes up every morning and activates. Any other agent can also trigger a workflow.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "table",
+      "title": "Ways to start a workflow without a person",
+      "columns": [
+        "Way",
+        "How it works",
+        "Limits today"
+      ],
+      "rows": [
+        [
+          "Schedule",
+          "Every few minutes, daily, weekly or on a cron line, in a time zone",
+          "The shortest interval is 5 minutes. One trigger starts 100 runs a day by default."
+        ],
+        [
+          "Inbound webhook",
+          "Another service calls the address of the trigger and proves a secret",
+          "Only a service inside the cloud project of ABC can call the address. A relay for outside callers is not built."
+        ],
+        [
+          "Call-out on completion",
+          "The run tells up to 10 other systems that it completed, failed or was cancelled",
+          "ABC tries each call-out up to 4 times."
+        ],
+        [
+          "An agent with a key",
+          "The agent builds, runs and changes workflows through the MCP server",
+          "One key makes 500 calls a day by default."
+        ]
+      ],
+      "caption": "A cron line is a short text that sets a repeating time, such as 7 a.m. every Monday.",
+      "source": "Agent Builder Console repository, November 2026.",
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "All of these mean that we can stop looking at just the workflow and start to look at the orchestration and the integration of these very specific kinds of organisms into a larger functional operating ecosystem. We get away from chat and move towards what the author calls ecosystem engineering. Systems thinking allows you to understand putting the pieces together. Ecosystem thinking is designing the protocols of communication and collaboration between these systems.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Simple Machines",
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "People work differently. It is shocking how diverse people's prompts and skills are from each other, and what is obvious to you often turns out to be completely unexpected for somebody else. ABC in essence solves that, because people's processes, prompts, tool calls and outputs can be shared, studied and used to build capacity across a larger body of people.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC workflows become simple, reliable agentic machines for the average person to understand and operate, and embryonic examples towards much more robust agentic systems to come. They are simple agentic organisms that can be set up in a sandbox and given tasks, and you can watch them execute.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Generations",
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can incorporate an outside database through a script step at any point in a workflow, so each workflow can be set up as a learning environment. A workflow that connects to an outside database is limited to Unclassified content. The workflow starts by reading the database and seeing its last operation, reads its successes, failures and feedback, modifies itself, runs again and saves the results.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each run becomes a sort of generation, where the wisdom of one generation is preserved in the database for the next generation to come along. A hundred runs is a hundred generations of evolution. You can create organisms of self-learning with the ability to apply some amount of judgment and self-determination along their path.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "pullquote",
+      "text": "A hundred runs is a hundred generations of evolution.",
+      "cite": "Paper 32 · ABC: Simple Machines of Intelligence",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are two scenarios. In the first, an organism is self-directed towards the best outcome it can reach, tuning its own internal parameters and evolving while its body stays the same. In the second, through the MCP server, your agent sits on the outside, observes each execution and then modifies the organism from the outside. That is more like animal husbandry and breeding programs, where you select the most beneficial traits and evolve these systems in front of yourself in real time.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.6",
+      "title": "Two ways to evolve a workflow",
+      "caption": "A workflow tunes itself from what earlier runs saved, or an agent on the outside changes the workflow between runs.",
+      "image": {
+        "src": "public/images/abc5m/en/fig-evolve.jpg",
+        "alt": "A diagram in two panels. Left, Evolving from the inside: a workflow reads from a database of successes, failures and feedback and saves to it. Right, Evolving from the outside: an agent observes each run of a workflow and modifies the workflow through the MCP server.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "The second scenario works today: an agent with a key runs a workflow, reads the run, changes the workflow and runs it again, and ABC keeps every run with its cost. The gallery of starter workflows holds no example of the first scenario yet.",
+      "bid": "b48"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Mass Agency",
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you are building the simple analogy of an ant who crawls back and forth, bringing you resources, or a higher functioning process, or a data retriever that puts its results in a database, you could imagine building a wildly complex and sophisticated agentic operating system for your organization simply by curating and connecting these simple machines into a robust ecosystem, which is then orchestrated, visualized, judged and evolved based on your feedback.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is cheap: most calls are pennies per call.",
+      "author_verbatim": true,
+      "bid": "b51"
+    },
+    {
+      "type": "paragraph",
+      "text": "One run of each of the 35 starter workflows cost between US$0.01 and US$0.78 at list prices, and twelve of the 35 cost US$0.02 or less.",
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is highly parallel. You can have up to 32 steps working in parallel in a workflow, four by default, and 100 workflows operating concurrently, and because each takes seconds to minutes, tens of thousands can operate within a single day on one cloud service.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "In a load test with a real model, 100 test users started 2,259 runs in under five minutes and no run failed. The median run took 2.6 seconds.",
+      "bid": "b54"
+    },
+    {
+      "type": "paragraph",
+      "text": "What you are left with is mass agency across a broad operating domain, orchestrated through self-activation, with coding agents as your farmers, your farm hands, overseeing this large estate. Any action you could imagine prompting in a chat window can be offloaded into an ABC workflow.",
+      "author_verbatim": true,
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "A workflow is explainable, auditable and replicable, and drives towards a greater level of fidelity and consistency than humans doing chat. A workflow does not die the death of corporate knowledge loss when one individual who is particularly good at prompting leaves. The ecosystem can live on beyond that person and can operate for years, substituting models for either open source or the latest frontier, and maintaining the fidelity of its operations for a long time in an open format and an open source tool.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you go to totally self-owned hardware, your only input costs are the capital cost of the hardware and then electricity. Those costs can be significant, but they can also be minimized down to running open source agents on a single desktop, and ABC would allow that kind of orchestration through a model gateway that serves those models. Today ABC offers Claude, Gemini, Grok and GPT models through the government gateway, and a person can change the model of any step.",
+      "author_verbatim": true,
+      "bid": "b57"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Autonomous Agents",
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hermes and OpenClaw enter the domain of cognitive offload, and they are not mutually exclusive with ABC. Your Hermes, your OpenClaw, your Grok Bot or your Muse agent could simply orchestrate your ABC workflows, similar to how a coding agent might measure, farm and support each of these organic little workflows.",
+      "author_verbatim": true,
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "The difference is that if you depend on your Grok Bot, your Muse agent or your OpenClaw to discover and figure everything out, you are going to be limited by the imagination and capacity of these systems. Why don't you plant the seeds right in the field and let them grow into the crop? That is much more aligned to how ABC works.",
+      "author_verbatim": true,
+      "bid": "b60"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.7",
+      "title": "Seeds in the field",
+      "caption": "An autonomous agent searches an empty field. A farmer plants seeds in the field, and the earlier rows have grown into a crop of small machines.",
+      "image": {
+        "src": "public/images/abc5m/en/fig-seeds.jpg",
+        "alt": "An illustration of a prairie in two halves. On the left a tall walking machine holds a lantern over bare ground. On the right a farmer kneels and plants seeds in furrows, and behind the farmer rows of small lantern-sized machines have grown like a crop.",
+        "image_prompt": "An editorial illustration in two halves of one prairie landscape. On the left, a single tall, elaborate walking machine stands at the edge of an empty field, holding a lantern and searching the bare ground. On the right, a farmer kneels and plants small seeds directly in furrows, and behind the farmer the earlier rows have already grown into a full crop of small simple machines the size of lanterns. Muted Alberta cream palette, deep navy line work, rust accents on the seeds and the grown crop, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can create workflows that are highly repeatable, individual or compound, static or self-evolving. You can build an entire ecosystem of them together and then use your autonomous bot to apply your evals to it, or to gather the fruits of the output and bring them to you. You create a stratified delivery network with deep explainability, repeatability and consistency.",
+      "author_verbatim": true,
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "Think of the workflows as your body, your organs and operations, paired with a highly self-driven intelligence layer, your prefrontal cortex. You do not want to have to think about activating every breath and heartbeat. Part of your nervous system runs those autonomous processes on their own triggers and their own cycles, which gives you the freedom to think thoughts and to take action, and you do not pass out because you forgot to increase your heart rate when your oxygen level went too low.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 32.8",
+      "title": "Organs and operations",
+      "caption": "Workflows run on their own triggers and cycles, and a self-driven intelligence layer applies the evals and gathers the output.",
+      "image": {
+        "src": "public/images/abc5m/en/fig-body.jpg",
+        "alt": "A diagram. At the top, a box: A self-driven intelligence layer, the prefrontal cortex. Dashed arrows lead down to four boxes: On a schedule, On a webhook, With a call-out, Started by an agent.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "We need to move beyond having complex, deep agentic thought and into the curation of agentic activity: that ecosystem approach of simplistic or advanced organisms working together in a harmonious environment.",
+      "author_verbatim": true,
+      "bid": "b65"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lest people be tempted to pass ABC by as a simplistic tool where you drag simple boxes onto a canvas and wire them together, the author implores people: do not pass it by. Do not throw out what seems simple. A bacterium or a plant may seem simple, but in aggregate they come together to build a robust ecosystem.",
+      "author_verbatim": true,
+      "bid": "b66"
+    },
+    {
+      "type": "paragraph",
+      "text": "This game of AI usage is not going to be won through higher level functioning of advanced agents attempting to retain within their context window, no matter how impressive, the entirety of all things and all functions, just as you cannot consciously split your intelligence into every single domain. If you tried, you would be overburdened.",
+      "author_verbatim": true,
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lean into small, simple, beautiful little machines. They are on the opposite end of an application. They are on the opposite end of AGI. They are on the opposite end of autonomous bots that wake you at four in the morning to tell you about something they think you might be interested in. This is about consistency over intensity and curation over chaos. This is about having systems of self-determination and sustainability in the face of an uncertain emerging intelligence.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "pullquote",
+      "text": "Consistency over intensity. Curation over chaos.",
+      "cite": "Paper 32 · ABC: Simple Machines of Intelligence",
+      "author_verbatim": true,
+      "bid": "b69"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you build it properly, you can build the machines of the future, which have within them little pearls of intelligence to be thoughtful at critical tasks, consistent in repetition and powerful in aggregate, and which can sustain you and your organization over the decades, when structure and consistency are needed for survival.",
+      "author_verbatim": true,
+      "bid": "b70"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "Adoption and Visual Language",
+      "bid": "b71"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first version came out of the need to explain agentic systems to people beyond chat. We surveyed people at the end, and the author recalls that about 20 percent of them liked ABC, whereas most preferred the chat window.",
+      "author_verbatim": true,
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "It was hard to break through to those people and show them the opportunity. People did not really understand ABC and went back to chat, to simple single-agent steps or to stored prompts.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "paragraph",
+      "text": "Part of the reason was the tool itself. At the time, ABC was not cleared for anything beyond public data, was not integrated into our systems and could not be called by other agents. A great many of those value-add features were absent, so we could not train people on the platform sufficiently.",
+      "author_verbatim": true,
+      "bid": "b74"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first ABC ran every workflow in the browser of the person, with no sign-in and no saved workflows.",
+      "bid": "b75"
+    },
+    {
+      "type": "paragraph",
+      "text": "The other challenge is still open. The author does not think ABC has landed in terms of how we want to visualize this. You can visualize a workflow and see it execute, but we need a whole new visual communication language for this ecosystem, one that people can understand on an intuitive level and see in action.",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "section_heading",
+      "n": "11",
+      "title": "ABC Today",
+      "bid": "b77"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC has come back into Level 2, relaunched within the Alberta environment, and features largely in the new Level 2 Academy content. This white paper and the Academy rebuild are part of that relaunch.",
+      "author_verbatim": true,
+      "bid": "b78"
+    },
+    {
+      "type": "paragraph",
+      "text": "Seven finished Level 2 modules teach ABC: an overview, agentic workflows, scripts, schedules, triggers with webhooks and the MCP server, complex workflows, and rich outputs with published apps. The ten workflows that those lessons demonstrate were built and run for less than US$10 in all.",
+      "bid": "b79",
+      "edit_count": 1,
+      "last_edited": "2026-12-06T17:38:19.695Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is one of our self-evolving suites of applications.",
+      "author_verbatim": true,
+      "bid": "b80"
+    },
+    {
+      "type": "paragraph",
+      "text": "We built the relaunched ABC on the Keystone harness. People and agents file tickets about ABC, ABC files a ticket for each of its own faults, and every five minutes ABC scans its own logs for faults that its code did not catch. [Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33) describes this support layer.",
+      "bid": "b81"
+    },
+    {
+      "type": "table",
+      "title": "ABC at the relaunch",
+      "columns": [
+        "What",
+        "Figure"
+      ],
+      "rows": [
+        [
+          "Blocks a person can use",
+          "29 agent tools, 43 functions and 11 agent templates"
+        ],
+        [
+          "Tools the MCP server gives an agent",
+          "34"
+        ],
+        [
+          "Starter workflows in the gallery",
+          "35, each run on the production service before it was added"
+        ],
+        [
+          "Cost of one run of a starter workflow",
+          "US$0.01 to US$0.78, at list prices"
+        ],
+        [
+          "Time of one run of a starter workflow",
+          "3 to 117 seconds"
+        ],
+        [
+          "Load test with a real model",
+          "100 test users, 2,259 runs, no run failed, median run 2.6 seconds"
+        ],
+        [
+          "Tests of ABC itself",
+          "15 suites and 1,015 cases"
+        ],
+        [
+          "Level 2 modules that teach ABC",
+          "7"
+        ],
+        [
+          "Licence",
+          "MIT, copyright Government of Alberta"
+        ]
+      ],
+      "caption": "The relaunch is under way, and we have not yet counted the people, workflows and runs in production.",
+      "source": "Agent Builder Console repository and the Alberta AI Academy Level 2 lesson plan, November 2026.",
+      "bid": "b82"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are relaunching ABC now. What we want people to do is come back and start to learn how to imagine through these tools.",
+      "author_verbatim": true,
+      "bid": "b83"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is probably going to be the most useful tool for the most public servants in the foreseeable future. The author expects ABC to give them outputs of the same kind of quality they can get from a coding agent and reliable capabilities for a fraction of a dollar. They can automate any process that can be automated, integrate any database and connect any repeatable process.",
+      "author_verbatim": true,
+      "bid": "b84"
+    },
+    {
+      "type": "paragraph",
+      "text": "ABC is a safe middle ground for people as they transition from what the author estimates as the 10% productivity that chat gives them to the 10x productivity that coding agents give them, in a way that is much more reliable, consistent, structured, auditable and interpretable.",
+      "author_verbatim": true,
+      "bid": "b85"
+    },
+    {
+      "type": "section_heading",
+      "n": "12",
+      "title": "Next Steps",
+      "bid": "b86"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will extend ABC into our Microsoft 365 environments with delegation, so that you can have delegated agents doing work against the environments that you can log into.",
+      "author_verbatim": true,
+      "bid": "b88"
+    },
+    {
+      "type": "paragraph",
+      "text": "The delegated connection to Outlook, Teams, OneDrive and SharePoint is built and tested, and stays switched off until ABC is registered in the government tenant.",
+      "bid": "b89"
+    },
+    {
+      "type": "paragraph",
+      "text": "Because ABC is open source and built by us, there is no licence. There is no upper limit to rolling ABC out to roughly 30,000 public servants, and we plan to share ABC as MIT-licensed open source through the broader public service.",
+      "author_verbatim": true,
+      "bid": "b90"
+    },
+    {
+      "type": "paragraph",
+      "text": "An organization that adopts ABC needs its own sign-in gateway and its own model gateway, because ABC holds no provider code and the gateway of the Government of Alberta is not open to other organizations.",
+      "bid": "b91"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are going to continue to invest in platforms like ABC. Open source is useful to us here: in the author's view ABC is a more powerful tool than anything we have come across, and yet ABC is conceptually simple to offer and roll out. With the right onboarding plan and the right roadmap, the author expects ABC to be one of the areas of the biggest productivity unlock.",
+      "author_verbatim": true,
+      "bid": "b92"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are excited about releasing this tool. With the right education, and used properly, we think ABC is going to be a proper game changer. We hope that staff understand how, with the right imagination, they can extend this capability to nearly every part of their operations.",
+      "author_verbatim": true,
+      "bid": "b93"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[The Maximalist](/paper/jslrf) (Paper 23)",
+          "Why chat is a dysfunctional way to maximize productivity, and the cohort that tests ABC first"
+        ],
+        [
+          "[Rebuilding the Academy](/paper/r8kvd) (Paper 36)",
+          "Levels 1, 2 and 3, and ABC in the new Level 2 content"
+        ],
+        [
+          "[Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33)",
+          "The support layer that files and fixes the faults of ABC"
+        ],
+        [
+          "[Hill Climbing and RSI](/paper/spd47) (Paper 25)",
+          "Evals, and improvement from one run to the next"
+        ],
+        [
+          "[Mass Agent Orchestration](/paper/ilfkw) (Paper 24)",
+          "Agents that work without a person taking turns"
+        ]
+      ],
+      "caption": "",
+      "bid": "b95"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "workflows",
+        "agents",
+        "academy",
+        "systems thinking",
+        "open source"
+      ],
+      "bid": "b96"
+    },
+    {
+      "type": "related",
+      "bid": "b97"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "jslrf",
+    "r8kvd",
+    "sh3al",
+    "spd47",
+    "ilfkw"
+  ],
+  "audio": {
+    "src": "public/audio/en/abc5m.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/abc5m-seg/title.mp3",
+        "dur": 4,
+        "hash": "bf6280224eed",
+        "chars": 45
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/abc5m-seg/subtitle.mp3",
+        "dur": 9,
+        "hash": "b6a13fe37a5b",
+        "chars": 121
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/abc5m-seg/abstract.mp3",
+        "dur": 13,
+        "hash": "b5d0898a47e3",
+        "chars": 209
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/abc5m-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/abc5m-seg/b2.mp3",
+        "dur": 21,
+        "hash": "5f3d8fe27812",
+        "chars": 336
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/abc5m-seg/b3.mp3",
+        "dur": 23,
+        "hash": "6b5855f3a388",
+        "chars": 349
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/abc5m-seg/b4.mp3",
+        "dur": 17,
+        "hash": "d4afe301f934",
+        "chars": 257
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/abc5m-seg/b6.mp3",
+        "dur": 3,
+        "hash": "a8f3f91f5074",
+        "chars": 35
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/abc5m-seg/b7.mp3",
+        "dur": 23,
+        "hash": "ae1cafdf19f7",
+        "chars": 375
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/abc5m-seg/b8.mp3",
+        "dur": 9,
+        "hash": "468fca6cc73f",
+        "chars": 158
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/abc5m-seg/b9.mp3",
+        "dur": 20,
+        "hash": "88a335eefc75",
+        "chars": 309
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/abc5m-seg/b10.mp3",
+        "dur": 21,
+        "hash": "43797991f7f2",
+        "chars": 332
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/abc5m-seg/b12.mp3",
+        "dur": 20,
+        "hash": "6b4688c9e447",
+        "chars": 312
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/abc5m-seg/b13.mp3",
+        "dur": 10,
+        "hash": "2d63c5251635",
+        "chars": 158
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/abc5m-seg/b14.mp3",
+        "dur": 2,
+        "hash": "0a1c5f577dee",
+        "chars": 22
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/abc5m-seg/b15.mp3",
+        "dur": 8,
+        "hash": "eee7ab9ac74d",
+        "chars": 120
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/abc5m-seg/b16.mp3",
+        "dur": 25,
+        "hash": "651a91c1c871",
+        "chars": 389
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/abc5m-seg/b18.mp3",
+        "dur": 21,
+        "hash": "89da95d100b7",
+        "chars": 330
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/abc5m-seg/b19.mp3",
+        "dur": 24,
+        "hash": "d7890bfe0fdd",
+        "chars": 362
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/abc5m-seg/b21.mp3",
+        "dur": 29,
+        "hash": "dbc13920554c",
+        "chars": 389
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/abc5m-seg/b22.mp3",
+        "dur": 1,
+        "hash": "7026f3885aae",
+        "chars": 9
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/abc5m-seg/b23.mp3",
+        "dur": 16,
+        "hash": "b5f5a00ada60",
+        "chars": 259
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/abc5m-seg/b24.mp3",
+        "dur": 13,
+        "hash": "deafba9ea1a3",
+        "chars": 196
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/en/abc5m-seg/b25.mp3",
+        "dur": 20,
+        "hash": "b00ba2b8fbf5",
+        "chars": 316
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/abc5m-seg/b26.mp3",
+        "dur": 32,
+        "hash": "77e91e0e385a",
+        "chars": 469
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/abc5m-seg/b28.mp3",
+        "dur": 10,
+        "hash": "c17857a9843c",
+        "chars": 142
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/abc5m-seg/b29.mp3",
+        "dur": 23,
+        "hash": "4ac11043133b",
+        "chars": 351
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/abc5m-seg/b31.mp3",
+        "dur": 13,
+        "hash": "bf2e89816226",
+        "chars": 210
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/abc5m-seg/b32.mp3",
+        "dur": 14,
+        "hash": "bc53faa65b01",
+        "chars": 210
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/abc5m-seg/b33.mp3",
+        "dur": 2,
+        "hash": "1d6c72a6e947",
+        "chars": 23
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/abc5m-seg/b34.mp3",
+        "dur": 24,
+        "hash": "da971fc58895",
+        "chars": 388
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/abc5m-seg/b35.mp3",
+        "dur": 21,
+        "hash": "dedce293b97c",
+        "chars": 330
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/abc5m-seg/b36.mp3",
+        "dur": 13,
+        "hash": "de8474c1c1a7",
+        "chars": 193
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/abc5m-seg/b38.mp3",
+        "dur": 29,
+        "hash": "4f17ebef8eba",
+        "chars": 469
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/abc5m-seg/b39.mp3",
+        "dur": 1,
+        "hash": "8f69429a4373",
+        "chars": 16
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/abc5m-seg/b40.mp3",
+        "dur": 23,
+        "hash": "aa45b66dcdb4",
+        "chars": 360
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/abc5m-seg/b41.mp3",
+        "dur": 19,
+        "hash": "1835b0b18409",
+        "chars": 292
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/abc5m-seg/b42.mp3",
+        "dur": 1,
+        "hash": "0763c9e3cbd3",
+        "chars": 12
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/abc5m-seg/b43.mp3",
+        "dur": 26,
+        "hash": "c5cee1e5c271",
+        "chars": 401
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/abc5m-seg/b44.mp3",
+        "dur": 20,
+        "hash": "34f9bac21899",
+        "chars": 328
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/abc5m-seg/b46.mp3",
+        "dur": 30,
+        "hash": "c44757c1bbeb",
+        "chars": 491
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/abc5m-seg/b48.mp3",
+        "dur": 16,
+        "hash": "36aa5f72a229",
+        "chars": 240
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/en/abc5m-seg/b49.mp3",
+        "dur": 1,
+        "hash": "5de2e5304932",
+        "chars": 12
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/abc5m-seg/b50.mp3",
+        "dur": 30,
+        "hash": "e046ba8049ae",
+        "chars": 467
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/abc5m-seg/b51.mp3",
+        "dur": 4,
+        "hash": "09423cfbd534",
+        "chars": 46
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/abc5m-seg/b52.mp3",
+        "dur": 15,
+        "hash": "ddf5163fbb1d",
+        "chars": 135
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/abc5m-seg/b53.mp3",
+        "dur": 18,
+        "hash": "356ef57105b6",
+        "chars": 260
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/abc5m-seg/b54.mp3",
+        "dur": 12,
+        "hash": "1fdad34a45b9",
+        "chars": 141
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/en/abc5m-seg/b55.mp3",
+        "dur": 18,
+        "hash": "fb29c00816d9",
+        "chars": 286
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/abc5m-seg/b56.mp3",
+        "dur": 31,
+        "hash": "a5a5970a97f2",
+        "chars": 512
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/en/abc5m-seg/b57.mp3",
+        "dur": 30,
+        "hash": "9060480c34c6",
+        "chars": 470
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/en/abc5m-seg/b58.mp3",
+        "dur": 2,
+        "hash": "871f51ffcae5",
+        "chars": 18
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/en/abc5m-seg/b59.mp3",
+        "dur": 20,
+        "hash": "8401abbae66f",
+        "chars": 312
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/en/abc5m-seg/b60.mp3",
+        "dur": 20,
+        "hash": "e9eddb76d020",
+        "chars": 330
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/abc5m-seg/b62.mp3",
+        "dur": 24,
+        "hash": "bd003aee3b62",
+        "chars": 371
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/en/abc5m-seg/b63.mp3",
+        "dur": 29,
+        "hash": "d65f079590a6",
+        "chars": 497
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/abc5m-seg/b65.mp3",
+        "dur": 14,
+        "hash": "94fb8f8cea96",
+        "chars": 208
+      },
+      {
+        "seg": "b66",
+        "src": "public/audio/en/abc5m-seg/b66.mp3",
+        "dur": 22,
+        "hash": "22085747f57d",
+        "chars": 312
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/en/abc5m-seg/b67.mp3",
+        "dur": 21,
+        "hash": "6806a71bb4a1",
+        "chars": 340
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/en/abc5m-seg/b68.mp3",
+        "dur": 29,
+        "hash": "81ee46799cd6",
+        "chars": 475
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/en/abc5m-seg/b70.mp3",
+        "dur": 20,
+        "hash": "38363213032d",
+        "chars": 330
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/en/abc5m-seg/b71.mp3",
+        "dur": 2,
+        "hash": "b814edb50c24",
+        "chars": 29
+      },
+      {
+        "seg": "b72",
+        "src": "public/audio/en/abc5m-seg/b72.mp3",
+        "dur": 13,
+        "hash": "584baa456529",
+        "chars": 223
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/en/abc5m-seg/b73.mp3",
+        "dur": 12,
+        "hash": "588590ac9394",
+        "chars": 186
+      },
+      {
+        "seg": "b74",
+        "src": "public/audio/en/abc5m-seg/b74.mp3",
+        "dur": 18,
+        "hash": "53559c89c63f",
+        "chars": 295
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/en/abc5m-seg/b75.mp3",
+        "dur": 7,
+        "hash": "5302de69b31b",
+        "chars": 102
+      },
+      {
+        "seg": "b76",
+        "src": "public/audio/en/abc5m-seg/b76.mp3",
+        "dur": 20,
+        "hash": "3f1fbdd4823d",
+        "chars": 313
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/en/abc5m-seg/b77.mp3",
+        "dur": 2,
+        "hash": "43663f55be40",
+        "chars": 10
+      },
+      {
+        "seg": "b78",
+        "src": "public/audio/en/abc5m-seg/b78.mp3",
+        "dur": 13,
+        "hash": "f62f2a93ebbe",
+        "chars": 199
+      },
+      {
+        "seg": "b79",
+        "src": "public/audio/en/abc5m-seg/b79.mp3",
+        "dur": 21,
+        "hash": "f85638d916da",
+        "chars": 289
+      },
+      {
+        "seg": "b80",
+        "src": "public/audio/en/abc5m-seg/b80.mp3",
+        "dur": 4,
+        "hash": "37b6573b7169",
+        "chars": 55
+      },
+      {
+        "seg": "b81",
+        "src": "public/audio/en/abc5m-seg/b81.mp3",
+        "dur": 22,
+        "hash": "23c0dec091b1",
+        "chars": 340
+      },
+      {
+        "seg": "b83",
+        "src": "public/audio/en/abc5m-seg/b83.mp3",
+        "dur": 8,
+        "hash": "f637d80a955c",
+        "chars": 121
+      },
+      {
+        "seg": "b84",
+        "src": "public/audio/en/abc5m-seg/b84.mp3",
+        "dur": 23,
+        "hash": "a7015cdf5b61",
+        "chars": 375
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/en/abc5m-seg/b85.mp3",
+        "dur": 18,
+        "hash": "0398f82d31f0",
+        "chars": 277
+      },
+      {
+        "seg": "b86",
+        "src": "public/audio/en/abc5m-seg/b86.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "b88",
+        "src": "public/audio/en/abc5m-seg/b88.mp3",
+        "dur": 11,
+        "hash": "3ee383cbc790",
+        "chars": 168
+      },
+      {
+        "seg": "b89",
+        "src": "public/audio/en/abc5m-seg/b89.mp3",
+        "dur": 10,
+        "hash": "9cf4246836d5",
+        "chars": 161
+      },
+      {
+        "seg": "b90",
+        "src": "public/audio/en/abc5m-seg/b90.mp3",
+        "dur": 16,
+        "hash": "8d58aaa9add5",
+        "chars": 231
+      },
+      {
+        "seg": "b91",
+        "src": "public/audio/en/abc5m-seg/b91.mp3",
+        "dur": 14,
+        "hash": "7eb93c364ca0",
+        "chars": 204
+      },
+      {
+        "seg": "b92",
+        "src": "public/audio/en/abc5m-seg/b92.mp3",
+        "dur": 24,
+        "hash": "18f790a28376",
+        "chars": 369
+      },
+      {
+        "seg": "b93",
+        "src": "public/audio/en/abc5m-seg/b93.mp3",
+        "dur": 17,
+        "hash": "b4803c8ba6be",
+        "chars": 274
+      }
+    ],
+    "duration_sec": 1308
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "32",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  }
+}

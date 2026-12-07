@@ -1,0 +1,123 @@
+{
+  "paper_id": "cyb2r",
+  "locale": "es",
+  "slot": "fig-27-3",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/cyb2r/es/fig-27-3.jpg",
+    "height": 700,
+    "nodes": [
+      {
+        "id": "fpt",
+        "x": 60,
+        "y": 60,
+        "w": 430,
+        "h": 110,
+        "title": "Gobiernos federal, provinciales",
+        "lines": [
+          "y territoriales",
+          "acuerdo de intercambio, septiembre de 2025"
+        ]
+      },
+      {
+        "id": "ccc",
+        "x": 1110,
+        "y": 60,
+        "w": 430,
+        "h": 110,
+        "title": "Centro Canadiense",
+        "lines": [
+          "de Ciberseguridad"
+        ]
+      },
+      {
+        "id": "ab",
+        "x": 560,
+        "y": 290,
+        "w": 480,
+        "h": 130,
+        "title": "Gobierno de Alberta",
+        "lines": [
+          "canal de alertas, monitoreo continuo,",
+          "agentes rojos y azules"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "pasa",
+        "x": 560,
+        "y": 520,
+        "w": 480,
+        "h": 110,
+        "title": "PASA",
+        "lines": [
+          "escaneos pasivos, ayuda para remediar"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "mem",
+        "x": 60,
+        "y": 520,
+        "w": 430,
+        "h": 110,
+        "title": "Miembros de Cyber Alberta",
+        "lines": [
+          "más de 1300, adhesión gratuita"
+        ]
+      },
+      {
+        "id": "open",
+        "x": 1110,
+        "y": 520,
+        "w": 430,
+        "h": 110,
+        "title": "Código abierto",
+        "lines": [
+          "agentes, arneses y método,",
+          "MIT por defecto"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "fpt",
+        "to": "ab",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 230,
+        "label": "compartido en tiempo real",
+        "labelDx": -200,
+        "labelDy": -70
+      },
+      {
+        "from": "ccc",
+        "to": "ab",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 230
+      },
+      {
+        "from": "ab",
+        "to": "pasa"
+      },
+      {
+        "from": "pasa",
+        "to": "mem",
+        "tone": "rust",
+        "label": "hallazgos",
+        "labelDy": -22
+      },
+      {
+        "from": "pasa",
+        "to": "open",
+        "tone": "rust"
+      }
+    ],
+    "note": "LOS MIEMBROS RECIBEN INFORMACIÓN DE ALBERTA, Y ALBERTA RECIBE INFORMACIÓN DE LOS MIEMBROS."
+  },
+  "generated_at": "2026-12-07T05:36:39.004Z",
+  "bytes_jpg": 73148,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

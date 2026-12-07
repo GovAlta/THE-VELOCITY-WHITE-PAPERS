@@ -1,0 +1,208 @@
+{
+  "paper_id": "pl4bx",
+  "locale": "en",
+  "slot": "fig-29-5",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/pl4bx/en/fig-29-5.jpg",
+    "height": 760,
+    "lanes": [
+      {
+        "x": 40,
+        "y": 60,
+        "w": 400,
+        "h": 640,
+        "label": "PEOPLE"
+      },
+      {
+        "x": 495,
+        "y": 60,
+        "w": 480,
+        "h": 640,
+        "label": "THE PUBLISHED LAB"
+      },
+      {
+        "x": 1030,
+        "y": 60,
+        "w": 530,
+        "h": 640,
+        "label": "LAB MACHINES, ALWAYS ON"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "req",
+        "x": 75,
+        "y": 125,
+        "w": 330,
+        "h": 120,
+        "title": "Ministry requester",
+        "lines": [
+          "names the prototype and",
+          "uploads the data pack"
+        ]
+      },
+      {
+        "id": "tester",
+        "x": 75,
+        "y": 330,
+        "w": 330,
+        "h": 120,
+        "title": "Ministry tester",
+        "lines": [
+          "uses the prototype and",
+          "says what is wrong"
+        ]
+      },
+      {
+        "id": "owner",
+        "x": 75,
+        "y": 535,
+        "w": 330,
+        "h": 120,
+        "title": "Lab owner",
+        "lines": [
+          "decides what the agents",
+          "may not decide"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "queue",
+        "x": 530,
+        "y": 125,
+        "w": 410,
+        "h": 120,
+        "title": "Request queue",
+        "lines": [
+          "AI drafts the build brief, the requester",
+          "confirms it, an approver decides"
+        ]
+      },
+      {
+        "id": "proto",
+        "x": 530,
+        "y": 330,
+        "w": 410,
+        "h": 120,
+        "title": "Prototypes",
+        "lines": [
+          "one template, synthetic data,",
+          "checked AI, stand-in systems"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "tickets",
+        "x": 530,
+        "y": 535,
+        "w": 410,
+        "h": 120,
+        "title": "Tickets and Fixes page",
+        "lines": [
+          "one numbered ticket per message,",
+          "a reply on every ticket"
+        ]
+      },
+      {
+        "id": "ops",
+        "x": 1065,
+        "y": 125,
+        "w": 460,
+        "h": 120,
+        "title": "Operations session",
+        "lines": [
+          "Claude Code, restarted by a watchdog",
+          "within 5 minutes if it stops"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "agents",
+        "x": 1065,
+        "y": 330,
+        "w": 460,
+        "h": 120,
+        "title": "Build agents",
+        "lines": [
+          "build, review, test and fix,",
+          "eight or more at a time"
+        ]
+      },
+      {
+        "id": "tick",
+        "x": 1065,
+        "y": 535,
+        "w": 460,
+        "h": 120,
+        "title": "Inbox tick",
+        "lines": [
+          "every 30 minutes: read, sort,",
+          "fix, publish, reply"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "req",
+        "to": "queue",
+        "label": "request",
+        "labelDy": -22
+      },
+      {
+        "from": "queue",
+        "to": "ops",
+        "label": "approved",
+        "labelDy": -22
+      },
+      {
+        "from": "ops",
+        "to": "agents",
+        "label": "briefs",
+        "labelDx": 50
+      },
+      {
+        "from": "agents",
+        "to": "proto",
+        "label": "publishes",
+        "tone": "rust",
+        "labelDy": -22
+      },
+      {
+        "from": "tester",
+        "to": "proto",
+        "label": "tests",
+        "labelDy": -22
+      },
+      {
+        "from": "proto",
+        "to": "tickets",
+        "label": "feedback",
+        "labelDx": 60
+      },
+      {
+        "from": "owner",
+        "to": "tickets",
+        "label": "decisions",
+        "labelDy": -22
+      },
+      {
+        "from": "tickets",
+        "to": "tick",
+        "label": "read",
+        "labelDy": -22
+      },
+      {
+        "from": "tick",
+        "to": "agents",
+        "label": "fixes",
+        "labelDx": 45
+      }
+    ],
+    "note": "THE PROTOTYPES RUN ON SYNTHETIC DATA. NO MINISTRY SYSTEM IS CONNECTED."
+  },
+  "generated_at": "2026-11-22T23:04:41.317Z",
+  "bytes_jpg": 139767,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

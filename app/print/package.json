@@ -1,0 +1,37 @@
+{
+  "name": "velocity-whitepapers-print",
+  "version": "2026.6.0",
+  "private": true,
+  "description": "Velocity White Papers — corpus print engine. Loads the whitepaper site JSON dynamically and renders the full bilingual corpus (papers + appendices) to PDF using the Government of Alberta design system.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/render-corpus.js",
+    "build:en": "node scripts/render-corpus.js --locale=en",
+    "build:fr": "node scripts/render-corpus.js --locale=fr",
+    "build:press": "node scripts/render-corpus.js --profile=press",
+    "build:press:en": "node scripts/render-corpus.js --profile=press --locale=en",
+    "build:press:fr": "node scripts/render-corpus.js --profile=press --locale=fr",
+    "build:covers": "node scripts/render-cover.js",
+    "build:covers:en": "node scripts/render-cover.js --locale=en",
+    "build:covers:fr": "node scripts/render-cover.js --locale=fr",
+    "build:blurb": "node scripts/render-corpus.js --profile=blurb",
+    "build:blurb:en": "node scripts/render-corpus.js --profile=blurb --locale=en",
+    "build:blurb:fr": "node scripts/render-corpus.js --profile=blurb --locale=fr",
+    "build:print": "node scripts/render-cover.js && node scripts/render-corpus.js --profile=blurb",
+    "html": "node scripts/render-corpus.js --html-only",
+    "preview": "node scripts/preview-pages.js",
+    "clean": "node -e \"require('fs').rmSync('output',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^5.2.8",
+    "@fontsource/ibm-plex-mono": "^5.2.7",
+    "pdf-lib": "^1.17.1",
+    "puppeteer": "^23.10.4"
+  },
+  "devDependencies": {
+    "pdf-to-png-converter": "^4.1.1"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "paper_id": "pl4bx",
+  "locale": "es",
+  "slot": "fig-29-5",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/pl4bx/es/fig-29-5.jpg",
+    "height": 760,
+    "lanes": [
+      {
+        "x": 40,
+        "y": 60,
+        "w": 400,
+        "h": 640,
+        "label": "PERSONAS"
+      },
+      {
+        "x": 495,
+        "y": 60,
+        "w": 480,
+        "h": 640,
+        "label": "EL LABORATORIO PUBLICADO"
+      },
+      {
+        "x": 1030,
+        "y": 60,
+        "w": 530,
+        "h": 640,
+        "label": "MÁQUINAS DEL LAB, SIEMPRE ACTIVAS"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "req",
+        "x": 75,
+        "y": 125,
+        "w": 330,
+        "h": 120,
+        "title": "Solicitante del ministerio",
+        "lines": [
+          "nombra el prototipo y",
+          "sube el paquete de datos"
+        ]
+      },
+      {
+        "id": "tester",
+        "x": 75,
+        "y": 330,
+        "w": 330,
+        "h": 120,
+        "title": "Probador del ministerio",
+        "lines": [
+          "usa el prototipo e",
+          "indica qué está mal"
+        ]
+      },
+      {
+        "id": "owner",
+        "x": 75,
+        "y": 535,
+        "w": 330,
+        "h": 120,
+        "title": "Responsable del lab",
+        "lines": [
+          "decide lo que los agentes",
+          "no pueden decidir"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "queue",
+        "x": 530,
+        "y": 125,
+        "w": 410,
+        "h": 120,
+        "title": "Cola de solicitudes",
+        "lines": [
+          "La IA redacta el encargo, el solicitante",
+          "lo confirma, un aprobador decide"
+        ]
+      },
+      {
+        "id": "proto",
+        "x": 530,
+        "y": 330,
+        "w": 410,
+        "h": 120,
+        "title": "Prototipos",
+        "lines": [
+          "una plantilla, datos sintéticos,",
+          "IA verificada, sistemas simulados"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "tickets",
+        "x": 530,
+        "y": 535,
+        "w": 410,
+        "h": 120,
+        "title": "Página de tickets y correcciones",
+        "lines": [
+          "un ticket numerado por mensaje,",
+          "una respuesta en cada ticket"
+        ]
+      },
+      {
+        "id": "ops",
+        "x": 1065,
+        "y": 125,
+        "w": 460,
+        "h": 120,
+        "title": "Sesión de operaciones",
+        "lines": [
+          "Claude Code, reiniciado por un watchdog",
+          "en 5 minutos si se detiene"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "agents",
+        "x": 1065,
+        "y": 330,
+        "w": 460,
+        "h": 120,
+        "title": "Agentes de construcción",
+        "lines": [
+          "construyen, revisan, prueban y corrigen,",
+          "ocho o más a la vez"
+        ]
+      },
+      {
+        "id": "tick",
+        "x": 1065,
+        "y": 535,
+        "w": 460,
+        "h": 120,
+        "title": "Revisión de bandeja",
+        "lines": [
+          "cada 30 minutos: leer, clasificar,",
+          "corregir, publicar, responder"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "req",
+        "to": "queue",
+        "label": "solicitud",
+        "labelDy": -22
+      },
+      {
+        "from": "queue",
+        "to": "ops",
+        "label": "aprobado",
+        "labelDy": -22
+      },
+      {
+        "from": "ops",
+        "to": "agents",
+        "label": "informa",
+        "labelDx": 50
+      },
+      {
+        "from": "agents",
+        "to": "proto",
+        "label": "publica",
+        "tone": "rust",
+        "labelDy": -22
+      },
+      {
+        "from": "tester",
+        "to": "proto",
+        "label": "pruebas",
+        "labelDy": -22
+      },
+      {
+        "from": "proto",
+        "to": "tickets",
+        "label": "comentarios",
+        "labelDx": 60
+      },
+      {
+        "from": "owner",
+        "to": "tickets",
+        "label": "decisiones",
+        "labelDy": -22
+      },
+      {
+        "from": "tickets",
+        "to": "tick",
+        "label": "leer",
+        "labelDy": -22
+      },
+      {
+        "from": "tick",
+        "to": "agents",
+        "label": "corrige",
+        "labelDx": 45
+      }
+    ],
+    "note": "LOS PROTOTIPOS FUNCIONAN CON DATOS SINTÉTICOS. NINGÚN SISTEMA MINISTERIAL ESTÁ CONECTADO."
+  },
+  "generated_at": "2026-12-07T05:37:25.862Z",
+  "bytes_jpg": 154738,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

@@ -1,0 +1,289 @@
+{
+  "paper_id": "mv2ai",
+  "locale": "en",
+  "slot": "fig-36-1",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/mv2ai/en/fig-36-1.jpg",
+    "height": 850,
+    "lanes": [
+      {
+        "x": 40,
+        "y": 60,
+        "w": 300,
+        "h": 700,
+        "label": "CALLERS"
+      },
+      {
+        "x": 380,
+        "y": 60,
+        "w": 720,
+        "h": 700,
+        "label": "MVAI ON CLOUD RUN, MONTRÉAL"
+      },
+      {
+        "x": 1140,
+        "y": 60,
+        "w": 420,
+        "h": 700,
+        "label": "OUTSIDE SERVICES"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "person",
+        "x": 65,
+        "y": 120,
+        "w": 250,
+        "h": 110,
+        "title": "Person",
+        "lines": [
+          "in a browser, signed in",
+          "through the gateway"
+        ]
+      },
+      {
+        "id": "agent",
+        "x": 65,
+        "y": 300,
+        "w": 250,
+        "h": 110,
+        "title": "AI agent",
+        "lines": [
+          "API key, 28 MCP tools",
+          "or the REST API"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "atlas",
+        "x": 65,
+        "y": 480,
+        "w": 250,
+        "h": 110,
+        "title": "Atlas",
+        "lines": [
+          "a service key that acts",
+          "for a named person"
+        ]
+      },
+      {
+        "id": "web",
+        "x": 415,
+        "y": 120,
+        "w": 290,
+        "h": 110,
+        "title": "Web service",
+        "lines": [
+          "app, API and MCP;",
+          "coordinates and joins"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "db",
+        "x": 415,
+        "y": 300,
+        "w": 290,
+        "h": 100,
+        "title": "Job database",
+        "lines": [
+          "jobs, audit log, spend ledger"
+        ]
+      },
+      {
+        "id": "store",
+        "x": 415,
+        "y": 480,
+        "w": 290,
+        "h": 110,
+        "title": "Private storage",
+        "lines": [
+          "one bucket for each person,",
+          "no public access"
+        ]
+      },
+      {
+        "id": "work",
+        "x": 775,
+        "y": 120,
+        "w": 290,
+        "h": 110,
+        "title": "Build workers",
+        "lines": [
+          "up to 20 containers: draft,",
+          "voice, timing, mix, checks"
+        ]
+      },
+      {
+        "id": "render",
+        "x": 775,
+        "y": 330,
+        "w": 290,
+        "h": 110,
+        "title": "Render pool",
+        "lines": [
+          "up to 200 machines, one",
+          "4-second slice each"
+        ]
+      },
+      {
+        "id": "pres",
+        "x": 775,
+        "y": 600,
+        "w": 290,
+        "h": 120,
+        "title": "Presenter track",
+        "lines": [
+          "Verity and Tristan: gates,",
+          "retakes, stitch, render"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "gv",
+        "x": 1175,
+        "y": 110,
+        "w": 350,
+        "h": 85,
+        "title": "Google voices",
+        "lines": [
+          "Montréal, in Canada"
+        ]
+      },
+      {
+        "id": "el",
+        "x": 1175,
+        "y": 215,
+        "w": 350,
+        "h": 85,
+        "title": "ElevenLabs voices",
+        "lines": [
+          "outside Canada"
+        ]
+      },
+      {
+        "id": "cl",
+        "x": 1175,
+        "y": 320,
+        "w": 350,
+        "h": 85,
+        "title": "Claude on Vertex AI",
+        "lines": [
+          "drafting, across the border"
+        ]
+      },
+      {
+        "id": "im",
+        "x": 1175,
+        "y": 425,
+        "w": 350,
+        "h": 85,
+        "title": "Image model",
+        "lines": [
+          "illustrations, outside Canada"
+        ]
+      },
+      {
+        "id": "hf",
+        "x": 1175,
+        "y": 605,
+        "w": 350,
+        "h": 110,
+        "title": "Lip-sync video model",
+        "lines": [
+          "gets the narration audio and one",
+          "starter picture; outside Canada"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "person",
+        "to": "web",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "agent",
+        "to": "web",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "atlas",
+        "to": "web",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "web",
+        "to": "db"
+      },
+      {
+        "from": "web",
+        "to": "work",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "web",
+        "to": "render",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 730
+      },
+      {
+        "from": "web",
+        "to": "pres",
+        "fromSide": "r",
+        "toSide": "l",
+        "mid": 730
+      },
+      {
+        "from": "render",
+        "to": "store",
+        "fromSide": "l",
+        "toSide": "r",
+        "mid": 752,
+        "tone": "rust"
+      },
+      {
+        "from": "work",
+        "to": "gv",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "work",
+        "to": "el",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "work",
+        "to": "cl",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "work",
+        "to": "im",
+        "fromSide": "r",
+        "toSide": "l"
+      },
+      {
+        "from": "pres",
+        "to": "hf",
+        "fromSide": "r",
+        "toSide": "l"
+      }
+    ],
+    "note": "RENDERING AND STORAGE STAY IN CANADA. THE CLASSIFICATION DECIDES WHICH OUTSIDE SERVICES A FILM MAY USE."
+  },
+  "generated_at": "2026-11-22T23:01:41.289Z",
+  "bytes_jpg": 167884,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

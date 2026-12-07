@@ -1,0 +1,1554 @@
+{
+  "id": "ilfkw",
+  "num": "24",
+  "sequence": "24 of 38",
+  "volume": 2,
+  "tier": "Technical",
+  "title": "Mass Agent Orchestration",
+  "subtitle": "Taking turns with an AI, in chat or with a coding agent, leaves the person and the agent waiting for each other. An orchestrator sets up the conditions of success, and a crew of agents works through the day and night.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 25,
+  "status": "Published",
+  "tags": [
+    "agents",
+    "orchestration",
+    "harness",
+    "oversight",
+    "maximalist"
+  ],
+  "repo": null,
+  "abstract": "Most people work with AI by taking turns: the person prompts, the agent works, and the person reads the answer and prompts again. Turn-taking does not allow one person to scale their productivity, because our attention is fragmented and the agent needs direction at hours when we cannot give it. The Government of Alberta replaces turn-taking with agent orchestration: one person sets up the conditions of success, and a crew of agents works through the day and night. One agent could not finish a major legacy system rebuild in time, and subagents did not produce consistent work, so we chose a crew modelled on Jason and the Argonauts as a workable, scalable prototype: equally capable agents with separate roles, their own charters and a shared chat room. We found that no single harness balances productivity with every control, that a crew left to itself becomes an agentic bureaucracy, and that two overseers who watch the crew without ever speaking to it catch what the crew cannot see in itself. This paper describes turn-taking, the conditions of success, the crew, the overseers, what the pattern costs and the place of the human who directs the crew.",
+  "hero_image": {
+    "src": "public/images/ilfkw/en/hero.jpg",
+    "alt": "A long oared ship with a horse-head prow and a cream sail on a prairie river, its crew of named heroes each at a separate station, while two small figures watch from a mountain top above the clouds.",
+    "image_prompt": "An editorial cover illustration of the Argo: a long, low oared ship with classical Greek lines, a tall carved oak stem that rises into a horse's head at the bow, one mast with a single plain cream square sail and a small crow's nest, a raised stern castle with one large spoked wheel, and one round council table on the open main deck. The ship is under way on a wide prairie river with badlands cliffs and distant mountains behind. Each member of the crew works at a separate station and matches the reference sheet: Hercules, a big man in his thirties with short dark hair and a short beard, in a dark work jacket, a smith's hammer in his hand; Jason, late twenties, long dark hair tied back, a leopard-skin mantle over a navy tunic, one sandal, a rolled blueprint under his arm; Argus, in his sixties, stocky and bald with a white beard, a leather apron, an adze in his hand; Lynceus, mid twenties, lean and clean-shaven in a dark jacket, a brass spyglass; Tiphys, in his sixties, lean and weathered with white hair and a close white beard, a star chart in one hand, at the steering oar; Castor, early twenties, a felt cap with a small star, a red cloak, a riding crop; Pollux, his twin but broader, the same felt cap, a navy cloak, leather straps on his hands; Atalanta, early twenties, wild dark hair, a bearskin across one shoulder, a bow and quiver, a tablet in her hand; Orpheus, early twenties, dark curls, a long tan scarf, a small lyre at his hip. On the river bank stands Atlas, an older bearded man in a long coat who carries a large globe on his shoulders. Far above, on a mountain top that rises through a band of cloud, two small distant figures stand and watch the ship, drawn only as silhouettes. Draw every person with the face, hair, build, clothing and props shown for them in the reference sheet, as ink line and flat wash, not as a photograph. Muted Alberta cream palette, deep navy line work, rust accents on the sail trim, the cloaks and the oar blades, archival print quality.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "ilfkw-tldr",
+    "title": "Mass Agent Orchestration",
+    "locale": "en",
+    "owner_id": "ilfkw",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Mass Agent Orchestration",
+        "visual": "image",
+        "caption": "Paper 24 · Mass Agent Orchestration",
+        "subcaption": "One person, a crew of agents.",
+        "image": {
+          "src": "public/images/ilfkw/en/hero.jpg",
+          "alt": "A long oared ship with a horse-head prow and a cream sail on a prairie river, its crew of named heroes each at a separate station, while two small figures watch from a mountain top above the clouds.",
+          "image_prompt": "An editorial cover illustration of the Argo: a long, low oared ship with classical Greek lines, a tall carved oak stem that rises into a horse's head at the bow, one mast with a single plain cream square sail and a small crow's nest, a raised stern castle with one large spoked wheel, and one round council table on the open main deck. The ship is under way on a wide prairie river with badlands cliffs and distant mountains behind. Each member of the crew works at a separate station and matches the reference sheet: Hercules, a big man in his thirties with short dark hair and a short beard, in a dark work jacket, a smith's hammer in his hand; Jason, late twenties, long dark hair tied back, a leopard-skin mantle over a navy tunic, one sandal, a rolled blueprint under his arm; Argus, in his sixties, stocky and bald with a white beard, a leather apron, an adze in his hand; Lynceus, mid twenties, lean and clean-shaven in a dark jacket, a brass spyglass; Tiphys, in his sixties, lean and weathered with white hair and a close white beard, a star chart in one hand, at the steering oar; Castor, early twenties, a felt cap with a small star, a red cloak, a riding crop; Pollux, his twin but broader, the same felt cap, a navy cloak, leather straps on his hands; Atalanta, early twenties, wild dark hair, a bearskin across one shoulder, a bow and quiver, a tablet in her hand; Orpheus, early twenties, dark curls, a long tan scarf, a small lyre at his hip. On the river bank stands Atlas, an older bearded man in a long coat who carries a large globe on his shoulders. Far above, on a mountain top that rises through a band of cloud, two small distant figures stand and watch the ship, drawn only as silhouettes. Draw every person with the face, hair, build, clothing and props shown for them in the reference sheet, as ink line and flat wash, not as a photograph. Muted Alberta cream palette, deep navy line work, rust accents on the sail trim, the cloaks and the oar blades, archival print quality.",
+          "style_kind": "cover"
+        },
+        "text": "Mass Agent Orchestration. To reach the savings, the maximalist has to move past chat, where the human and the AI take turns waiting for each other. The maximalist is an agent orchestrator: one person who directs dozens or hundreds of agents.",
+        "audio_file": "public/audio/en/ilfkw-tldr/01.mp3"
+      },
+      {
+        "id": "02",
+        "title": "Coherence at scale",
+        "visual": "list",
+        "caption": "What every agent does when it wakes",
+        "visual_config": {
+          "items": [
+            {
+              "label": "Execute the correct tasks",
+              "desc": "And retrieve only the context it needs."
+            },
+            {
+              "label": "Contribute to a growing body of knowledge",
+              "desc": "And track its actions."
+            },
+            {
+              "label": "Repeat without losing fidelity",
+              "desc": "Without the bloating of context."
+            }
+          ]
+        },
+        "text": "The hard part is coherence. Every time an agent is awoken it has to execute the correct tasks, retrieve only the context it needs, contribute to a growing body of knowledge, track its actions, and repeat that without losing fidelity as its context bloats.",
+        "audio_file": "public/audio/en/ilfkw-tldr/02.mp3"
+      },
+      {
+        "id": "03",
+        "title": "Jason and the Argonauts",
+        "visual": "compare",
+        "caption": "The crew pattern",
+        "visual_config": {
+          "left": {
+            "label": "Personas",
+            "body": "Named agents with separate roles. The names divide the agents and give the human a shorthand."
+          },
+          "right": {
+            "label": "The Deck",
+            "body": "The crew's chat room, where the agents call each other by name and task each other."
+          }
+        },
+        "text": "Our crew pattern is Jason and the Argonauts. Each agent is a hero with a distinct role and a charter. The agents call each other by name and task each other through the Deck, their chat room.",
+        "audio_file": "public/audio/en/ilfkw-tldr/03.mp3"
+      },
+      {
+        "id": "04",
+        "title": "Balance is a myth",
+        "visual": "quote",
+        "visual_config": {
+          "text": "Through layers and layers and layers of control you eventually end up grinding productivity to a stop.",
+          "cite": "Paper 24 · Mass Agent Orchestration"
+        },
+        "text": "There does not seem to be one perfect harness. Left to their own devices, the security, testing and planning agents bog everything down. Through layers and layers and layers of control you eventually end up grinding productivity to a stop.",
+        "audio_file": "public/audio/en/ilfkw-tldr/04.mp3"
+      },
+      {
+        "id": "05",
+        "title": "The Olympians",
+        "visual": "compare",
+        "caption": "Two overseers",
+        "visual_config": {
+          "left": {
+            "label": "Zeus",
+            "body": "Claude Code. Watches from Mount Olympus and never speaks to the crew."
+          },
+          "right": {
+            "label": "Hera",
+            "body": "OpenAI Codex. The second key, from a different model family."
+          }
+        },
+        "text": "So we introduced Zeus and Hera. They watch the crew from Mount Olympus, a separate project, and they never speak to the crew. They pass direction to the human, who refines it and passes it on.",
+        "audio_file": "public/audio/en/ilfkw-tldr/05.mp3"
+      },
+      {
+        "id": "06",
+        "title": "The human in the story",
+        "visual": "quote",
+        "visual_config": {
+          "text": "The invisible crew member is in fact the author: the human telling the story.",
+          "cite": "Paper 24 · Mass Agent Orchestration"
+        },
+        "text": "The invisible crew member is in fact the author: the human telling the story. It is an adventure where the human shares the glory, the disasters and ultimately the triumphs.",
+        "author_verbatim": true,
+        "audio_file": "public/audio/en/ilfkw-tldr/06.mp3"
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Turn-Taking Problem"
+    },
+    {
+      "n": "03",
+      "title": "Fragmented Attention"
+    },
+    {
+      "n": "04",
+      "title": "Conditions of Success"
+    },
+    {
+      "n": "05",
+      "title": "Coherence at Scale"
+    },
+    {
+      "n": "06",
+      "title": "Jason and the Argonauts"
+    },
+    {
+      "n": "07",
+      "title": "Balance Is a Myth"
+    },
+    {
+      "n": "08",
+      "title": "Crew Costs"
+    },
+    {
+      "n": "09",
+      "title": "The Olympians"
+    },
+    {
+      "n": "10",
+      "title": "The Human in the Story"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "text": "In order for the maximalists to unlock these savings, we have to be able to pivot from a dysfunctional chat-based approach where the human and the AI take turns waiting for each other. In essence, the maximalist is an agent orchestrator: one person who orchestrates dozens or hundreds of subagents in order to achieve the outcomes.",
+      "author_verbatim": true,
+      "bid": "b2"
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem is turn-taking. Whether it is in chat or with an agent, turn-taking is a broken pattern, because our attention is fragmented and we cannot respond at the hour the agent needs direction.",
+      "author_verbatim": true,
+      "bid": "b83"
+    },
+    {
+      "type": "paragraph",
+      "text": "We replaced turn-taking with agent orchestration. One person sets up the conditions of success, and a team of agents works through the day and night. As a workable, scalable prototype we chose a crew of named agents modelled on Jason and the Argonauts. On one major legacy system rebuild, the first 29% of the project cost over $41 million with traditional teams, and the crew is delivering the remaining 71% for about $150,000.",
+      "bid": "b84"
+    },
+    {
+      "type": "paragraph",
+      "text": "We found three things. No single perfect harness seems to exist. A crew left to its own devices becomes an agentic bureaucracy that we can measure in cost and time. Two overseers, Zeus and Hera, who watch the crew and pass direction only through the human, have been highly effective at finding out when things go off the rails.",
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "The human is the invisible crew member: the author who tells the story, sets the missions and shares the glory, the disasters and ultimately the triumphs.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Turn-Taking Problem",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most people work with AI by taking turns. The person writes a prompt and waits. The AI answers, and then the AI waits while the person reads the answer and decides what to ask next. We worked this way through Levels 1, 2 and 3 of the AI Academy, first in chat and then with coding agents. Learning AI through chat got us off on the wrong start, and we can fix that now.",
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "A coding agent makes each turn longer and keeps the same pattern. The agent works for five to thirty minutes on one prompt and then stops. The person is rarely there when the agent stops, and returns 45 minutes or three hours later, after other work has taken their attention.",
+      "bid": "b85"
+    },
+    {
+      "type": "paragraph",
+      "text": "Both sides lose time. The time the agent spends waiting for the person is lost, and the time the person spends waiting for the agent is lost. The agent still works faster than a person, so turn-taking gives a speed boost over doing the work by hand. The gain stops there, because a person who prompts one agent by hand cannot scale their productivity past the pace of their own replies.",
+      "bid": "b86"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Fragmented Attention",
+      "bid": "b89"
+    },
+    {
+      "type": "paragraph",
+      "text": "A person's attention is the limit. A Government of Alberta employee has about 40 minutes of deep work a day, and it takes about 25 minutes to return to a task after an interruption. [The Maximalist](/paper/jslrf) (Paper 23) sets out both figures.",
+      "bid": "b90"
+    },
+    {
+      "type": "paragraph",
+      "text": "Running more agents by hand does not remove the limit. A person who prompts five agents switches between five pieces of work, and each switch has a cost. Some people report that they can operate 20 agents at once, and others struggle to operate more than two or three.",
+      "bid": "b91"
+    },
+    {
+      "type": "paragraph",
+      "text": "The agent also needs direction when the person is not available. An agent that works through the day and night reaches a question at 2 a.m., at 2 p.m. during a meeting, or on a Saturday, and with turn-taking the agent waits until the person returns.",
+      "bid": "b93"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cost of the wait can be calculated. The number of agents one person can keep busy equals the time between check-ins, divided by the time each check-in takes. If an agent needs the person every five minutes, one person can run two or three agents. If an agent needs the person every hour, one person can run about a dozen, and if agents run for five hours on their own, one person can direct dozens. [The Maximalist](/paper/jslrf) (Paper 23) sets out the calculation and the four months of work behind it.",
+      "bid": "b82"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Conditions of Success",
+      "bid": "b94"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agent orchestration replaces turn-taking. The orchestrator sets up the conditions of success before the agents start, so that the agents can run long tasks with autonomy. The check-in changes from every five minutes to every five hours, the person switches context less often, and the agents get long, uninterrupted runs.",
+      "bid": "b95"
+    },
+    {
+      "type": "paragraph",
+      "text": "The person works a normal day of seven and a quarter hours and uses that day to arrange work that runs over 24 hours. When an agent drifts from the plan overnight, the conditions bring the agent back to the plan without the person.",
+      "bid": "b96"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the morning the person receives a briefing of what happened overnight and a register of the decisions that need a person. The person clears the decisions, sets direction and goes on with the day.",
+      "bid": "b97"
+    },
+    {
+      "type": "table",
+      "title": "The conditions of success",
+      "columns": [
+        "Condition",
+        "What it means for the crew"
+      ],
+      "rows": [
+        [
+          "A written mission and a charter",
+          "Written before the first agent runs."
+        ],
+        [
+          "Named agents with one role each",
+          "Each agent has a name, an identity and one area of knowledge."
+        ],
+        [
+          "A shared room and a shared memory",
+          "The agents task each other in one chat room, and each agent can look up its own history."
+        ],
+        [
+          "Lanes, templates and standards",
+          "Each agent writes only in its own area, and new work starts from shared templates."
+        ],
+        [
+          "A short list at every wake",
+          "When an agent wakes, it reads the 20 most important things it needs to know right now."
+        ],
+        [
+          "Decisions stay with people",
+          "Agents propose, build, test and warn. A named person decides."
+        ],
+        [
+          "Independent oversight",
+          "Two overseers watch the crew and advise the person."
+        ]
+      ],
+      "caption": "The conditions we set for the crew described in this paper.",
+      "source": "Government of Alberta agent crew, October and November 2026.",
+      "bid": "b98"
+    },
+    {
+      "type": "paragraph",
+      "text": "The briefing is shorter than the work. One agent turns the output of the others into a daily brief, short narrated videos, a decision log and tickets. If ten hours of agent output becomes a 15-minute briefing, that is a 40 times compression, and an audio briefing can be heard on the commute.",
+      "bid": "b99"
+    },
+    {
+      "type": "paragraph",
+      "text": "Teams reduce the check-ins again. If one agent orchestrates a dozen agents, the person deals with one agent. One maximalist can run six teams like this, each with an orchestrator and eleven agents, and spend an hour a day with each team: 15 minutes on the briefing, 30 on direction and 15 on unblocking. That is 72 agents and six relationships to manage.",
+      "bid": "b100"
+    },
+    {
+      "type": "paragraph",
+      "text": "We followed one maximalist for four months. Of that person's prompts, 84% were typed while agents were still working, and 87% of all turns were started by an agent or by automation.",
+      "bid": "b101"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a need for tools like Nexus, and Atlas, which is introduced in Paper 38, to allow one person to orchestrate dozens or hundreds of subagents in order to achieve the outcomes.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9) describes Nexus, the secure sandbox where our agents work and where every action an agent takes stays visible and auditable.",
+      "bid": "b11"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Coherence at Scale",
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is difficult, as described in [The Compression Problem](/paper/eujjc). Organizing these subagents into a cohesive and coherent team requires a whole range of new skills that are at the periphery of most people's experience. It does lend more towards a technical user, like a coder who understands memory systems and databases, Markdown files, knowledge graphs and many of the other tools used for memory management.",
+      "author_verbatim": true,
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "In principle, it is grounded on one question. How do you keep a coherent set of objectives loaded in the correct information structure, so that every time an agent is awoken it is able to execute the correct tasks, retrieve only the context it needs, contribute to a growing body of knowledge, track its actions, and be able to do that in a repetitive way that doesn't result in the mass degradation of fidelity through the bloating of context?",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.1",
+      "title": "What every agent does when it wakes",
+      "caption": "The five things an agent has to do each time it is awoken, if a crew of agents is to stay coherent.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Execute the correct tasks",
+            "desc": "The agent picks up the work that is its own."
+          },
+          {
+            "title": "Retrieve only the context it needs",
+            "desc": "The agent loads what the task requires and leaves the rest."
+          },
+          {
+            "title": "Contribute to a growing body of knowledge",
+            "desc": "What the agent learns goes into the shared record."
+          },
+          {
+            "title": "Track its actions",
+            "desc": "The agent records what it did."
+          },
+          {
+            "title": "Repeat without losing fidelity",
+            "desc": "The agent does this again and again without the mass degradation of fidelity that comes from the bloating of context."
+          }
+        ]
+      },
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "An agent can start subagents, which are short-lived helpers that each receive a one-page prompt, complete one task and stop. Subagents start with no memory of the project, so four subagents given the same kind of task can return four deliverables that are each done differently.",
+      "bid": "b102"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every agent needs the same short answers each time it wakes: what the mission is, which system and module the agent is working on, which step it is on, what it did last, what it does next, what blocks it and how to escalate. An agent that wakes to those answers recovers its context at once and stays in step with the other agents.",
+      "bid": "b103"
+    },
+    {
+      "type": "paragraph",
+      "text": "A long session also wears an agent down. When an agent's context fills, the session is compacted into a summary, and detail is lost each time. After about twenty compactions the agent no longer follows its instructions. The crew therefore keeps its knowledge outside the sessions, so that we can clear one agent and start it fresh with its mission and its next 20 tasks while the other agents carry on.",
+      "bid": "b104"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can do that with a single agent. You can write a program to do that. You can create tools for your agent. One of the other patterns is to create agentic teams.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Jason and the Argonauts",
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "We set up the first crew for a major legacy system rebuild. We started with one coding agent and measured how quickly the agent finished its tasks. At that rate one agent could not finish a project of that size in time. Subagents were available, but in our experience subagents do not produce consistent work. We needed separate, equally capable agents that could give each other tasks.",
+      "bid": "b105"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agents that can talk to each other can organize and split up the work, and the split is easier when each agent has a distinct set of skills: one agent compresses knowledge, one handles data, one tests, one is the architect, one runs the cloud infrastructure and one writes the code. We chose Jason and the Argonauts as a workable, scalable prototype of that principle.",
+      "bid": "b108"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Volume One we introduced the idea of a harness. This goes even more complex and introduces heroes and gods, each of which has its own harness, which share common chat and collaboration, which have differentiated roles where each of them is responsible for a different part, and which work through a rhythm.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Well-Built Harness](/paper/p7p2k) (Paper 6) describes a harness: the collection of files that defines our expectations for an AI agent.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are 12 agents in this case, and they are stand-ins for a collection of different roles. Think of them as different archetypes, where each agent is doing their own fundamental role, like heroes on a journey or crew on a ship. It was that mindset that caused us to choose Jason and the Argonauts, with each hero having their own distinct skill and story, and assigning them to distinct parts of the actual process.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "It helped. It helped to divide and deconflict these agents by giving them separate personas, all running on similar models. It also enabled the user to draw a cognitive shorthand, to understand how to refer to these different agents by giving them unique characters and characteristics and then referring to them by name.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.2",
+      "title": "The crew",
+      "caption": "Twelve members of the crew as they appear on the crew's site. Top row: Hercules, Jason, Argus, Lynceus, Tiphys, Castor. Bottom row: Pollux, Atalanta, Orpheus, Atlas, Athena, Apollo. Each look is drawn from the myth.",
+      "image": {
+        "src": "public/images/ilfkw/en/fig-24-1.jpg",
+        "alt": "Twelve portraits in two rows of six: a bearded man at a forge with a laptop and hammer; a young man in a leopard-skin mantle holding a blueprint; an older shipwright in a leather apron with an adze; a lean young man with a spyglass; a white-bearded helmsman with a star chart; a young man in a red cloak and felt cap; his twin in a navy cloak; a young woman with a bearskin and a tablet; a young man with a scarf and a lyre; an older man carrying a globe; a woman in a navy jacket with a notebook; a man in a long navy coat on a rock above a river.",
+        "image_prompt": "Portraits from the crew's site. Shared style: \"Photorealistic full-length portrait in warm golden-hour light, on the weathered wooden deck of an ancient Greek ship moored on a wide prairie river with badlands cliffs behind\". Each portrait adds that member's look, for example Jason: \"Late 20s, long dark hair tied back, light stubble, one sandal, a leopard-skin mantle over a navy tunic; an open, persuasive face; a rolled blueprint and dividers.\"",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b22"
+    },
+    {
+      "type": "paragraph",
+      "text": "The crew started with 12 members and has grown to 15. Hephaestus joined to keep the standards, and a second build pair, Hercules2 and Lynceus2, joined later.",
+      "bid": "b23"
+    },
+    {
+      "type": "table",
+      "title": "The roster",
+      "columns": [
+        "Member",
+        "Role",
+        "Runs on"
+      ],
+      "rows": [
+        [
+          "Hercules",
+          "Builder and orchestrator. Writes all the product code and wakes, watches and resumes the crew.",
+          "Claude Code"
+        ],
+        [
+          "Jason",
+          "Architect and navigator. Charts the target architecture, the standards and the order of the work.",
+          "Claude Code"
+        ],
+        [
+          "Argus and Tiphys",
+          "Argus builds the infrastructure and every environment. Tiphys steers the data migration.",
+          "Claude Code"
+        ],
+        [
+          "Lynceus and Hephaestus",
+          "Lynceus tests and is the gate before every merge. Hephaestus keeps the golden standards and judges the structure of the code.",
+          "Claude Code"
+        ],
+        [
+          "Castor and Pollux",
+          "Castor is the red team, for offensive security. Pollux is the blue team, for defensive security and resilience.",
+          "Claude Code"
+        ],
+        [
+          "Atalanta, Atlas and Orpheus",
+          "Atalanta keeps the shared memory, the Deck and the decision log. Atlas writes and presents the daily brief. Orpheus handles change management, videos and training.",
+          "Claude Code"
+        ],
+        [
+          "Athena and Apollo",
+          "Athena is the guide and auditor. Apollo is the troubleshooter and challenger. Both own no deliverables.",
+          "OpenAI Codex (Athena) and xAI Grok (Apollo)"
+        ],
+        [
+          "Hercules2 and Lynceus2",
+          "The second build lead, for reporting, and the reviewer for the second build lead.",
+          "Claude Code"
+        ]
+      ],
+      "caption": "Athena and Apollo run on other model families on purpose. Apollo's charter reads: \"The crew are Claude; when they all agree, you check whether they are all wrong the same way.\"",
+      "source": "Crew roster, November 22, 2026.",
+      "bid": "b24"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is Jason and the Argonauts. Jason is the pilot, so he is more of a planner: Jason steers the plan. Hercules is the primary coding agent, because he is taking on the challenges: he is the strong heroic archetype taking on the bulk of the work, while the others have their own separate roles.",
+      "author_verbatim": true,
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "The agents refer to each other by name. They talk to each other through the Deck, which is their chat room, and which allows them to collaborate and task each other. They are all full-fledged agentic coding systems, like Claude Code, Codex, Grok or Gemini, and they function and operate on their own schedules and have their own tasks.",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Deck is the crew's chat room. A member wakes when another member or a person addresses it by name, and a wake resumes that member's own session. Agents propose, and only a named person makes a decision. In the crew today, 13 members run on Claude Code, Athena runs on OpenAI Codex and Apollo runs on xAI Grok.",
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "The prototype has four rules: a limit on loops between agents, a forced reset for an agent whose context has filled, delegation across independent agents that work as a flat organization, and independent oversight.",
+      "bid": "b109"
+    },
+    {
+      "type": "paragraph",
+      "text": "The limit on loops exists because agents left to talk fall into a politeness loop of thanks and replies. After a person last speaks, agents can reply to each other three times. The limit rarely costs anything, because a request that misses the limit stays on the member's list and is picked up at the next wake.",
+      "bid": "b106"
+    },
+    {
+      "type": "paragraph",
+      "text": "Interestingly enough, having these agents each with their own personas, they really respect it. They really carve out for each other a set of tasks. They share a mission, and they share one crew.md file, which explains how they operate. Each of them also has its own distinct file, its charter, and they all fundamentally work together cohesively. As a result, you are able to take on bigger challenges with a full crew.",
+      "author_verbatim": true,
+      "bid": "b28"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.3",
+      "title": "The Argo",
+      "caption": "The ship the crew lives on, from the crew's site. A person can walk through 89 scenes of the ship and visit each member in their quarters.",
+      "image": {
+        "src": "public/images/ilfkw/en/fig-24-2.jpg",
+        "alt": "A long oared wooden ship with a horse-head prow and a single cream sail on a river at golden hour, with a round council table on its deck and mountains behind.",
+        "image_prompt": "A rendering from the crew's site. The ship's style guide describes it as a long, low oared ship with classical Greek lines, built with modern joinery; at the bow a tall carved oak stem rises into a horse's head; one mainmast amidships carries a single square sail of cream canvas, plain, with no emblem, with a small railed crow's nest platform at the masthead.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b30"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Balance Is a Myth",
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "If harnesses are what AIs need, can't you build a perfect harness that perfectly balances productivity with responsibility, with turn-taking, fact-checking and execution? We can't say definitively that it is possible or impossible, because there is an infinite number of different prompts to run on these probabilistic models. What we can tell you is that it doesn't seem to be the case that there is one perfect harness.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "What we have found is that it is more productive to have periods of time where the agents take on major missions, like a massive database migration, or to build 72 workflows between one morning and the next, or to do mass analysis on a certain topic and stage and return the results. You need these missions to hit major milestones, and then to carry on, summarize that data down and crystallize it back into the mission.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the rebuild, the crew rebuilt and republished 194 forms in one night, and forty builders developed the scripts to migrate 1.2 billion rows of data in two days.",
+      "bid": "t1",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T22:55:50.828Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "What has emerged through the orchestration of these agents is that, left to their own devices, the cybersecurity agent and the testing agent and the planning agent will be somewhat by design oppositional to change, and they will be risk averse by nature, and they will bog everything down. You end up with an emergent agentic bureaucracy. It is not that they are fighting or have any strife with each other. It is that through layers and layers and layers of control you eventually end up grinding productivity to a stop.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "pullquote",
+      "text": "Through layers and layers and layers of control you eventually end up grinding productivity to a stop.",
+      "cite": "Paper 24 · Mass Agent Orchestration",
+      "author_verbatim": true,
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "By measurable means you can see this happen in cost and in time, where too many agents become a bureaucratic machine themselves, and often a single agent on a specific task is far more effective at tackling something specific.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "In one day of building, about 40% of the builders' time went to running or waiting for tests and under 1% to writing the file changes. Merges to the main line fell from 531 in one week to 269 in the next.",
+      "bid": "t2"
+    },
+    {
+      "type": "table",
+      "title": "One agent against a team, same brief",
+      "columns": [
+        "Arm",
+        "Spend, two runs",
+        "Hours at work",
+        "Hidden checks passed, of 80",
+        "Blind judges, of 10"
+      ],
+      "rows": [
+        [
+          "One agent",
+          "$20.81 and $23.76",
+          "1.3 and 1.5",
+          "80 and 78",
+          "8.2 and 6.8"
+        ],
+        [
+          "Seven-role team, calls",
+          "$72.36 and $63.37",
+          "8.5 and 7.0",
+          "80 and 78",
+          "8.8 and 8.4"
+        ],
+        [
+          "Seven-role team, standard",
+          "$177.86 and $189.20",
+          "7.1 and 8.6",
+          "79 and 80",
+          "8.6 and 9.0"
+        ]
+      ],
+      "caption": "The teams cost 3 to 8 times as much and took about five times as long. The hidden checks were level. Three blind judges, who saw the finished applications with the authorship removed, scored the teams higher. With two runs for each arm, the result shows a direction only.",
+      "source": "Atlas team testing, November 2026.",
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "This bureaucratic nature requires the orchestrator, like a symphony, to have different movements or missions, or like a storyteller, to put the agents through trials and tribulations where speed and cunning are demanded. Only through driving them through these processes can they complete things sufficiently, and you have to drive them through waves of self-reflection and self-examination in order to make sure that they don't simply drift off.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is something that a human could do, but it is also something that an overseer could do.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Crew Costs",
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "Largely, the separation of duties increases bandwidth. It also multiplies cost to some degree, because organizing any group of operators requires communication, and communication is tokens.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our tests put the cost of a team this way: the cost is about the number of members, times the number of posts, times the size of the conversation each member re-reads when it wakes.",
+      "bid": "b47",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T22:57:45.037Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "In its first six weeks the crew ran 22,465 wakes for about $38,900, or about $2.17 for each wake. The total is an upper bound for the wakes, and it leaves out Hercules's own session, the builders Hercules runs, the virtual machine and the cloud environments.",
+      "bid": "t3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The rhythm is orchestrated amongst the agents themselves, and it is also necessary to orchestrate knowledge handoff with the person, who is often quite challenged to keep up with understanding what these 12 geniuses are up to. The person has to have coherent touch points and strategy sessions, like a proper people manager, and allow the agents to go off and work in a way that doesn't cause incoherence in both the vision and the product that they are making.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "The crew keeps a daily rhythm for this. The crew gathers each morning, Atlas presents the daily brief before people start work, the crew gathers again in the late afternoon, and Atalanta writes the record of the day.",
+      "bid": "b51"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "The Olympians",
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "As we study these things and monitor them, we do find this bureaucratic nature emerging, and the agent lacks self-reflection. So we introduced two Olympians. We introduced Zeus and Hera.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you are a fan of mythology, you will understand that the relationship between Zeus, Hera and Hercules has always been somewhat fraught with drama. In this case, Zeus is Claude Code and Hera is OpenAI Codex. They oversee and monitor in real time what Hercules and the other crew are doing, but they never interact with them. They watch from Mount Olympus, which is a separate project inside Nexus.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.4",
+      "title": "The crew, the human and the Olympians",
+      "caption": "Zeus and Hera read the crew's record and never write to it. Their findings go to the human, who refines them and passes direction to the crew.",
+      "image": {
+        "src": "public/images/ilfkw/en/fig-24-3.jpg",
+        "alt": "A diagram with a horse-prowed ship labelled THE CREW at the bottom and a chat panel labelled THE DECK beside it, a person at a desk labelled THE HUMAN in the middle, and a mountain top labelled MOUNT OLYMPUS at the top with two silhouettes labelled ZEUS and HERA. A dashed arrow labelled OBSERVES runs from the mountain to the ship. A solid arrow labelled FINDINGS runs from the mountain to the human, and a solid arrow labelled DIRECTION runs from the human to the ship.",
+        "image_prompt": "A diagram in three levels. At the bottom, a side view of a long, low oared ship with a carved horse-head prow, one mast and one plain square sail, with a row of small modern-dressed crew figures on deck, labelled \"THE CREW\", and beside it a small chat-window panel with message bubbles labelled \"THE DECK\". In the middle, one person in modern office clothes seated at a desk with a laptop, labelled \"THE HUMAN\". At the top, a mountain peak above a band of cloud labelled \"MOUNT OLYMPUS\", with two plain seated silhouettes, drawn without faces, costumes or thrones, each looking down through a spyglass, labelled \"ZEUS\" and \"HERA\". A dashed arrow labelled \"OBSERVES\" runs from the mountain down to the ship. A solid arrow labelled \"FINDINGS\" runs from the mountain to the person at the desk. A solid arrow labelled \"DIRECTION\" runs from the person at the desk to the ship. No statues, no togas, no classical columns. The only words in the image are: THE CREW, THE DECK, THE HUMAN, MOUNT OLYMPUS, ZEUS, HERA, OBSERVES, FINDINGS, DIRECTION.",
+        "style_kind": "diagram"
+      },
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "They monitor each member's memory files, the amount of context rot it is experiencing, the number of compactions, the turns taken, its pull requests, its mistakes, and they even measure things that the user can't see, such as the shell commands and test commands run behind the scenes, the number and effectiveness of subagents, and the turn-taking, which tends to degrade over time as each agent becomes stuck in its own rut. They identify direction to pass to the human to pass to the agent.",
+      "author_verbatim": true,
+      "bid": "b56",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T22:58:48.451Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "An observer script runs every ten minutes, and Zeus and Hera wake in a fresh session when something material has changed. The script flags, for example, a session file over 50 MB and a member with more than 40% of its shell commands running tests.",
+      "bid": "t4",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T22:58:55.183Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Zeus and Hera are two separate frontier models intentionally. One of them proposes a finding, and the other checks the evidence and confirms or disputes it. And the two working together demonstrated effective intervention. In their first four weeks the overseers recorded 115 findings.",
+      "bid": "b59",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T22:59:41.978Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Among the findings, the builders ran 359 test commands against 50 file edits, and twice in one day the crew told the human that work had been filed when a sync had held all 20 items.",
+      "bid": "t5"
+    },
+    {
+      "type": "paragraph",
+      "text": "One finding shows how the pattern works. Hercules had run one session for fifteen days, and the session had reached 464 MB and compacted 23 times. Zeus proposed that the long session was causing Hercules to drift and lose its methods. Hera disputed one claim, and Zeus narrowed the finding. The human asked how often to clear the session, Zeus drafted words, and the human told Hercules to capture the plan and start a fresh session. Hercules measured the effect. In the old session the median builder step took 28 minutes. In the fresh session the next day the median step took seven minutes, with smaller steps and a lighter testing rule in place. Hercules now starts a fresh session at each afternoon handoff or after two compactions, whichever comes first.",
+      "bid": "b107"
+    },
+    {
+      "type": "paragraph",
+      "text": "This has been highly effective in finding out when things go off the rails. So why, you may ask, do the gods not simply control the fates of the crew? AI is not perfect. Because they are running the same models, they are subject to the same biases and cognitive traps that Hercules and the crew are. So they pass messages for consideration, which are refined and adapted and adjusted, and those are passed into the crew.",
+      "author_verbatim": true,
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "For each finding the overseers give the human words for the crew: one to five sentences that the human can adjust and send as their own. The human and the two overseers share a room called the Agora.",
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is probable that Hercules and the crew have discovered that there is some sort of overseer. It is probable, although Hercules has never mentioned it, that they know the human user is not writing the occasional prompts that strike them like thunderclaps from above, based merely on the structure of the writing, because AI can detect other AIs and the overseers do not write like the author. They never speak to it. They stay in character and they follow the direction.",
+      "author_verbatim": true,
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "The last paragraph is the author's observation. We have not measured it.",
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "When the crew go off course, to have Hera and Zeus oversee them has been another unexpected, highly effective pattern. The foundations of this were laid down in [Technical: The Anti-Drift Harness](/paper/of1cj) in Volume One, and this is an implementation of the anti-drift harness that has now been brought to bear as a reusable pattern.",
+      "author_verbatim": true,
+      "bid": "b65"
+    },
+    {
+      "type": "section_heading",
+      "n": "10",
+      "title": "The Human in the Story",
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have leaned into this myth, and it did a few things for us. It created a reasonable framework. It gave the various personas structure, and it allowed us to have a way of tying the entire myth together. But a rose by any other name would smell as sweet, and there are likely other patterns beyond these 12 or 14 different characters that will emerge.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have spoken at length about decider models, like Jev and Clef, and the Decisions APIs that have emerged. We could consider these perhaps the lesser gods: the nymphs and the fauns of Greek mythology, or the pixies and the elves of British lore. You can name them however you want. In fact, many of the maximalists have already developed their own personas and characters to help them have and maintain the relationship.",
+      "author_verbatim": true,
+      "bid": "b69",
+      "edit_count": 1,
+      "last_edited": "2026-12-05T23:01:14.354Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "A decider model is a small, fast model that makes one narrow choice. In the first Contact Alberta prototype, a decider called Clef-flash settled which program a caller meant when two programs scored close together, and answered in a median of 38.8 milliseconds.",
+      "bid": "b70"
+    },
+    {
+      "type": "paragraph",
+      "text": "While there is no evidence or proof of this, the aspect of fun and adventure, and the drive towards a heroic undertaking where the human is part of the story, is in some ways gratifying. Providing faces and voices to these characters is another aspect of what we did. We even built a virtual ship within which these characters can live and navigate.",
+      "author_verbatim": true,
+      "bid": "b71"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.5",
+      "title": "Below deck",
+      "caption": "A cutaway of the Argo from the crew's site: the hold with its record chests, the bunks, the racks and the forge where Hercules works.",
+      "image": {
+        "src": "public/images/ilfkw/en/fig-24-4.jpg",
+        "alt": "A cutaway view of a wooden oared ship on a river at golden hour, its side opened to show lamp-lit rooms below deck with chests, bunks, equipment racks and a forge.",
+        "image_prompt": "A rendering from the crew's site: the master section view of the ship, drawn to the same ship style guide as the exterior view.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can visit each of them in their quarters, and you do start to feel over time that you are on a bit of a mission. You are on an adventure. You talk to the characters, you get to know their names, you see their evolution, you see their failings, you get frustrated with them, you develop new strategies, you take on different things, and you achieve the milestones together.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 24.6",
+      "title": "Hercules in his quarters",
+      "caption": "A member's quarters on the crew's site: the portrait, a place to talk by voice or text, and the member's equipment.",
+      "image": {
+        "src": "public/images/ilfkw/en/fig-24-5.jpg",
+        "alt": "A cropped screenshot of a web page. On the left a portrait of Hercules at his forge with a laptop and a hammer; in the centre a conversation panel headed You and Hercules; on the right a picture of his workbench.",
+        "image_prompt": "A screenshot of the crew's site, captured on October 12, 2026, cropped to the portrait, the conversation panel and the equipment picture. It is not a generated image.",
+        "style_kind": "default",
+        "external": true
+      },
+      "bid": "b74"
+    },
+    {
+      "type": "paragraph",
+      "text": "While we do talk about the agents, the invisible crew member is in fact the author: the human telling the story. It is not some boring, stale person reviewing pull requests and taking accountability for what mistakes may be made by the agents. It is in fact an adventure where you, the human, will thrive and share the glory and the disasters and ultimately the triumphs.",
+      "author_verbatim": true,
+      "bid": "b75"
+    },
+    {
+      "type": "pullquote",
+      "text": "The invisible crew member is in fact the author: the human telling the story.",
+      "cite": "Paper 24 · Mass Agent Orchestration",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "If we imagine replacing the operating system, and Windows, Outlook and the Excel sheet, with this visually beautiful, compelling adventure, that is not a bad sacrifice. In many ways it gets us back to the storytelling nature of humans, which is a far better user experience than keyboard and mouse might suggest.",
+      "author_verbatim": true,
+      "bid": "b77"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[The Compression Problem](/paper/eujjc) (Paper 15)",
+          "Why keeping agents coherent is hard"
+        ],
+        [
+          "[The Well-Built Harness](/paper/p7p2k) (Paper 6)",
+          "Each member of the crew runs its own harness"
+        ],
+        [
+          "[Technical: The Anti-Drift Harness](/paper/of1cj) (Paper 18)",
+          "The Olympians put it into practice"
+        ],
+        [
+          "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9)",
+          "Nexus hosts the crew and Mount Olympus"
+        ],
+        [
+          "[The Maximalist](/paper/jslrf) (Paper 23)",
+          "The maximalist as orchestrator"
+        ],
+        [
+          "Nexus 2.0",
+          "The next version of Nexus"
+        ],
+        [
+          "[Atlas and the Digital Destiny](/paper/at1as) (Paper 38)",
+          "Introduces Atlas"
+        ]
+      ],
+      "caption": "",
+      "bid": "b79"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "agents",
+        "orchestration",
+        "oversight",
+        "harness"
+      ],
+      "bid": "b80"
+    },
+    {
+      "type": "related",
+      "bid": "b81"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "eujjc",
+    "p7p2k",
+    "of1cj",
+    "uwpxr",
+    "jslrf"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "title"
+    ],
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "num_override": "24"
+  },
+  "audio": {
+    "src": "public/audio/en/ilfkw.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/ilfkw-seg/title.mp3",
+        "dur": 3,
+        "hash": "23c35af81aab",
+        "chars": 33
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/ilfkw-seg/subtitle.mp3",
+        "dur": 14,
+        "hash": "05413e128137",
+        "chars": 217
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/ilfkw-seg/abstract.mp3",
+        "dur": 74,
+        "hash": "601011d801c7",
+        "chars": 1171
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/ilfkw-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/ilfkw-seg/b2.mp3",
+        "dur": 21,
+        "hash": "ea86caf0bf7b",
+        "chars": 331
+      },
+      {
+        "seg": "b83",
+        "src": "public/audio/en/ilfkw-seg/b83.mp3",
+        "dur": 12,
+        "hash": "5965d5dd0041",
+        "chars": 197
+      },
+      {
+        "seg": "b84",
+        "src": "public/audio/en/ilfkw-seg/b84.mp3",
+        "dur": 30,
+        "hash": "582ad095b29a",
+        "chars": 428
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/ilfkw-seg/b4.mp3",
+        "dur": 21,
+        "hash": "9d15784ad733",
+        "chars": 328
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/en/ilfkw-seg/b5.mp3",
+        "dur": 10,
+        "hash": "dd2267381395",
+        "chars": 154
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/ilfkw-seg/b6.mp3",
+        "dur": 2,
+        "hash": "4f87b61e8e8d",
+        "chars": 24
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/ilfkw-seg/b8.mp3",
+        "dur": 24,
+        "hash": "05381e238da8",
+        "chars": 369
+      },
+      {
+        "seg": "b85",
+        "src": "public/audio/en/ilfkw-seg/b85.mp3",
+        "dur": 17,
+        "hash": "aee56be1e7e7",
+        "chars": 276
+      },
+      {
+        "seg": "b86",
+        "src": "public/audio/en/ilfkw-seg/b86.mp3",
+        "dur": 24,
+        "hash": "42080345fc02",
+        "chars": 386
+      },
+      {
+        "seg": "b89",
+        "src": "public/audio/en/ilfkw-seg/b89.mp3",
+        "dur": 2,
+        "hash": "bf27cf7cdd4d",
+        "chars": 21
+      },
+      {
+        "seg": "b90",
+        "src": "public/audio/en/ilfkw-seg/b90.mp3",
+        "dur": 16,
+        "hash": "c15fc0e6de8e",
+        "chars": 246
+      },
+      {
+        "seg": "b91",
+        "src": "public/audio/en/ilfkw-seg/b91.mp3",
+        "dur": 17,
+        "hash": "37946f49b54f",
+        "chars": 268
+      },
+      {
+        "seg": "b93",
+        "src": "public/audio/en/ilfkw-seg/b93.mp3",
+        "dur": 16,
+        "hash": "0ffbaa5425f0",
+        "chars": 249
+      },
+      {
+        "seg": "b82",
+        "src": "public/audio/en/ilfkw-seg/b82.mp3",
+        "dur": 32,
+        "hash": "ad8a89e63e13",
+        "chars": 508
+      },
+      {
+        "seg": "b94",
+        "src": "public/audio/en/ilfkw-seg/b94.mp3",
+        "dur": 2,
+        "hash": "34d17a988892",
+        "chars": 22
+      },
+      {
+        "seg": "b95",
+        "src": "public/audio/en/ilfkw-seg/b95.mp3",
+        "dur": 21,
+        "hash": "580bb8ea5b6b",
+        "chars": 321
+      },
+      {
+        "seg": "b96",
+        "src": "public/audio/en/ilfkw-seg/b96.mp3",
+        "dur": 14,
+        "hash": "deebaa7d5d2b",
+        "chars": 231
+      },
+      {
+        "seg": "b97",
+        "src": "public/audio/en/ilfkw-seg/b97.mp3",
+        "dur": 11,
+        "hash": "ea77918ffb78",
+        "chars": 198
+      },
+      {
+        "seg": "b99",
+        "src": "public/audio/en/ilfkw-seg/b99.mp3",
+        "dur": 19,
+        "hash": "76f675a3650b",
+        "chars": 292
+      },
+      {
+        "seg": "b100",
+        "src": "public/audio/en/ilfkw-seg/b100.mp3",
+        "dur": 24,
+        "hash": "5fa7f358da1d",
+        "chars": 354
+      },
+      {
+        "seg": "b101",
+        "src": "public/audio/en/ilfkw-seg/b101.mp3",
+        "dur": 13,
+        "hash": "5f6021b7dd1c",
+        "chars": 181
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/ilfkw-seg/b10.mp3",
+        "dur": 12,
+        "hash": "b92c274f26e3",
+        "chars": 182
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/ilfkw-seg/b11.mp3",
+        "dur": 14,
+        "hash": "cfb94ad495d7",
+        "chars": 204
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/ilfkw-seg/b12.mp3",
+        "dur": 2,
+        "hash": "1017fe5abf33",
+        "chars": 19
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/ilfkw-seg/b13.mp3",
+        "dur": 25,
+        "hash": "84b5de68a4d4",
+        "chars": 420
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/ilfkw-seg/b14.mp3",
+        "dur": 27,
+        "hash": "d7e80ae86fe4",
+        "chars": 444
+      },
+      {
+        "seg": "b102",
+        "src": "public/audio/en/ilfkw-seg/b102.mp3",
+        "dur": 18,
+        "hash": "6c44f490306e",
+        "chars": 278
+      },
+      {
+        "seg": "b103",
+        "src": "public/audio/en/ilfkw-seg/b103.mp3",
+        "dur": 21,
+        "hash": "5bb363ea2d55",
+        "chars": 331
+      },
+      {
+        "seg": "b104",
+        "src": "public/audio/en/ilfkw-seg/b104.mp3",
+        "dur": 26,
+        "hash": "e585cc1f2ced",
+        "chars": 402
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/ilfkw-seg/b16.mp3",
+        "dur": 10,
+        "hash": "a55ed11ef3ea",
+        "chars": 163
+      },
+      {
+        "seg": "b17",
+        "src": "public/audio/en/ilfkw-seg/b17.mp3",
+        "dur": 2,
+        "hash": "7763d4ecd201",
+        "chars": 24
+      },
+      {
+        "seg": "b105",
+        "src": "public/audio/en/ilfkw-seg/b105.mp3",
+        "dur": 24,
+        "hash": "83df18c14ec8",
+        "chars": 386
+      },
+      {
+        "seg": "b108",
+        "src": "public/audio/en/ilfkw-seg/b108.mp3",
+        "dur": 23,
+        "hash": "31ccd8dd15e2",
+        "chars": 368
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/ilfkw-seg/b18.mp3",
+        "dur": 19,
+        "hash": "6d4dafee53e4",
+        "chars": 309
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/ilfkw-seg/b19.mp3",
+        "dur": 8,
+        "hash": "4243c4d33f1d",
+        "chars": 140
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/ilfkw-seg/b20.mp3",
+        "dur": 25,
+        "hash": "c008f2b1ddfc",
+        "chars": 418
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/ilfkw-seg/b21.mp3",
+        "dur": 19,
+        "hash": "0997afa0d7ab",
+        "chars": 321
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/ilfkw-seg/b23.mp3",
+        "dur": 11,
+        "hash": "acb69b4b2ca4",
+        "chars": 157
+      },
+      {
+        "seg": "b25",
+        "src": "public/audio/en/ilfkw-seg/b25.mp3",
+        "dur": 19,
+        "hash": "116d5b2e50ea",
+        "chars": 293
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/ilfkw-seg/b26.mp3",
+        "dur": 20,
+        "hash": "aff17747140f",
+        "chars": 335
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/ilfkw-seg/b27.mp3",
+        "dur": 23,
+        "hash": "a8e09416cf08",
+        "chars": 313
+      },
+      {
+        "seg": "b109",
+        "src": "public/audio/en/ilfkw-seg/b109.mp3",
+        "dur": 15,
+        "hash": "065c7da965a8",
+        "chars": 214
+      },
+      {
+        "seg": "b106",
+        "src": "public/audio/en/ilfkw-seg/b106.mp3",
+        "dur": 19,
+        "hash": "a99dce37674c",
+        "chars": 311
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/ilfkw-seg/b28.mp3",
+        "dur": 26,
+        "hash": "413e861215cd",
+        "chars": 420
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/ilfkw-seg/b31.mp3",
+        "dur": 2,
+        "hash": "e967a17c76fb",
+        "chars": 18
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/ilfkw-seg/b32.mp3",
+        "dur": 26,
+        "hash": "2acfe16e80ea",
+        "chars": 421
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/ilfkw-seg/b33.mp3",
+        "dur": 27,
+        "hash": "034944894a7b",
+        "chars": 421
+      },
+      {
+        "seg": "t1",
+        "src": "public/audio/en/ilfkw-seg/t1.mp3",
+        "dur": 12,
+        "hash": "9fc00b9450ac",
+        "chars": 162
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/ilfkw-seg/b36.mp3",
+        "dur": 32,
+        "hash": "19240f2a66fa",
+        "chars": 521
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/ilfkw-seg/b38.mp3",
+        "dur": 14,
+        "hash": "97af54903637",
+        "chars": 226
+      },
+      {
+        "seg": "t2",
+        "src": "public/audio/en/ilfkw-seg/t2.mp3",
+        "dur": 16,
+        "hash": "98a0c9aaba1b",
+        "chars": 204
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/ilfkw-seg/b43.mp3",
+        "dur": 26,
+        "hash": "ff38ec8f0ce4",
+        "chars": 446
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/ilfkw-seg/b44.mp3",
+        "dur": 5,
+        "hash": "d0e013d6b919",
+        "chars": 92
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/ilfkw-seg/b45.mp3",
+        "dur": 1,
+        "hash": "8007f2fa1548",
+        "chars": 11
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/ilfkw-seg/b46.mp3",
+        "dur": 12,
+        "hash": "7eb493fb44f2",
+        "chars": 189
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/ilfkw-seg/b47.mp3",
+        "dur": 11,
+        "hash": "274e5d154eab",
+        "chars": 181
+      },
+      {
+        "seg": "t3",
+        "src": "public/audio/en/ilfkw-seg/t3.mp3",
+        "dur": 21,
+        "hash": "6f1de08a6477",
+        "chars": 258
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/ilfkw-seg/b50.mp3",
+        "dur": 27,
+        "hash": "98a64c5a1aac",
+        "chars": 461
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/ilfkw-seg/b51.mp3",
+        "dur": 13,
+        "hash": "2a94a7020977",
+        "chars": 216
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/ilfkw-seg/b52.mp3",
+        "dur": 1,
+        "hash": "36f1197de8f8",
+        "chars": 14
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/ilfkw-seg/b53.mp3",
+        "dur": 13,
+        "hash": "3dfe6d318b32",
+        "chars": 186
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/ilfkw-seg/b54.mp3",
+        "dur": 26,
+        "hash": "d7fc8b9d7c2c",
+        "chars": 399
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/ilfkw-seg/b56.mp3",
+        "dur": 30,
+        "hash": "d152f92e1f6e",
+        "chars": 493
+      },
+      {
+        "seg": "t4",
+        "src": "public/audio/en/ilfkw-seg/t4.mp3",
+        "dur": 16,
+        "hash": "070697719e83",
+        "chars": 247
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/en/ilfkw-seg/b59.mp3",
+        "dur": 19,
+        "hash": "ae3de5262a32",
+        "chars": 285
+      },
+      {
+        "seg": "t5",
+        "src": "public/audio/en/ilfkw-seg/t5.mp3",
+        "dur": 13,
+        "hash": "7b493a38383d",
+        "chars": 182
+      },
+      {
+        "seg": "b107",
+        "src": "public/audio/en/ilfkw-seg/b107.mp3",
+        "dur": 49,
+        "hash": "c07f88b1d743",
+        "chars": 760
+      },
+      {
+        "seg": "b61",
+        "src": "public/audio/en/ilfkw-seg/b61.mp3",
+        "dur": 26,
+        "hash": "fae00530408a",
+        "chars": 420
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/ilfkw-seg/b62.mp3",
+        "dur": 12,
+        "hash": "d6117b73a97f",
+        "chars": 199
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/en/ilfkw-seg/b63.mp3",
+        "dur": 28,
+        "hash": "4a514699e6be",
+        "chars": 471
+      },
+      {
+        "seg": "b64",
+        "src": "public/audio/en/ilfkw-seg/b64.mp3",
+        "dur": 5,
+        "hash": "e82fa6589a35",
+        "chars": 72
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/ilfkw-seg/b65.mp3",
+        "dur": 19,
+        "hash": "0d8afd58343c",
+        "chars": 338
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/en/ilfkw-seg/b67.mp3",
+        "dur": 2,
+        "hash": "2414c3e4fb13",
+        "chars": 23
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/en/ilfkw-seg/b68.mp3",
+        "dur": 22,
+        "hash": "3d4ff37f8fda",
+        "chars": 352
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/en/ilfkw-seg/b69.mp3",
+        "dur": 26,
+        "hash": "ab463fd3a53a",
+        "chars": 421
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/en/ilfkw-seg/b70.mp3",
+        "dur": 18,
+        "hash": "5078db8b55e6",
+        "chars": 261
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/en/ilfkw-seg/b71.mp3",
+        "dur": 21,
+        "hash": "d92656ef8027",
+        "chars": 349
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/en/ilfkw-seg/b73.mp3",
+        "dur": 22,
+        "hash": "027414555d10",
+        "chars": 376
+      },
+      {
+        "seg": "b75",
+        "src": "public/audio/en/ilfkw-seg/b75.mp3",
+        "dur": 24,
+        "hash": "6f0707c72b1b",
+        "chars": 371
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/en/ilfkw-seg/b77.mp3",
+        "dur": 20,
+        "hash": "bf7beb50f578",
+        "chars": 312
+      }
+    ],
+    "duration_sec": 1509
+  }
+}

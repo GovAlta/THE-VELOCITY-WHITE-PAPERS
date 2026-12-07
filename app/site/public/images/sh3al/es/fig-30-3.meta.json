@@ -1,0 +1,82 @@
+{
+  "paper_id": "sh3al",
+  "locale": "es",
+  "slot": "fig-30-3",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/sh3al/es/fig-30-3.jpg",
+    "height": 640,
+    "nodes": [
+      {
+        "id": "app",
+        "x": 300,
+        "y": 40,
+        "w": 1000,
+        "h": 90,
+        "title": "La aplicación solicitada por un cliente",
+        "lines": [
+          "flujos de trabajo y procesos, dirigidos por el cliente"
+        ]
+      },
+      {
+        "id": "agent",
+        "x": 300,
+        "y": 200,
+        "w": 1000,
+        "h": 100,
+        "title": "La capa agéntica",
+        "lines": [
+          "experiencia de usuario e integración; construye, prueba, implementa y repara"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "plat",
+        "x": 300,
+        "y": 370,
+        "w": 1000,
+        "h": 100,
+        "title": "Plataformas que el gobierno ya posee",
+        "lines": [
+          "ServiceNow, SharePoint, Microsoft 365, inicio de sesión de Alberta.ca y productos similares"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "truth",
+        "x": 300,
+        "y": 520,
+        "w": 1000,
+        "h": 80,
+        "title": "Verdad fundamental",
+        "lines": [
+          "legislación, reglamentos y políticas"
+        ]
+      }
+    ],
+    "arrows": [
+      {
+        "from": "truth",
+        "to": "plat",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "plat",
+        "to": "agent",
+        "fromSide": "t",
+        "toSide": "b"
+      },
+      {
+        "from": "agent",
+        "to": "app",
+        "fromSide": "t",
+        "toSide": "b"
+      }
+    ]
+  },
+  "generated_at": "2026-12-07T05:37:15.140Z",
+  "bytes_jpg": 68145,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

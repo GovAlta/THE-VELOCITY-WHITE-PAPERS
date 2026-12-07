@@ -1,0 +1,1048 @@
+{
+  "id": "sh3al",
+  "num": "33",
+  "sequence": "33 of 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "Self-Healing Applications and the Future of Sustainment",
+  "subtitle": "An AI that can build, deploy and upgrade an application can also maintain it. Building is now the easy part; governance, and clients who are ready to take part, are the hard parts.",
+  "track": "Factory 2.0",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 15,
+  "status": "Published",
+  "tags": [
+    "self-healing",
+    "sustainment",
+    "governance",
+    "agents",
+    "delivery"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta builds new applications that heal themselves: agents find bugs, threats and user requests, fix them and deploy the fixes within an authority framework. Since the beginning of October, we have produced 50 self-healing applications and prototypes, and several are heading into production for thousands of government users.",
+  "hero_image": {
+    "src": "public/images/sh3al/en/hero.jpg",
+    "alt": "A car factory at night seen from a gallery. Robot arms build cars on a long line with no workers. At the far end a finished car has been driven into a test wall with crash test dummies inside, and a robot arm lifts the damaged car back toward the line. Two inspectors in the gallery watch a row of gauges.",
+    "image_prompt": "An editorial cover illustration of a car factory at night, seen from a gallery above the floor. A long assembly line of robot arms builds cars with no workers on the line. At the far end, one finished car has been driven into a concrete test wall with crash test dummies inside, and robot arms are already lifting the crumpled car back toward the start of the line to rebuild it. In the gallery, two inspectors watch a row of large gauges instead of the robots. Muted Alberta cream palette, deep navy line work, rust accents on the gauges and the test wall, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "sh3al-tldr",
+    "title": "Self-Healing Applications",
+    "locale": "en",
+    "owner_id": "sh3al",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Self-Healing Applications",
+        "visual": "image",
+        "caption": "Paper 33 · Self-Healing Applications",
+        "subcaption": "And the future of sustainment.",
+        "image": {
+          "src": "public/images/sh3al/en/hero.jpg",
+          "alt": "A car factory at night seen from a gallery. Robot arms build cars on a long line with no workers. At the far end a finished car has been driven into a test wall with crash test dummies inside, and a robot arm lifts the damaged car back toward the line. Two inspectors in the gallery watch a row of gauges.",
+          "image_prompt": "An editorial cover illustration of a car factory at night, seen from a gallery above the floor. A long assembly line of robot arms builds cars with no workers on the line. At the far end, one finished car has been driven into a concrete test wall with crash test dummies inside, and robot arms are already lifting the crumpled car back toward the start of the line to rebuild it. In the gallery, two inspectors watch a row of large gauges instead of the robots. Muted Alberta cream palette, deep navy line work, rust accents on the gauges and the test wall, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "Self-Healing Applications and the Future of Sustainment. We now architect anything new we build with AI so that a human team never supports it again.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Fifty applications",
+        "visual": "stat",
+        "caption": "October and November 2026",
+        "visual_config": {
+          "stat_value": "50",
+          "stat_label": "self-healing applications and prototypes, now in user acceptance testing"
+        },
+        "text": "From the beginning of October to the end of November, we produced 50 self-healing applications and prototypes. Agents listen to server logs and user requests, test every feature through the browser and file their own tickets.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Governance",
+        "visual": "stat",
+        "caption": "The hard part",
+        "visual_config": {
+          "stat_value": "Certify the assembly line",
+          "stat_label": "and intervene only when quality dips below a threshold"
+        },
+        "text": "Building is now the easy part. The hard part is governance: certifying the system of delivery and its thresholds, and deciding who sets each application's features and how much change people can absorb.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Existing platforms",
+        "visual": "stat",
+        "caption": "Future capital projects",
+        "visual_config": {
+          "stat_value": "65%",
+          "stat_label": "or more of the capital projects we modelled could run on platforms the government already owns"
+        },
+        "text": "We modelled future capital projects and found that 65% or more of their requirements could be met on platforms the government already owns, with an agentic layer on top.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Smallest Leap"
+    },
+    {
+      "n": "03",
+      "title": "The Archaeological Dig"
+    },
+    {
+      "n": "04",
+      "title": "Fifty Applications"
+    },
+    {
+      "n": "05",
+      "title": "Governance"
+    },
+    {
+      "n": "06",
+      "title": "Clients and Expectations"
+    },
+    {
+      "n": "07",
+      "title": "Lessons"
+    },
+    {
+      "n": "08",
+      "title": "Existing Platforms"
+    },
+    {
+      "n": "09",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "In Volume One, an application that healed itself seemed outside the realm of what was possible. Agentic harnesses changed that: when AI builds an application, writes its deployment scripts and adds its features, deploying and maintaining it is the smallest mental leap. We now architect anything new we build with AI so that a human team never supports it again."
+    },
+    {
+      "type": "paragraph",
+      "text": "From the beginning of October to the end of November, we produced 50 self-healing applications and prototypes, now in user acceptance testing. Agents listen to server logs and user requests, test every feature through the browser, file their own tickets and close tens of bugs per day. An application takes roughly 11 hours to build from client requirements, at about one twentieth of the cost and 20 times the speed of the state of the art.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Building is now the easy part. The hard part is governance: certifying the system of delivery and its thresholds, and deciding who sets each application's features and how much change people can absorb. Clients also need to be bought in, ready to test within 24 hours and able to articulate their needs. We modelled future capital projects and found that 65% or more of their requirements could be met on platforms the government already owns, with an agentic layer on top.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "keystat",
+      "label": "SELF-HEALING APPLICATIONS AND PROTOTYPES",
+      "value": "50",
+      "body": "Produced from the beginning of October to the end of November 2026 and now in user acceptance testing. Several are heading into production for thousands of government users.",
+      "bid": "b5"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Smallest Leap",
+      "bid": "b6"
+    },
+    {
+      "type": "paragraph",
+      "text": "Volume One covered methods of modernization, such as rebuilding a system. The idea that an application would heal itself seemed outside the realm of what was possible at that time. As of December 2026 that is no longer the case. Self-healing applications are becoming the de facto standard for our new innovation projects.",
+      "author_verbatim": true,
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "They open opportunities for the Prototype Lab, for Atlas, for the Agent Builder Console and even for the white papers themselves, as an agentic healing layer. When that layer comes together with our cybersecurity activities, it will ensure that our systems remain intact and secure for decades to come.",
+      "author_verbatim": true,
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "When we moved to AI-based delivery, we adopted agentic harnesses like the Keystone Harness. These harnesses cause the agent to implement the documentation, the architecture and the requirements of what it builds. [The Well-Built Harness](/paper/p7p2k) (Paper 6) describes what a harness is.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "We used to hand these solutions to human teams to read the documentation and support the system. If an AI can build the application, write the Terraform scripts to deploy it, and upgrade it and add new features iteratively and continually, then it is in fact the smallest mental leap for an AI to deploy it and maintain it. Terraform scripts are files that describe the cloud infrastructure an application needs.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "What is missing is a relatively lightweight series of controls and a shift in mentality: anything new that we build with AI using these methods should be architected so that a human team never supports it again.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "The speed at which AI puts out work exceeds the human capacity to absorb it. An AI can build 10 applications in a day, and there is no way 10 product teams of 100 people can pick them up and support them the next day. In the other direction, human-supported applications rarely have enough documentation, architecture and service maps for an AI to pick up. We are at a bit of an impasse between those groups.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "The Archaeological Dig",
+      "bid": "b13"
+    },
+    {
+      "type": "paragraph",
+      "text": "A corporate environment has a lack of specificity and structure and an abundance of tacit and tribal knowledge. Our systems of knowledge and record are fragmented, the identifiers for an application differ from one system of record to the next, and people have not been able to link these things together in an authoritative knowledge graph.",
+      "author_verbatim": true,
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "In many cases, an AI-based delivery therefore starts with an archaeological dig. The AI iterates through tens of thousands of records, tickets, repositories, diagrams and client requirements to paint a low-resolution early picture of the system it is taking on, and it has to go back to the client and back to ground truth many times.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "As we take on remediation, the AI is able to build a better knowledge model and maintain it through delivery, to some degree, than its human counterparts. With the right agent orchestration and adversarial testing, we build a much better artifact at a much higher rate of speed. The artifact may not be true, because its source information is itself inherently flawed, but it is on its pathway towards being unified to the delivery. [Red, Blue, Green, and Yellow Agents](/paper/l199t) (Paper 7) describes agents that test an application the way an adversary would.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "pullquote",
+      "text": "The app is itself an artifact of a knowledge system and a set of rules and principles that underpin the legislation, regulations and policies of government.",
+      "cite": "Paper 33 · Self-Healing Applications",
+      "author_verbatim": true,
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is far superior in most instances to go back to the ground truth and build the requirements up from that than to depend on the legacy artifacts of human coders and developers, strung together over a generation or two. [Slop as the Enemy](/paper/sl4pe) (Paper 26) describes why first principles are the remedy.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Fifty Applications",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "From the beginning of October to the end of November, Alberta produced about 50 self-healing applications and prototypes that are in states of user acceptance testing. The majority came through the Prototype Lab, and [The Lab Before the Factory](/paper/pl4bx) (Paper 34) covers that method.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Several are queuing up to go into production and to gain thousands of government users: Atlas, the Agent Builder Console, the Atlas bots project platform, the AI Garage itself and several other key systems.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "These applications share an environment similar to the one described in [The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9). In that environment, which we call the support nexus for lack of a better term, they have the delegated authority to do threat detection, risk mitigation, development and deployment up to a certain point, including as far as production, within an authority framework. In the Prototype Lab, for example, the AI session builds a clear fix or a requested change within the purpose of a prototype with no approval step, sends any change of scope, integration, access or security controls to the lab owner, and never runs a command, changes access or deletes data on a tester's word.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.1",
+      "title": "The agentic support layer",
+      "caption": "What the agents around a self-healing application do.",
+      "chart": {
+        "kind": "step-flow",
+        "steps": [
+          {
+            "title": "Listen",
+            "desc": "Agents read the logs from the server, and the bugs and feature requests that users send."
+          },
+          {
+            "title": "Recreate",
+            "desc": "An agent tries to recreate each reported problem in real time."
+          },
+          {
+            "title": "Drive",
+            "desc": "Agents drive the application through the browser, pass through every feature and file their own tickets."
+          },
+          {
+            "title": "Fix",
+            "desc": "An agent writes the fix, and the tests, the harnesses and the red and blue agents check it."
+          },
+          {
+            "title": "Deploy",
+            "desc": "The fix is deployed as far as the authority framework allows, including to production."
+          }
+        ]
+      },
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have agents that listen to the logs from the server. We have agents that listen to bugs and feature requests from the user and attempt to recreate them in real time. We have agents that drive other applications through the browser, pass through every single feature, file their own tickets and close tens of bugs per day. Those bugs are identified only through functional, user-based testing, even if that user is an artificial intelligence.",
+      "author_verbatim": true,
+      "bid": "b24"
+    },
+    {
+      "type": "table",
+      "title": "The support layer at work",
+      "columns": [
+        "Where",
+        "What happened"
+      ],
+      "rows": [
+        [
+          "Prototype Lab, seven weeks",
+          "Testers sent 769 requests, and 540 fixes went live."
+        ],
+        [
+          "Prototype Lab, the last of those weeks",
+          "326 requests and 235 fixes."
+        ],
+        [
+          "Prototype Lab, time to close a request",
+          "The median fell from 43 hours to 9 hours once an AI session ran the lab around the clock."
+        ],
+        [
+          "Agent Builder Console, first two hours of an agent driving it",
+          "11 workflows exercised and 4 bugs found, each with steps to reproduce."
+        ]
+      ],
+      "caption": "In the last of those seven weeks the Prototype Lab put 235 fixes live, an average of more than one fix an hour around the clock. The watcher of Atlas has read 318 tickets and released fixes for 39 of the 62 tickets it tried to fix.",
+      "source": "Prototype Lab weekly reports and Alberta AI Academy relaunch project, October and November 2026.",
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "For net new systems where we control the target infrastructure, and where we integrate end-to-end testing and automated delivery from day one, this is actually trivially easy.",
+      "author_verbatim": true,
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "As we increase in speed, the author estimates that these applications offset tens of millions of dollars of what it would cost to purchase them through traditional agile product teams or vendor products. The savings mean expanded capability, and the ability to invest in the agentic support layer that will allow us to transition our systems.",
+      "author_verbatim": true,
+      "bid": "b27"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Governance",
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "With the support nexus in place, all that is left in truth is a series of governance decisions: philosophical and organizational decisions at the outset, and then decisions from a product owner about which features go forward. The product owner has to balance a wildly inconsistent set of requirements from a large and complex group of human stakeholders, which often conflict from one ticket to the next.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "paragraph",
+      "text": "First, we have to be comfortable with agents patching our systems. As [AI Garage 2.0](/paper/gr4ge) (Paper 28) covers, that is safer in aggregate than the alternative, although not immune to risk, as nothing is.",
+      "author_verbatim": true,
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "Being comfortable that a system might break, and that a human may not be in the loop on a decision-by-decision basis, is a governance decision that we have to get familiar with. It means we accept not looking at every robot on the assembly line. We have inspected the assembly line and deemed it to be safe. We do not intervene on every bolt and rivet. We intervene only when an assurance layer or trigger identifies that the automation is running amok: a dip in measurable quality below a threshold. That needs standard templates and threshold measurements.",
+      "author_verbatim": true,
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "We need to stop reviewing every patch in every application and pretending that the review is anything more than theatre when AI is writing 99% of the code, by the author's estimate. The question to move to is how we certify the system of delivery, and how we trust and implement the evals and the checks.",
+      "author_verbatim": true,
+      "bid": "b32"
+    },
+    {
+      "type": "paragraph",
+      "text": "If we imagine a car factory, we still need to drive that car headlong into the concrete wall with the crash test dummies in it. The red and blue agents of [Cyber 2.0](/paper/cyb2r) (Paper 27) are now automated into delivery. Because it is software, instead of testing one car in every 10,000, we can test the same car 10,000 times on the road to delivery: smash it, crash it and rebuild it, and harden the application within the factory process itself.",
+      "author_verbatim": true,
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "The other piece of governance is who decides what each application should do. We should always start from the ground truth and first principles, because otherwise we run into slop.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "table",
+      "title": "Who decides",
+      "columns": [
+        "Decision",
+        "Who or what decides"
+      ],
+      "rows": [
+        [
+          "What the rules require",
+          "Ground truth, from first principles: the legislation, the regulations and the policies"
+        ],
+        [
+          "Whether a fix is safe to release",
+          "The certified system of delivery: its evals, its checks and its thresholds"
+        ],
+        [
+          "When a person steps in",
+          "An assurance layer, when measurable quality dips below a threshold"
+        ],
+        [
+          "One feature, access level or workflow over another",
+          "A set of principles, an individual or a committee that the organization delegates"
+        ],
+        [
+          "How often the application changes",
+          "The organization, by how much change its people can absorb"
+        ]
+      ],
+      "caption": "AI has no opinion on preference, design and style, where people can differ. Those decisions stay with people.",
+      "source": "The author, November 2026.",
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is also the question of schedule. Do we update a version every day, with new screens continually, or do we do it in a measured fashion that allows change to set in and people to become comfortable with the new processes?",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Clients and Expectations",
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "The building of these applications and their release is now not difficult. The median time to build a working application is about 11 hours from the point that the client requirements are added.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "The difficult point is finding clients who are willing to go into user testing within 24 hours, who are willing to give feedback to an automated system, and who are willing to check in hourly and daily as the system evolves in front of their eyes.",
+      "author_verbatim": true,
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many clients say: I am too busy running a program, I am not an IT person, why do you want me to look at this, just give me a fully functioning app and be done with it. The author hesitates to call that laziness.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "What many clients want is for a vendor to come in and magically solve the problems. Time and again, governments have suffered failures of IT delivery, to the tune of millions to tens of millions of dollars, because no one understood the product they were getting. The product was not fit for purpose, the vendor did not understand the business and the business did not understand the application.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a desire that everything should be as simple as buying a new car: you get in and it drives. That is not what IT is. IT is tailored to how an organization needs to work, it fits within a legislative and regulatory framework, and it has to follow certain principles and rules, which makes each system in some way unique.",
+      "author_verbatim": true,
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "The recipient needs to be psychologically bought into the engagement. More often than not, a project that is expected to be a turnkey solution fails, because the gap between expectation and reality remains too large. A system can go from business case to user testing in 24 hours and evolve to the user's need only insofar as the need is known, and the recipients have the language to articulate it clearly enough for a system to implement it. That gap exists whether a system or a person builds the application.",
+      "author_verbatim": true,
+      "bid": "b43"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Lessons",
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "The application is an artifact of a knowledge system and of the rules behind legislation, regulation and policy. Building requirements up from ground truth works better than relying on legacy artifacts.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "paragraph",
+      "text": "For net new systems where we control the infrastructure and build in testing and automated delivery from day one, self-healing is trivially easy.",
+      "author_verbatim": true,
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "We inspect and certify the assembly line, and then intervene only when quality dips below a threshold.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "The gap between expectation and reality exists whether a system or a human builds the application.",
+      "author_verbatim": true,
+      "bid": "b48"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Existing Platforms",
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "We need to stop treating each application as an individual undertaking of years. We modelled a large swath of future capital projects and found that 65% or more of their requirements could be met on existing systems that the government already owns. The agentic layer provides the user experience and the integration. Platforms like ServiceNow, SharePoint, Microsoft 365 and the Alberta.ca Account sign-in service are the foundation and the first floor of these applications.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.2",
+      "title": "The foundation and the first floor",
+      "caption": "An application sits on an agentic layer, which sits on platforms the government already owns, configured to the legislation, regulations and policies.",
+      "image": {
+        "src": "public/images/sh3al/en/fig-30-3.jpg",
+        "alt": "A diagram of four stacked boxes joined by upward arrows. From the bottom: Ground truth, legislation, regulations and policies; Platforms the government already owns; The agentic layer, in rust; and The application a client asked for.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec, not by an image model. Script: scripts/draw-diagram.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b51"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.3",
+      "title": "Future capital projects",
+      "caption": "Of the future capital projects we modelled, 65% or more could be implemented on platforms the government already owns.",
+      "image": {
+        "src": "public/images/sh3al/en/fig-30-4.jpg",
+        "alt": "Two horizontal bars drawn to scale: could run on platforms the government already owns, 65% or more, in rust; the remainder, 35% or less.",
+        "image_prompt": "Drawn by code, not by an image model, so the bars are to scale. Script: scripts/draw-hours-bars.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are roughing in and fitting workflows and processes within a data and information management environment that is in many cases well solved, and configuring it to align with first principles, legislation and regulation. Because we own those elements, we can be highly prescriptive in the technology stack while the client drives the implementation.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "paragraph",
+      "text": "The cost savings and the time savings are nearly 20 times against the state of the art: one twentieth of the cost, and 20 times faster. As stewards of public funds, accountable for taxpayer dollars, we need to take that seriously.",
+      "author_verbatim": true,
+      "bid": "b54"
+    },
+    {
+      "type": "section_heading",
+      "n": "09",
+      "title": "Next Steps",
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "Technology and Innovation's expectation is that self-healing, self-sustaining and self-building applications, which respond to the pressures of cybersecurity, business, legislation and policy, are the de facto standard. This is the apex architecture of what we need to implement.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "The challenging part is who decides, how frequently, and how much change can be absorbed, and starting to socialize these ideas.",
+      "author_verbatim": true,
+      "bid": "b57"
+    },
+    {
+      "type": "paragraph",
+      "text": "Almost every fast food store now has an app that lets you order ahead and pick up your order off the counter. That does not stop you from waiting in line if you so choose. After standing and watching twenty people get their food ahead of you on the fast stream, others will come along. We need to socialize this, and to educate people about why it is a beneficial path forward.",
+      "author_verbatim": true,
+      "bid": "b58"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 33.4",
+      "title": "The order-ahead shelf",
+      "caption": "People who order ahead pick up and leave, and people who wait in line watch them go.",
+      "image": {
+        "src": "public/images/sh3al/en/fig-30-5.jpg",
+        "alt": "An illustration of a takeout restaurant. On the left, customers lift ready paper bags from a pick-up shelf and walk out. On the right, a long line of customers waits at the counter, and one of them watches the others leave.",
+        "image_prompt": "An editorial illustration of the inside of a small takeout restaurant. On the right, a long line of customers waits at the till. On the left, a pick-up shelf holds a row of ready paper bags, and a few customers walk straight in, lift a bag from the shelf and leave past the line. One person in the line watches them go. Muted Alberta cream palette, deep navy line work, rust accent on the pick-up shelf, archival print quality. Wide aspect. Absolutely no text, no signs with words, no labels, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a big psychological shift in working this way with Technology and Innovation. In many cases there is no traditional IT vendor. There is perhaps only a conversation between people, framing the need and the outcome together and allowing the AI to fill in the gaps.",
+      "author_verbatim": true,
+      "bid": "b60"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[AI Garage 2.0](/paper/gr4ge) (Paper 28)",
+          "Why agents patching systems is safer in aggregate"
+        ],
+        [
+          "[Cyber 2.0](/paper/cyb2r) (Paper 27)",
+          "The red and blue agents"
+        ],
+        [
+          "[Slop as the Enemy](/paper/sl4pe) (Paper 26)",
+          "Ground truth and first principles"
+        ],
+        [
+          "[The Lab Before the Factory](/paper/pl4bx) (Paper 34)",
+          "Where most of the 50 applications came from"
+        ],
+        [
+          "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9)",
+          "The environment the support nexus resembles"
+        ]
+      ],
+      "caption": "",
+      "bid": "b62"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "self-healing",
+        "sustainment",
+        "governance",
+        "agents",
+        "delivery"
+      ],
+      "bid": "b63"
+    },
+    {
+      "type": "related",
+      "bid": "b64"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "gr4ge",
+    "cyb2r",
+    "sl4pe",
+    "pl4bx",
+    "uwpxr"
+  ],
+  "audio": {
+    "src": "public/audio/en/sh3al.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/sh3al-seg/title.mp3",
+        "dur": 4,
+        "hash": "e14bb65fecd0",
+        "chars": 64
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/sh3al-seg/subtitle.mp3",
+        "dur": 12,
+        "hash": "00b1fcb580b4",
+        "chars": 180
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/sh3al-seg/abstract.mp3",
+        "dur": 22,
+        "hash": "f7baa604345c",
+        "chars": 356
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/sh3al-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/sh3al-seg/b2.mp3",
+        "dur": 23,
+        "hash": "5926999373b2",
+        "chars": 362
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/sh3al-seg/b3.mp3",
+        "dur": 27,
+        "hash": "326f619eb2cc",
+        "chars": 441
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/sh3al-seg/b4.mp3",
+        "dur": 30,
+        "hash": "e4921e2d7699",
+        "chars": 473
+      },
+      {
+        "seg": "b6",
+        "src": "public/audio/en/sh3al-seg/b6.mp3",
+        "dur": 2,
+        "hash": "525fdd43faf0",
+        "chars": 18
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/sh3al-seg/b7.mp3",
+        "dur": 21,
+        "hash": "eeef100ddfcd",
+        "chars": 322
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/sh3al-seg/b8.mp3",
+        "dur": 18,
+        "hash": "e7ba71863ec3",
+        "chars": 302
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/sh3al-seg/b9.mp3",
+        "dur": 17,
+        "hash": "fccf17413546",
+        "chars": 290
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/sh3al-seg/b10.mp3",
+        "dur": 25,
+        "hash": "9ba97065ffda",
+        "chars": 412
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/sh3al-seg/b11.mp3",
+        "dur": 13,
+        "hash": "2c27df9334f7",
+        "chars": 211
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/sh3al-seg/b12.mp3",
+        "dur": 26,
+        "hash": "b98fee2c537e",
+        "chars": 408
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/sh3al-seg/b13.mp3",
+        "dur": 2,
+        "hash": "fb921a6feff2",
+        "chars": 23
+      },
+      {
+        "seg": "b14",
+        "src": "public/audio/en/sh3al-seg/b14.mp3",
+        "dur": 19,
+        "hash": "53f739e88fbd",
+        "chars": 341
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/sh3al-seg/b15.mp3",
+        "dur": 22,
+        "hash": "ad3640eb9dd8",
+        "chars": 334
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/sh3al-seg/b16.mp3",
+        "dur": 35,
+        "hash": "5ea2b9ea6f09",
+        "chars": 564
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/sh3al-seg/b18.mp3",
+        "dur": 20,
+        "hash": "4c3d5f509e49",
+        "chars": 312
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/sh3al-seg/b19.mp3",
+        "dur": 2,
+        "hash": "ec885b67a5db",
+        "chars": 19
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/sh3al-seg/b20.mp3",
+        "dur": 17,
+        "hash": "ea303cca3689",
+        "chars": 290
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/sh3al-seg/b21.mp3",
+        "dur": 13,
+        "hash": "df04c0a24870",
+        "chars": 206
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/sh3al-seg/b22.mp3",
+        "dur": 46,
+        "hash": "afd8fe4f7c5f",
+        "chars": 731
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/sh3al-seg/b24.mp3",
+        "dur": 26,
+        "hash": "24f22d77fc77",
+        "chars": 444
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/sh3al-seg/b26.mp3",
+        "dur": 11,
+        "hash": "4757a7f4687c",
+        "chars": 175
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/sh3al-seg/b27.mp3",
+        "dur": 20,
+        "hash": "6a5bae222f43",
+        "chars": 342
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/sh3al-seg/b28.mp3",
+        "dur": 1,
+        "hash": "e85f813b32cc",
+        "chars": 11
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/sh3al-seg/b29.mp3",
+        "dur": 25,
+        "hash": "435caf12d27d",
+        "chars": 405
+      },
+      {
+        "seg": "b30",
+        "src": "public/audio/en/sh3al-seg/b30.mp3",
+        "dur": 14,
+        "hash": "f1e358b17a29",
+        "chars": 211
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/sh3al-seg/b31.mp3",
+        "dur": 33,
+        "hash": "ecde2a9b9926",
+        "chars": 558
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/sh3al-seg/b32.mp3",
+        "dur": 19,
+        "hash": "5ad3508d86ff",
+        "chars": 304
+      },
+      {
+        "seg": "b33",
+        "src": "public/audio/en/sh3al-seg/b33.mp3",
+        "dur": 29,
+        "hash": "4a6ed4a1bc5a",
+        "chars": 452
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/sh3al-seg/b34.mp3",
+        "dur": 11,
+        "hash": "d2cfc496a659",
+        "chars": 180
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/sh3al-seg/b36.mp3",
+        "dur": 14,
+        "hash": "1b6335c4502f",
+        "chars": 226
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/en/sh3al-seg/b37.mp3",
+        "dur": 2,
+        "hash": "ac48b69415a4",
+        "chars": 25
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/sh3al-seg/b38.mp3",
+        "dur": 11,
+        "hash": "95a854fd57a0",
+        "chars": 194
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/sh3al-seg/b39.mp3",
+        "dur": 15,
+        "hash": "c801d6d1b419",
+        "chars": 247
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/sh3al-seg/b40.mp3",
+        "dur": 14,
+        "hash": "f1af11d8d1fc",
+        "chars": 211
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/sh3al-seg/b41.mp3",
+        "dur": 24,
+        "hash": "9ac5b2cc8386",
+        "chars": 396
+      },
+      {
+        "seg": "b42",
+        "src": "public/audio/en/sh3al-seg/b42.mp3",
+        "dur": 21,
+        "hash": "8cb7877875b5",
+        "chars": 327
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/sh3al-seg/b43.mp3",
+        "dur": 32,
+        "hash": "6ea13920d214",
+        "chars": 512
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/sh3al-seg/b44.mp3",
+        "dur": 1,
+        "hash": "83f502168a73",
+        "chars": 8
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/sh3al-seg/b45.mp3",
+        "dur": 13,
+        "hash": "ecb0ee5b159d",
+        "chars": 202
+      },
+      {
+        "seg": "b46",
+        "src": "public/audio/en/sh3al-seg/b46.mp3",
+        "dur": 9,
+        "hash": "9236639b2615",
+        "chars": 145
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/sh3al-seg/b47.mp3",
+        "dur": 6,
+        "hash": "ce87b606ad04",
+        "chars": 102
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/sh3al-seg/b48.mp3",
+        "dur": 6,
+        "hash": "715977089b10",
+        "chars": 98
+      },
+      {
+        "seg": "b49",
+        "src": "public/audio/en/sh3al-seg/b49.mp3",
+        "dur": 2,
+        "hash": "9963a99eb0aa",
+        "chars": 19
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/sh3al-seg/b50.mp3",
+        "dur": 31,
+        "hash": "77456b8d9061",
+        "chars": 475
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/sh3al-seg/b53.mp3",
+        "dur": 20,
+        "hash": "7a2b3b45a179",
+        "chars": 350
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/sh3al-seg/b54.mp3",
+        "dur": 15,
+        "hash": "ba3e1f35b67a",
+        "chars": 230
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/en/sh3al-seg/b55.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/sh3al-seg/b56.mp3",
+        "dur": 18,
+        "hash": "bce692e335e1",
+        "chars": 279
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/en/sh3al-seg/b57.mp3",
+        "dur": 9,
+        "hash": "a48fe77f7f1d",
+        "chars": 128
+      },
+      {
+        "seg": "b58",
+        "src": "public/audio/en/sh3al-seg/b58.mp3",
+        "dur": 22,
+        "hash": "a897bbe3bbfb",
+        "chars": 377
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/en/sh3al-seg/b60.mp3",
+        "dur": 17,
+        "hash": "7f330180d02e",
+        "chars": 271
+      }
+    ],
+    "duration_sec": 911
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "33",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  }
+}

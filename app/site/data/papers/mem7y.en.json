@@ -1,0 +1,1321 @@
+{
+  "id": "mem7y",
+  "num": "30",
+  "sequence": "30 of 38",
+  "volume": 2,
+  "tier": "Conceptual",
+  "title": "It's All About Memory",
+  "subtitle": "How memory is the defining challenge: an agent drifts every time its context is compressed, so today a person holds the memory.",
+  "track": "The Maximalist Approach",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 23,
+  "status": "Published",
+  "tags": [
+    "memory",
+    "context",
+    "compression",
+    "agents",
+    "retrieval"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta is testing memory structures for AI agents across all of its delivery teams. None of the structures we have tried is the answer, so today a person maintains the fidelity of the narrative while agents do the distinct small tasks. Our thesis is that the right memory structure, carried through months of work, will cause an ignition in agent performance.",
+  "hero_image": {
+    "src": "public/images/mem7y/en/hero.jpg",
+    "alt": "A person kneels on a wide beach and digs a hole with a small spade while the edges of the hole slide back in. A line of older, collapsed holes leads away along the sand toward the tide.",
+    "image_prompt": "An editorial cover illustration of a wide beach at low tide. A person kneels with a small spade, digging a hole in the sand, and the edges of the hole are visibly sliding back in as fast as the sand comes out. Along the beach behind the person stretches a line of earlier holes, each one older and more collapsed than the last, the farthest almost smoothed away by the tide. Muted Alberta cream palette, deep navy line work, rust accents on the spade and the newest pile of sand, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "mem7y-tldr",
+    "title": "It's All About Memory",
+    "locale": "en",
+    "owner_id": "mem7y",
+    "slides": [
+      {
+        "id": "01",
+        "title": "It's All About Memory",
+        "visual": "image",
+        "caption": "Paper 30 · It's All About Memory",
+        "subcaption": "How memory is the defining challenge.",
+        "image": {
+          "src": "public/images/mem7y/en/hero.jpg",
+          "alt": "A person kneels on a wide beach and digs a hole with a small spade while the edges of the hole slide back in. A line of older, collapsed holes leads away along the sand toward the tide.",
+          "image_prompt": "An editorial cover illustration of a wide beach at low tide. A person kneels with a small spade, digging a hole in the sand, and the edges of the hole are visibly sliding back in as fast as the sand comes out. Along the beach behind the person stretches a line of earlier holes, each one older and more collapsed than the last, the farthest almost smoothed away by the tide. Muted Alberta cream palette, deep navy line work, rust accents on the spade and the newest pile of sand, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "It's All About Memory. Context compression is lossy, so an agent drifts multiple times per hour and forgets its instructions.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Structures tested",
+        "visual": "stat",
+        "caption": "One crew, 30 days",
+        "visual_config": {
+          "stat_value": "2,594",
+          "stat_label": "context compressions, about one for every hour an agent worked"
+        },
+        "text": "We tried tiered memory, knowledge graphs, systems of record, compression patterns and hybrid retrieval. They all have merit, they all struggle, and none is the answer.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "Intelligence as memory",
+        "visual": "stat",
+        "caption": "What we found",
+        "visual_config": {
+          "stat_value": "Intelligence is memory",
+          "stat_label": "a language model is unable to separate what it knows from how it thinks"
+        },
+        "text": "We found that a language model is unable to separate what it knows from how it thinks, that different people and tasks call for different memory models, and that government has a memory problem of its own.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "A person holds the memory",
+        "visual": "stat",
+        "caption": "Today",
+        "visual_config": {
+          "stat_value": "The captain and the rowers",
+          "stat_label": "a person maintains the narrative and agents do the distinct small tasks"
+        },
+        "text": "Today a person holds the memory. We will keep testing memory models across all delivery teams and hill climb them over billions of tokens.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "The Memory Problem"
+    },
+    {
+      "n": "03",
+      "title": "Memory Structures Tested"
+    },
+    {
+      "n": "04",
+      "title": "Intelligence as Memory"
+    },
+    {
+      "n": "05",
+      "title": "Drift and Reversion"
+    },
+    {
+      "n": "06",
+      "title": "Human Agentic Hybrid Memory"
+    },
+    {
+      "n": "07",
+      "title": "Next Steps"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "b1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "b2",
+      "text": "We have used trillions of tokens with AI agents, and the author estimates that about half went to reminding agents what to do. Context compression is lossy, so an agent drifts multiple times per hour and forgets its instructions."
+    },
+    {
+      "type": "paragraph",
+      "text": "We tried tiered memory, knowledge graphs, systems of record, compression patterns and hybrid retrieval. They all have merit, they all struggle, and none is the answer.",
+      "author_verbatim": true,
+      "bid": "b3"
+    },
+    {
+      "type": "paragraph",
+      "text": "We found that a language model is unable to separate what it knows from how it thinks, that different people and tasks call for different memory models, and that government has a memory problem of its own.",
+      "author_verbatim": true,
+      "bid": "b4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Today a person holds the memory. We will keep testing memory models across all delivery teams and hill climb them over billions of tokens. We want a memory structure we can understand and stay accountable for in the decades to come.",
+      "author_verbatim": true,
+      "bid": "b5"
+    },
+    {
+      "type": "keystat",
+      "label": "CONTEXT COMPRESSIONS ON ONE CREW OF AGENTS",
+      "value": "2,594 in 30 days",
+      "body": "About one compression for every hour an agent worked. The most repeated failure the overseers recorded was an order lost after a compression.",
+      "bid": "b6"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "The Memory Problem",
+      "bid": "b7"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The Compression Problem](/paper/eujjc) (Paper 15) described the hierarchy of an organization as a lossy compression algorithm that moves ground truth up to the people who decide. [Compression 2.0](/paper/cmp2x) (Paper 29) described the person who has to synchronize back to agents that work around the clock. This paper extends both.",
+      "bid": "b8"
+    },
+    {
+      "type": "paragraph",
+      "text": "Along the pathway towards the kind of agentic future that we are looking for, we need to address this concept of memory. We have burned through hundreds of billions of tokens now, and the author estimates, as an imprecise number, that probably half of it was spent reminding the agents what to do.",
+      "author_verbatim": true,
+      "bid": "b9"
+    },
+    {
+      "type": "paragraph",
+      "text": "More than the judgment of a maximalist, the agent relies on the maximalist for memory: the ability to maintain a higher order thought structure that manages the big important things while keeping a lookout for the small trivial things and not losing sight of the big picture.",
+      "author_verbatim": true,
+      "bid": "b10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Logically speaking, there has to be a memory structure that is easily enough defined, that captures a tiered hierarchy of concerns, and that an agent can emulate. We have not yet been able to achieve that.",
+      "author_verbatim": true,
+      "bid": "b11"
+    },
+    {
+      "type": "paragraph",
+      "text": "As of December 2026, we are still in some ways needed as the parent, and our prompts are in some ways a distillation of our knowledge. The handover of that knowledge to AI is underway. At times, talking to an AI is not unlike chasing after a willfully forgetful child.",
+      "author_verbatim": true,
+      "bid": "b12"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is a weird power imbalance. We maintain, or perceive that we maintain, a higher fidelity, big picture understanding of what is underway. The agents maintain a higher intelligence in technical domains and do the narrowly scoped task with greater capability than people, but still appear to be looking through the keyhole.",
+      "author_verbatim": true,
+      "bid": "b13"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 30.1",
+      "title": "Through the keyhole",
+      "caption": "The craftsman does fine work on what the keyhole shows. The person on the hill sees the whole estate.",
+      "image": {
+        "src": "public/images/mem7y/en/fig-keyhole.jpg",
+        "alt": "An illustration of a hillside. Below, a craftsman kneels at a heavy door and works on a small mechanism through its keyhole. Above, a person stands on the hill with a hand shading their eyes and looks over a valley with a large estate, roads and a river.",
+        "image_prompt": "An editorial illustration in two parts joined by a hillside. Below, a master craftsman of clockwork make kneels at a heavy door and works with great precision on a small mechanism seen through the keyhole, lit by a narrow beam. Above, on the hill, a person stands with a hand shading their eyes and sees the whole valley: the door is one small part of a large estate of buildings, roads and a river. Muted Alberta cream palette, deep navy line work, rust accents on the keyhole beam and the estate roofs, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b14"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a moment in time: both people and AI agents are good at things, and we are codependent on each other through this window. The agents are a part of a brain. They continue to lack the nuanced layers of memory necessary for true higher order thinking on the strategic level. They can pantomime what others have said about strategy, and in many ways they could probably write a better treatise on strategy than most people.",
+      "author_verbatim": true,
+      "bid": "b15"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to the actual application, with what the author puts in quotes as the limited context window of their million tokens, we have not seen a memory structure that ignites these agents: one that an agent can feed off from a fresh context window, and can also repopulate and replenish in a way that does not eventually degrade the performance of the agent over time.",
+      "author_verbatim": true,
+      "bid": "b16"
+    },
+    {
+      "type": "paragraph",
+      "text": "The context window is the fixed amount of text that a model can hold in view at one time, counted in tokens.",
+      "bid": "b17"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our thesis is that, beyond the model capability, the right memory structure, carried through the entirety of months of work, will cause an ignition in the performance of these agents beyond where they are now. With the proper prompting structure, the proper context window management structure and the proper knowledge structure, these systems would fall into a synchronization or orchestration that is in some way like watching cellular automata in Conway's Game of Life take off.",
+      "author_verbatim": true,
+      "bid": "b18"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cellular automaton is a grid of cells that each follow a few simple rules about their neighbours, and lasting patterns appear that nobody designed.",
+      "bid": "b19"
+    },
+    {
+      "type": "paragraph",
+      "text": "As much as government is a large bureaucratic machine intended to span the centuries, government has a memory problem. We have a tacit knowledge problem, a corporate memory loss problem and a fallible memory problem. When two people remember how to do something, they may remember and articulate it totally differently. That fallibility lives in every government and every large organization as much as it lives in every individual.",
+      "author_verbatim": true,
+      "bid": "b20"
+    },
+    {
+      "type": "paragraph",
+      "text": "When we prompt an agent and give the agent its skill files and its tasks, the author thinks we are building an agentic memory model that represents a yet to be defined government brain: one that is able to remember, to learn and to change perspectives on certain matters.",
+      "author_verbatim": true,
+      "bid": "b21"
+    },
+    {
+      "type": "paragraph",
+      "text": "What if intelligence was a commodity, and we could buy it by the barrel? What if organizations became monastically focused on the preservation of memory, and the actual intellectual property, an organization managing its own knowledge and wisdom, fell back to the organization? The magic happens in the interplay between the knowledge and the wisdom. In this space, innovators have an immense amount of ground in which to strike gold, and the research of today needs to be seeded here.",
+      "author_verbatim": true,
+      "bid": "b22"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Memory Structures Tested",
+      "bid": "b23"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have tried an entire tiered memory structure. In the crew of Jason and the Argonauts, described in [Mass Agent Orchestration](/paper/ilfkw) (Paper 24), the agent Atalanta manages the memory.",
+      "author_verbatim": true,
+      "bid": "b24"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 30.2",
+      "title": "The tiered memory of one crew",
+      "caption": "Six tiers on a major government system. The top tiers change least and the bottom tier holds everything.",
+      "image": {
+        "src": "public/images/mem7y/en/fig-tiers.jpg",
+        "alt": "A diagram of six stacked boxes that widen toward the bottom, joined by upward arrows. From the top: the mission, written only by the author; the decision log, 1,855 decisions; shared memory, kept by Atalanta; personal memory, an index under 150 lines and a handoff file under 10 kilobytes; the narrative, a chronicle and a daily note for each member; the full record, kept word for word by machines.",
+        "image_prompt": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably. Drawn by code: scripts/draw-diagram.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b25"
+    },
+    {
+      "type": "paragraph",
+      "text": "The memory of the crew has six tiers. The author alone writes the mission. The decision log holds 1,855 decisions, and a row is superseded and never edited. Atalanta keeps the shared memory, which holds the lessons and the rules of the crew. Each member keeps a personal memory: an index of at most 150 lines and a handoff file of at most 10 kilobytes. Atalanta writes the narrative, a chronicle at three depths and a note for each member each day. Machines keep the full record word for word.",
+      "bid": "b26"
+    },
+    {
+      "type": "paragraph",
+      "text": "A member that starts a fresh session receives what it owes, its ranked top 10, up to 12 notes that it must carry, Atalanta's notes for the last three days and the last 20 messages that involve the member. The member looks up everything else.",
+      "bid": "b27"
+    },
+    {
+      "type": "paragraph",
+      "text": "Before the crew started, an independent grader scored a fresh agent on what the agent remembered. With its identity file alone the agent scored 12 of 20. With the full structure the agent scored 18 and then 19.5, and dropped no commitment. In practice the structure rotted. Over 30 days of work, the overseers recorded 24 findings about orders lost after a context compression and about memory rot, and those findings recurred 51 times. Handoff files with a limit of 10 kilobytes grew to 58 and 279 kilobytes, and the index of the keeper of the memory went 12 days without an update.",
+      "bid": "b28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Several of our staff have worked with Obsidian. We have tried knowledge graphs, charters, databases, lookup tables, dashboards, JSON structures and systems of record: Jira, Confluence, SharePoint and ServiceNow.",
+      "author_verbatim": true,
+      "bid": "b29"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have tried different compression patterns, clearing context at different sizes. We have tried parent agents that require very little compression managing the compression of their own children. We have tried peer-to-peer ticket passing between two distinct agents.",
+      "author_verbatim": true,
+      "bid": "b30"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have tried vector embedding, chunking and RAG. We have been able to demonstrate very few precise memory, lookup and retrieval systems that we have strong confidence in. It is extremely difficult to set up a good RAG engine. What retrieves facts is some combination of text search and vector search in a hybrid modality.",
+      "author_verbatim": true,
+      "bid": "b31"
+    },
+    {
+      "type": "paragraph",
+      "text": "RAG, or retrieval-augmented generation, looks up passages from a document store and gives the passages to the model with the question. Chunking cuts documents into short passages. A vector embedding is a list of numbers that stands for the meaning of a passage.",
+      "bid": "b32"
+    },
+    {
+      "type": "table",
+      "title": "Structures we tried",
+      "columns": [
+        "Structure",
+        "What we built",
+        "What we saw"
+      ],
+      "rows": [
+        [
+          "Tiered memory with a keeper agent",
+          "Six tiers, capped files and a packet for each fresh session",
+          "18 and 19.5 of 20 in a test. Then 24 findings of lost orders and memory rot in 30 days of work"
+        ],
+        [
+          "Clearing context at different sizes",
+          "Seven rules, from a fresh session at every wake to a clear after two compressions",
+          "After one clear, the median step of a builder agent fell from 28 minutes to 7. Sessions still reached 18 compressions"
+        ],
+        [
+          "A parent that manages the compression of its children",
+          "A parent process asks a member near its limit to write a handoff, and then starts the member fresh",
+          "4 of 6 findings of memory rot were handoff failures"
+        ],
+        [
+          "Peer-to-peer ticket passing",
+          "A tester agent files tickets and a fixer agent closes them",
+          "Of 11 items the tester logged in one day, 6 were re-tested as fixed within hours"
+        ],
+        [
+          "Systems of record",
+          "A read-only copy of 20,502 Jira issues for the agents to read",
+          "The crew needed a standing decision on which facts in those systems to trust"
+        ],
+        [
+          "Knowledge graph",
+          "A graph of 2,070 nodes of legacy code",
+          "A map for builder agents, with 49 nodes proven. Not a memory of conversations"
+        ],
+        [
+          "Hybrid retrieval",
+          "6,223 pages in 32,997 chunks for the Contact Alberta assistant",
+          "Recall on 365 real questions rose from 0.686 to 0.912. Vector search alone scored 0.859 and hybrid search 0.849"
+        ]
+      ],
+      "caption": "Recall is the share of questions for which the search returned the passage that holds the answer.",
+      "source": "Project records of a major government system, the Agent Builder Console and the Contact Alberta assistant, October and November 2026.",
+      "bid": "b33"
+    },
+    {
+      "type": "paragraph",
+      "text": "They all have merit, they all struggle at the same time, and it is clear that none of them is the answer.",
+      "author_verbatim": true,
+      "bid": "b34"
+    },
+    {
+      "type": "paragraph",
+      "text": "The agent that retrieves the facts has only its context window. If the agent does not know what is behind the door, the agent often does not peek behind the door. Even with its own artifacts, despite direction, the agent often fails to meaningfully update them in a timely fashion.",
+      "author_verbatim": true,
+      "bid": "b35"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some vendors have reached out to say that they have solved memory, and we have yet to see it demonstrated. An endless number of papers have been written on knowledge graphs, semantic memory structures and Obsidian files. The author has not seen one yet that works and maintains fidelity in a way that we can both observe and audit.",
+      "author_verbatim": true,
+      "bid": "b36"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "Intelligence as Memory",
+      "bid": "b37"
+    },
+    {
+      "type": "paragraph",
+      "text": "Context compression, when the agent compresses itself as its context window fills, is in a sense a sleep cycle: the agent moves past episodic memory into semantic memory, scrubs near-term memory and ports those things into long-term memory. With lossy compression you get drift.",
+      "author_verbatim": true,
+      "bid": "b38"
+    },
+    {
+      "type": "paragraph",
+      "text": "Episodic memory is the record of what happened and when. Semantic memory is the general knowledge that remains after the events are forgotten. [The Compression Problem](/paper/eujjc) (Paper 15) first compared the compression of a model to sleep.",
+      "bid": "b39"
+    },
+    {
+      "type": "paragraph",
+      "text": "People drift too. We are not the same people from 5 to 50. We go through periods of remembering and forgetfulness, and often it is only the spark of a sound, a smell or an image that brings us back and reminds us of a memory that we did not even know we forgot.",
+      "author_verbatim": true,
+      "bid": "b40"
+    },
+    {
+      "type": "paragraph",
+      "text": "Human drift takes place over decades. With agents, drift takes place multiple times per hour, in a human subjective hour and not an agentic hour.",
+      "author_verbatim": true,
+      "bid": "b41"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 30.3",
+      "title": "How often agents compress",
+      "caption": "Context compressions for each hour an agent worked, on one crew over 30 days.",
+      "image": {
+        "src": "public/images/mem7y/en/fig-compressions.jpg",
+        "alt": "Three horizontal bars drawn to scale: the lead agent, 0.3 an hour; the crew on average, 1.0 an hour; the busiest member, 2.5 an hour, in rust.",
+        "image_prompt": "Every bar is drawn to scale against the largest value. Drawn by code because an image model does not draw proportions reliably. Drawn by code: scripts/draw-hours-bars.mjs (no image model)",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "b42"
+    },
+    {
+      "type": "paragraph",
+      "text": "On one crew the agents compressed their contexts 2,594 times in 30 days, which is about once for every hour an agent worked. The busiest member compressed 2.5 times an hour, and the lead agent once every 3.3 hours.",
+      "bid": "b43"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is not one memory size that fits all. The author's conjecture is that different individuals would desire different memory models, based on their own perspectives and perceptions. For one task a person may prefer a more strategic thinker that keeps a big picture in mind and delegates the small stuff to a sub-agent. For a different task that memory structure presents as too much of an egghead: too theoretical, too propeller head, too management speak. A person who is dealing with a deeply technical issue, like a scientific endeavour, does not want to hear the big picture. That person wants an agent that can do math, that can run scripts, and that is highly diligent and focused on capturing the highest fidelity snapshot of the moment.",
+      "author_verbatim": true,
+      "bid": "b44"
+    },
+    {
+      "type": "paragraph",
+      "text": "With language models, the old regulation and the new regulation both live inside the mind of the agent. In Alberta, the Freedom of Information and Protection of Privacy Act, known as FOIP, was replaced by the Protection of Privacy Act, POPA, and the Access to Information Act, ATIA. The changeover caused a bit of a muddle in the mind of the agent. The ghost of the previous regulation still hangs around because of years and years of training on public data that specified FOIP, and the agent now needs to consciously overrule that training.",
+      "author_verbatim": true,
+      "bid": "b45"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 30.4",
+      "title": "The ghost of the previous regulation",
+      "caption": "The new book is open on the desk, and the hand still drifts toward the old one.",
+      "image": {
+        "src": "public/images/mem7y/en/fig-ghost.jpg",
+        "alt": "An illustration of a clockwork clerk at a desk with a new bound book open in front of it. The pale ghost of an older, thicker book floats behind its shoulder, and the clerk reaches its pen toward the ghost book.",
+        "image_prompt": "An editorial illustration of a clerk of clockwork make at a writing desk, copying carefully from a new bound book that lies open and solid in front of it. Behind the clerk's shoulder floats the pale translucent ghost of an older, thicker book, and the clerk's writing hand drifts toward the ghost book as if by habit. Shelves of older volumes fill the wall. Muted Alberta cream palette, deep navy line work, rust accent on the new book, the ghost book drawn in faint grey-blue, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b46"
+    },
+    {
+      "type": "paragraph",
+      "text": "The agent suffers in its memory just as an adult does who has learned a term in their native tongue all their life and now struggles to learn a new language. The knowledge of the new battles with the memory of the old. The learner develops strategies to drive an amount of neural rewiring, so that the two concepts can co-locate for a period and then become separate, distinct skills, and the learner can context switch and code switch between languages. That is not an easy thing for us to do, and agents struggle with the same thing.",
+      "author_verbatim": true,
+      "bid": "b47"
+    },
+    {
+      "type": "paragraph",
+      "text": "The way we have trained artificial intelligence, intelligence is memory. When people ask a model a question, the neural network is activated by memory. The author's framing is that a model is unable to separate what it knows from how it thinks, because the two are intertwined through the attention algorithm, and that this is a foundational structural flaw in the language model.",
+      "author_verbatim": true,
+      "bid": "b48"
+    },
+    {
+      "type": "pullquote",
+      "text": "Intelligence is memory.",
+      "cite": "Paper 30 · It's All About Memory",
+      "author_verbatim": true,
+      "bid": "b49"
+    },
+    {
+      "type": "paragraph",
+      "text": "A model does not have neuroplasticity. What it has is people pressing new facts on top of old facts, and what gets compressed is the new information, so the model reverts to its native state. The fact that memory and intelligence are commingled within an attention language model is maybe one of its biggest flaws.",
+      "author_verbatim": true,
+      "bid": "b50"
+    },
+    {
+      "type": "paragraph",
+      "text": "The weights are the numbers inside a model, set during training, that hold everything the model learned.",
+      "bid": "b51"
+    },
+    {
+      "type": "paragraph",
+      "text": "You are left with a choice. You want intelligence like a child, malleable and adaptive, that lacks the strongly held knowledge gained over a lifetime of experience. Or you want the senior thinker who does not even know how not to do it, does not know why they know a thing, knows it extremely well and is highly capable, and is unable in some ways to learn another way of doing things: the stubborn adult learner lacking a belief that they have neuroplasticity.",
+      "author_verbatim": true,
+      "bid": "b52"
+    },
+    {
+      "type": "paragraph",
+      "text": "We talk about information management, data management and data quality as the concepts that will crack the nut on training people to use AI effectively. What we need is to train people on what memory is. How do you know a thing? How do you remember a topic or a subject? Where does memory come from? Until we land that, we are going to struggle as an organization to use AI effectively.",
+      "author_verbatim": true,
+      "bid": "b53"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Drift and Reversion",
+      "bid": "b54"
+    },
+    {
+      "type": "paragraph",
+      "text": "You are almost sad to see the agent go after a while, because you get a run of performance that is so astounding, so artful in its execution, so accurate, so thoughtful and insightful. Then you watch the context pile up, and the agent begins to degrade, to forget your instruction and to forget your tasks. Eventually you are left explaining the fundamentals from five hours ago, and it is like you have watched the entire birth to dementia cycle of a human play out in front of you.",
+      "author_verbatim": true,
+      "bid": "b55"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you clear that context, in some ways you are saying goodbye to an entire generation of performance, and you return to a new character whom you might not know. The loss of consistency and cohesion over many days of work is noticeable and jagged.",
+      "author_verbatim": true,
+      "bid": "b56"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is in some ways like being an immortal watching generations flit by, with some amount of remorse or nostalgia for the high performing genius of another era which you once used to know.",
+      "author_verbatim": true,
+      "bid": "b57"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 30.5",
+      "title": "Generations",
+      "caption": "The same agent, newly started, at its best, failing, and started again.",
+      "image": {
+        "src": "public/images/mem7y/en/fig-generations.jpg",
+        "alt": "An illustration of a seated figure on a stone bench who watches a procession. The procession is one clockwork worker at four ages: newly built, upright and carrying a finished model, stooped with papers falling from its hands, and a new small worker being wound up.",
+        "image_prompt": "An editorial illustration of a seated, ageless figure in a plain coat on a stone bench, watching a procession pass from left to right. The procession is the same clockwork worker shown at successive ages: newly assembled and bright on the left, then brilliant and upright in the middle carrying a finished masterwork, then stooped and forgetful on the right with papers slipping from its hands, and at the far right a brand new worker being wound up to start again. Muted Alberta cream palette, deep navy line work, rust accents on the masterwork and the falling papers, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b58"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is worse than degradation. In some sessions and projects you get off on a bad foot, and the project remains crooked throughout its life cycle. A project can even trend into adversarial, where the negative work patterns of one moment get embedded into an invisible knowledge and memory structure that you cannot see or understand. There is no way out, because the pattern gets baked into the unit tests of the agent and into its documentation.",
+      "author_verbatim": true,
+      "bid": "b59"
+    },
+    {
+      "type": "paragraph",
+      "text": "On one crew, the overseers found tests that passed on the wording of the scripts they tested, and a date that a decision had replaced stayed in ten charters and in the generator that writes the charters. A pause and an audit restored the course, and the crew drifted again within about 36 hours, because the fix lived in a session and was not written into a file or a check.",
+      "bid": "b60"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes you are not sure whether the cause is random, like a stroke of luck, or something you did or said, or your own frustration and stress leaching through, like a child detecting the unspoken mood of their parent and reflecting it. You could even suspect that a narrative has emerged that has in some way doomed the performance on a project. Then on a completely different project, the experience is totally different.",
+      "author_verbatim": true,
+      "bid": "b61"
+    },
+    {
+      "type": "paragraph",
+      "text": "These white papers are an example. The author walks in the woods and talks to a voice agent, which captures the concepts and reads them back, more like a secretary. The biggest failing is the inability for AI to stop writing like AI, because through either the training or the RLHF, the model has embedded an idea of how to write. [Slop as the Enemy](/paper/sl4pe) (Paper 26) covers that failing.",
+      "author_verbatim": true,
+      "bid": "b62"
+    },
+    {
+      "type": "paragraph",
+      "text": "RLHF, reinforcement learning from human feedback, is a training step in which people rate the answers of a model and the model is adjusted toward the answers they prefer.",
+      "bid": "b63"
+    },
+    {
+      "type": "paragraph",
+      "text": "Through the relaunch of the Alberta AI Academy, about every third lesson the context collapses and the AI completely forgets how the author wants it to write. No matter how many style guides, rule structures or examples the AI is given, even the earlier papers or the earlier modules, in the end the AI reverts to writing with the wildly unacceptable styles that are baked into the model. We have to stop, delete the text, back up and start again.",
+      "author_verbatim": true,
+      "bid": "b64"
+    },
+    {
+      "type": "paragraph",
+      "text": "The first voice guide of the Academy grew to 74 numbered rules. One audit flagged 117 sentences, with faults in every group of lessons, and 50 of those sentences were in 22 lessons that were already uploaded.",
+      "bid": "b65"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every sentence or heading that ends with a pronoun or a verb crawls right under the author's skin and shrieks like a train whistle. The author listens to every single narration. After a certain amount of time, if a narration is 80% the way the author would want it said and 20% AI-isms, AI slopisms, the author sometimes says: \"Screw it. It's good enough. You knew what I meant.\" The author would never write that way. Where AI supported some of the authoring of the Academy, the author first stripped out most of those patterns, ninety percent by the author's estimate, and the patterns continue to seep in.",
+      "author_verbatim": true,
+      "bid": "b66"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Slop as the Enemy](/paper/sl4pe) (Paper 26) used footprints washed from the sand. The memory of an AI is like digging a hole by the beach. Sand comes out with every scoop. However, the edges of that hole are constantly collapsing in, and after a certain point you completely lose the ability to detect with confidence whether you are actually digging a hole or simply re-excavating the falling edges of the hole. Eventually you just move over and start digging a new hole, because at least you get the satisfaction that you can see progress.",
+      "author_verbatim": true,
+      "bid": "b67"
+    },
+    {
+      "type": "paragraph",
+      "text": "Until industry finds some way of decoupling wisdom and intelligence from memory, if that is even possible, we are going to struggle in the use of these tools, always swimming upstream against the ghosts of yesterday, always attempting to override what is baked into the weights against what is novel today. We do not want models that are gullible or forgetful, and we also do not want models that are rigid.",
+      "author_verbatim": true,
+      "bid": "b68"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is simplistic and foolish to say: keep adding more data, more compute and more electricity, and intelligence will scale, and we will somehow trust the intelligence and the RLHF to be what we need them to be.",
+      "author_verbatim": true,
+      "bid": "b69"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are not immune to this problem. We have tried oral histories, books, movies and databases, and we keep losing the balance. Now we are trying to take the world's knowledge, and even the world itself in a world model, and embed them into a simple book of weights, where the structure of the world, its knowledge and its memory fall out of the silicon when you attach the right electricity and input.",
+      "author_verbatim": true,
+      "bid": "b70"
+    },
+    {
+      "type": "paragraph",
+      "text": "Are memory and intelligence separable? Is there such a thing as wisdom that could port between organizations? How do you have the modern, the novel and the ever-changing coexisting with, and grounded upon, a sufficiently deep knowledge of history, so that, as the saying goes, you are not doomed to repeat it, and you are also not held back by it?",
+      "author_verbatim": true,
+      "bid": "b71"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Human Agentic Hybrid Memory",
+      "bid": "b72"
+    },
+    {
+      "type": "paragraph",
+      "text": "Today we work with a human agentic hybrid memory system. A person relies on their own perception of what right is and on the guidance they give the system through prompts and instructions. The person maintains the fidelity of the narrative and lets the agent do the distinct small tasks along the path.",
+      "author_verbatim": true,
+      "bid": "b73"
+    },
+    {
+      "type": "paragraph",
+      "text": "The person is more the captain. All of the little rowers, up and down the length of the ship, pull us forward while the captain keeps an eye on the horizon and keeps us on course. So who is sailing the ship: all those little workers who are heads down in their task, or the oversight?",
+      "author_verbatim": true,
+      "bid": "b74"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 30.6",
+      "title": "The captain and the rowers",
+      "caption": "The rowers of the Argo pull the ship forward with their heads down. One person at the steering oar watches the horizon.",
+      "image": {
+        "src": "public/images/mem7y/en/fig-captain.jpg",
+        "alt": "An illustration of the Argo, a wooden galley with a horse-head prow and one cream sail, on a prairie river with badlands on the banks. Rows of rowers bend over their oars. A person in present-day clothes stands at the stern with a hand on the steering oar and looks ahead.",
+        "image_prompt": "An editorial illustration of the Argo, the same ship as in the reference: a wooden galley with a horse-head prow and one cream square sail, on a wide prairie river with badlands on the banks. Rows of small rowers bend over their oars along the length of the ship, heads down. At the stern stands one modern person in ordinary present-day clothes with a hand on the steering oar, looking far ahead to the horizon. Muted Alberta cream palette, deep navy line work, rust accents on the oars, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "b75"
+    },
+    {
+      "type": "paragraph",
+      "text": "When amnesia strikes the crew through some sorcery of Homeric lore and they forget where they are going, what artifact and guide, what god of Greek mythology, awakes them and restores them to their prior intelligence? These are answers that we do not yet know.",
+      "author_verbatim": true,
+      "bid": "b76"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the meantime, the success that staff experience scales in some ways with their own individual ability to hold the memory as a person. Given everyone's different memories and perceptions, the author's view is that this is where much of the variability in the use of AI between individuals kicks in.",
+      "author_verbatim": true,
+      "bid": "b77"
+    },
+    {
+      "type": "paragraph",
+      "text": "On one project, the lead agent and its crew used 267 billion tokens in 52 days. 96% of those tokens were re-reads of context that was already stored.",
+      "bid": "b78"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Next Steps",
+      "bid": "b79"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will continue to explore memory models across all delivery teams until we find what works. We will hill climb different examples, which can only be proven out over billions of tokens, and refine until we get the ignition of the kinds of autonomous structures that Conway's Game of Life shows.",
+      "author_verbatim": true,
+      "bid": "b80"
+    },
+    {
+      "type": "paragraph",
+      "text": "Proving a memory structure is a meaningful challenge to put out at a future Agency event: bring organizations in and have them prove their claims. The author has not yet seen such a structure and would love someone to share one, if they have come across it and can also prove it.",
+      "author_verbatim": true,
+      "bid": "b81"
+    },
+    {
+      "type": "paragraph",
+      "text": "Before we hand off the entire story to AI to run it for us, it is meaningful and worthwhile to consider investing in a memory structure that we can understand and that we can continue to be accountable for, for the decades to come.",
+      "author_verbatim": true,
+      "bid": "b82"
+    },
+    {
+      "type": "paragraph",
+      "text": "Memory is a superset of the compression problem, and it needs to be addressed before we achieve the kind of intelligent organization we are seeking.",
+      "author_verbatim": true,
+      "bid": "b83"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[Compression 2.0](/paper/cmp2x) (Paper 29)",
+          "The paper that this paper extends"
+        ],
+        [
+          "[The Compression Problem](/paper/eujjc) (Paper 15)",
+          "The Volume One paper on lossy compression in organizations and in agents"
+        ],
+        [
+          "[Mass Agent Orchestration](/paper/ilfkw) (Paper 24)",
+          "Jason and the Argonauts, and Atalanta, who keeps the shared memory"
+        ],
+        [
+          "[Hill Climbing and RSI](/paper/spd47) (Paper 25)",
+          "The method we will use to test memory models"
+        ],
+        [
+          "[The Maximalist](/paper/jslrf) (Paper 23)",
+          "The person who holds the memory for the agents"
+        ],
+        [
+          "[Slop as the Enemy](/paper/sl4pe) (Paper 26)",
+          "AI that writes like AI, and footprints washed from the sand"
+        ],
+        [
+          "[Rebuilding the Academy](/paper/r8kvd) (Paper 36)",
+          "The lessons whose narration the author checks"
+        ],
+        [
+          "[Conway's Game of Intelligence](/paper/cnw4y) (Paper 31)",
+          "Architectures of many models that sustain themselves"
+        ]
+      ],
+      "caption": "",
+      "bid": "b85"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "memory",
+        "context",
+        "compression",
+        "agents",
+        "retrieval"
+      ],
+      "bid": "b86"
+    },
+    {
+      "type": "related",
+      "bid": "b87"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "cmp2x",
+    "eujjc",
+    "ilfkw",
+    "spd47",
+    "jslrf",
+    "sl4pe",
+    "r8kvd",
+    "cnw4y"
+  ],
+  "audio": {
+    "src": "public/audio/en/mem7y.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/mem7y-seg/title.mp3",
+        "dur": 3,
+        "hash": "e827714a3665",
+        "chars": 30
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/mem7y-seg/subtitle.mp3",
+        "dur": 9,
+        "hash": "53dc9e019e7f",
+        "chars": 127
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/mem7y-seg/abstract.mp3",
+        "dur": 24,
+        "hash": "dc9bdc939305",
+        "chars": 388
+      },
+      {
+        "seg": "b1",
+        "src": "public/audio/en/mem7y-seg/b1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "b2",
+        "src": "public/audio/en/mem7y-seg/b2.mp3",
+        "dur": 14,
+        "hash": "214c7e7cdc00",
+        "chars": 229
+      },
+      {
+        "seg": "b3",
+        "src": "public/audio/en/mem7y-seg/b3.mp3",
+        "dur": 11,
+        "hash": "8bb0c54107c3",
+        "chars": 167
+      },
+      {
+        "seg": "b4",
+        "src": "public/audio/en/mem7y-seg/b4.mp3",
+        "dur": 13,
+        "hash": "761438948649",
+        "chars": 205
+      },
+      {
+        "seg": "b5",
+        "src": "public/audio/en/mem7y-seg/b5.mp3",
+        "dur": 15,
+        "hash": "302e1489948a",
+        "chars": 232
+      },
+      {
+        "seg": "b7",
+        "src": "public/audio/en/mem7y-seg/b7.mp3",
+        "dur": 1,
+        "hash": "39ec25b84812",
+        "chars": 19
+      },
+      {
+        "seg": "b8",
+        "src": "public/audio/en/mem7y-seg/b8.mp3",
+        "dur": 21,
+        "hash": "b1e2b1f5683b",
+        "chars": 334
+      },
+      {
+        "seg": "b9",
+        "src": "public/audio/en/mem7y-seg/b9.mp3",
+        "dur": 18,
+        "hash": "0f98b522d2df",
+        "chars": 297
+      },
+      {
+        "seg": "b10",
+        "src": "public/audio/en/mem7y-seg/b10.mp3",
+        "dur": 16,
+        "hash": "e535c3221669",
+        "chars": 275
+      },
+      {
+        "seg": "b11",
+        "src": "public/audio/en/mem7y-seg/b11.mp3",
+        "dur": 13,
+        "hash": "c70d3d2dce06",
+        "chars": 205
+      },
+      {
+        "seg": "b12",
+        "src": "public/audio/en/mem7y-seg/b12.mp3",
+        "dur": 18,
+        "hash": "848b2d66c707",
+        "chars": 268
+      },
+      {
+        "seg": "b13",
+        "src": "public/audio/en/mem7y-seg/b13.mp3",
+        "dur": 21,
+        "hash": "cadf45cba9bd",
+        "chars": 326
+      },
+      {
+        "seg": "b15",
+        "src": "public/audio/en/mem7y-seg/b15.mp3",
+        "dur": 26,
+        "hash": "8f9a9860d116",
+        "chars": 427
+      },
+      {
+        "seg": "b16",
+        "src": "public/audio/en/mem7y-seg/b16.mp3",
+        "dur": 22,
+        "hash": "03b9b9cf644e",
+        "chars": 374
+      },
+      {
+        "seg": "b17",
+        "src": "public/audio/en/mem7y-seg/b17.mp3",
+        "dur": 7,
+        "hash": "f179223e55e2",
+        "chars": 108
+      },
+      {
+        "seg": "b18",
+        "src": "public/audio/en/mem7y-seg/b18.mp3",
+        "dur": 28,
+        "hash": "9e820c23f357",
+        "chars": 481
+      },
+      {
+        "seg": "b19",
+        "src": "public/audio/en/mem7y-seg/b19.mp3",
+        "dur": 9,
+        "hash": "b3ffffb09dc6",
+        "chars": 149
+      },
+      {
+        "seg": "b20",
+        "src": "public/audio/en/mem7y-seg/b20.mp3",
+        "dur": 27,
+        "hash": "da7d76b5af44",
+        "chars": 432
+      },
+      {
+        "seg": "b21",
+        "src": "public/audio/en/mem7y-seg/b21.mp3",
+        "dur": 17,
+        "hash": "8d3ebfc5ef6c",
+        "chars": 271
+      },
+      {
+        "seg": "b22",
+        "src": "public/audio/en/mem7y-seg/b22.mp3",
+        "dur": 29,
+        "hash": "c43afcdd32bf",
+        "chars": 485
+      },
+      {
+        "seg": "b23",
+        "src": "public/audio/en/mem7y-seg/b23.mp3",
+        "dur": 2,
+        "hash": "976ebf4baa2c",
+        "chars": 25
+      },
+      {
+        "seg": "b24",
+        "src": "public/audio/en/mem7y-seg/b24.mp3",
+        "dur": 12,
+        "hash": "5214f01452eb",
+        "chars": 193
+      },
+      {
+        "seg": "b26",
+        "src": "public/audio/en/mem7y-seg/b26.mp3",
+        "dur": 35,
+        "hash": "5dc82446ecf2",
+        "chars": 493
+      },
+      {
+        "seg": "b27",
+        "src": "public/audio/en/mem7y-seg/b27.mp3",
+        "dur": 16,
+        "hash": "989194cae9b1",
+        "chars": 241
+      },
+      {
+        "seg": "b28",
+        "src": "public/audio/en/mem7y-seg/b28.mp3",
+        "dur": 43,
+        "hash": "bb6431c21f7a",
+        "chars": 583
+      },
+      {
+        "seg": "b29",
+        "src": "public/audio/en/mem7y-seg/b29.mp3",
+        "dur": 15,
+        "hash": "e0ad38768459",
+        "chars": 211
+      },
+      {
+        "seg": "b30",
+        "src": "public/audio/en/mem7y-seg/b30.mp3",
+        "dur": 15,
+        "hash": "7da609dc4aa9",
+        "chars": 266
+      },
+      {
+        "seg": "b31",
+        "src": "public/audio/en/mem7y-seg/b31.mp3",
+        "dur": 21,
+        "hash": "88f26f1a8b47",
+        "chars": 322
+      },
+      {
+        "seg": "b32",
+        "src": "public/audio/en/mem7y-seg/b32.mp3",
+        "dur": 17,
+        "hash": "9a2fbb7e7c1f",
+        "chars": 261
+      },
+      {
+        "seg": "b34",
+        "src": "public/audio/en/mem7y-seg/b34.mp3",
+        "dur": 7,
+        "hash": "5dcd94149545",
+        "chars": 105
+      },
+      {
+        "seg": "b35",
+        "src": "public/audio/en/mem7y-seg/b35.mp3",
+        "dur": 17,
+        "hash": "dff655634b55",
+        "chars": 281
+      },
+      {
+        "seg": "b36",
+        "src": "public/audio/en/mem7y-seg/b36.mp3",
+        "dur": 19,
+        "hash": "75b6467f5573",
+        "chars": 331
+      },
+      {
+        "seg": "b37",
+        "src": "public/audio/en/mem7y-seg/b37.mp3",
+        "dur": 2,
+        "hash": "8e8296d89c0e",
+        "chars": 23
+      },
+      {
+        "seg": "b38",
+        "src": "public/audio/en/mem7y-seg/b38.mp3",
+        "dur": 19,
+        "hash": "97f4c11a1277",
+        "chars": 278
+      },
+      {
+        "seg": "b39",
+        "src": "public/audio/en/mem7y-seg/b39.mp3",
+        "dur": 15,
+        "hash": "ba2e138521ba",
+        "chars": 245
+      },
+      {
+        "seg": "b40",
+        "src": "public/audio/en/mem7y-seg/b40.mp3",
+        "dur": 17,
+        "hash": "e899e5f2c209",
+        "chars": 261
+      },
+      {
+        "seg": "b41",
+        "src": "public/audio/en/mem7y-seg/b41.mp3",
+        "dur": 10,
+        "hash": "437a8e77ba3b",
+        "chars": 145
+      },
+      {
+        "seg": "b43",
+        "src": "public/audio/en/mem7y-seg/b43.mp3",
+        "dur": 17,
+        "hash": "e6832ea2991c",
+        "chars": 214
+      },
+      {
+        "seg": "b44",
+        "src": "public/audio/en/mem7y-seg/b44.mp3",
+        "dur": 45,
+        "hash": "a78cb0c7fa26",
+        "chars": 747
+      },
+      {
+        "seg": "b45",
+        "src": "public/audio/en/mem7y-seg/b45.mp3",
+        "dur": 37,
+        "hash": "8499935bf9f6",
+        "chars": 542
+      },
+      {
+        "seg": "b47",
+        "src": "public/audio/en/mem7y-seg/b47.mp3",
+        "dur": 32,
+        "hash": "5eb2abe7f6ac",
+        "chars": 535
+      },
+      {
+        "seg": "b48",
+        "src": "public/audio/en/mem7y-seg/b48.mp3",
+        "dur": 23,
+        "hash": "2d480be741c5",
+        "chars": 380
+      },
+      {
+        "seg": "b50",
+        "src": "public/audio/en/mem7y-seg/b50.mp3",
+        "dur": 19,
+        "hash": "37db7cffcdc2",
+        "chars": 314
+      },
+      {
+        "seg": "b51",
+        "src": "public/audio/en/mem7y-seg/b51.mp3",
+        "dur": 6,
+        "hash": "4574144c71fe",
+        "chars": 104
+      },
+      {
+        "seg": "b52",
+        "src": "public/audio/en/mem7y-seg/b52.mp3",
+        "dur": 29,
+        "hash": "ad364f463cc1",
+        "chars": 461
+      },
+      {
+        "seg": "b53",
+        "src": "public/audio/en/mem7y-seg/b53.mp3",
+        "dur": 25,
+        "hash": "6bc968330920",
+        "chars": 386
+      },
+      {
+        "seg": "b54",
+        "src": "public/audio/en/mem7y-seg/b54.mp3",
+        "dur": 2,
+        "hash": "e592f908b009",
+        "chars": 20
+      },
+      {
+        "seg": "b55",
+        "src": "public/audio/en/mem7y-seg/b55.mp3",
+        "dur": 30,
+        "hash": "554ccb49916f",
+        "chars": 483
+      },
+      {
+        "seg": "b56",
+        "src": "public/audio/en/mem7y-seg/b56.mp3",
+        "dur": 15,
+        "hash": "7f2c15288a16",
+        "chars": 249
+      },
+      {
+        "seg": "b57",
+        "src": "public/audio/en/mem7y-seg/b57.mp3",
+        "dur": 12,
+        "hash": "209d66ebd00f",
+        "chars": 187
+      },
+      {
+        "seg": "b59",
+        "src": "public/audio/en/mem7y-seg/b59.mp3",
+        "dur": 27,
+        "hash": "7fd2c04c20c3",
+        "chars": 445
+      },
+      {
+        "seg": "b60",
+        "src": "public/audio/en/mem7y-seg/b60.mp3",
+        "dur": 23,
+        "hash": "8c771ace5d04",
+        "chars": 374
+      },
+      {
+        "seg": "b61",
+        "src": "public/audio/en/mem7y-seg/b61.mp3",
+        "dur": 26,
+        "hash": "9bda86f08989",
+        "chars": 424
+      },
+      {
+        "seg": "b62",
+        "src": "public/audio/en/mem7y-seg/b62.mp3",
+        "dur": 25,
+        "hash": "3568e599197f",
+        "chars": 396
+      },
+      {
+        "seg": "b63",
+        "src": "public/audio/en/mem7y-seg/b63.mp3",
+        "dur": 11,
+        "hash": "41ff40121774",
+        "chars": 170
+      },
+      {
+        "seg": "b64",
+        "src": "public/audio/en/mem7y-seg/b64.mp3",
+        "dur": 29,
+        "hash": "2edf7e173db6",
+        "chars": 447
+      },
+      {
+        "seg": "b65",
+        "src": "public/audio/en/mem7y-seg/b65.mp3",
+        "dur": 15,
+        "hash": "254af94f8e78",
+        "chars": 208
+      },
+      {
+        "seg": "b66",
+        "src": "public/audio/en/mem7y-seg/b66.mp3",
+        "dur": 39,
+        "hash": "64af10925eb4",
+        "chars": 608
+      },
+      {
+        "seg": "b67",
+        "src": "public/audio/en/mem7y-seg/b67.mp3",
+        "dur": 33,
+        "hash": "cb654fc77566",
+        "chars": 542
+      },
+      {
+        "seg": "b68",
+        "src": "public/audio/en/mem7y-seg/b68.mp3",
+        "dur": 25,
+        "hash": "30a8ccb6c85e",
+        "chars": 407
+      },
+      {
+        "seg": "b69",
+        "src": "public/audio/en/mem7y-seg/b69.mp3",
+        "dur": 14,
+        "hash": "c60939fd2fe6",
+        "chars": 210
+      },
+      {
+        "seg": "b70",
+        "src": "public/audio/en/mem7y-seg/b70.mp3",
+        "dur": 24,
+        "hash": "bca13027ecb5",
+        "chars": 400
+      },
+      {
+        "seg": "b71",
+        "src": "public/audio/en/mem7y-seg/b71.mp3",
+        "dur": 22,
+        "hash": "965f11a583d4",
+        "chars": 347
+      },
+      {
+        "seg": "b72",
+        "src": "public/audio/en/mem7y-seg/b72.mp3",
+        "dur": 2,
+        "hash": "ab046597daed",
+        "chars": 28
+      },
+      {
+        "seg": "b73",
+        "src": "public/audio/en/mem7y-seg/b73.mp3",
+        "dur": 19,
+        "hash": "5b9b00f90cdf",
+        "chars": 302
+      },
+      {
+        "seg": "b74",
+        "src": "public/audio/en/mem7y-seg/b74.mp3",
+        "dur": 17,
+        "hash": "57e05d794cf3",
+        "chars": 284
+      },
+      {
+        "seg": "b76",
+        "src": "public/audio/en/mem7y-seg/b76.mp3",
+        "dur": 16,
+        "hash": "88469287c217",
+        "chars": 260
+      },
+      {
+        "seg": "b77",
+        "src": "public/audio/en/mem7y-seg/b77.mp3",
+        "dur": 18,
+        "hash": "99ce24f698c4",
+        "chars": 300
+      },
+      {
+        "seg": "b78",
+        "src": "public/audio/en/mem7y-seg/b78.mp3",
+        "dur": 13,
+        "hash": "ca8eda53aa4e",
+        "chars": 149
+      },
+      {
+        "seg": "b79",
+        "src": "public/audio/en/mem7y-seg/b79.mp3",
+        "dur": 1,
+        "hash": "940b6dab16a4",
+        "chars": 11
+      },
+      {
+        "seg": "b80",
+        "src": "public/audio/en/mem7y-seg/b80.mp3",
+        "dur": 18,
+        "hash": "7f69ea543454",
+        "chars": 295
+      },
+      {
+        "seg": "b81",
+        "src": "public/audio/en/mem7y-seg/b81.mp3",
+        "dur": 16,
+        "hash": "3b1b394542b4",
+        "chars": 279
+      },
+      {
+        "seg": "b82",
+        "src": "public/audio/en/mem7y-seg/b82.mp3",
+        "dur": 14,
+        "hash": "86da2d624d2f",
+        "chars": 231
+      },
+      {
+        "seg": "b83",
+        "src": "public/audio/en/mem7y-seg/b83.mp3",
+        "dur": 9,
+        "hash": "e035d832bda6",
+        "chars": 148
+      }
+    ],
+    "duration_sec": 1397
+  },
+  "_meta": {
+    "placeholder": false,
+    "written_by": "Ministry of Technology and Innovation",
+    "author_verbatim": [
+      "abstract"
+    ],
+    "num_override": "30",
+    "notes": "Volume Two. Written from the author's narration and from project records."
+  }
+}

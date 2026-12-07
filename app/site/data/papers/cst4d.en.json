@@ -1,0 +1,1274 @@
+{
+  "id": "cst4d",
+  "num": "35",
+  "sequence": "35 of 38",
+  "volume": 2,
+  "tier": "Policy & People",
+  "title": "Costing AI Delivery",
+  "subtitle": "What one feature costs when traditional teams deliver it and when AI agents deliver it, and how the money we spend on sustainment can fund the rebuild of legacy systems.",
+  "track": "Factory 2.0",
+  "authors": [
+    "Janak Alford",
+    "Ministry of Technology and Innovation"
+  ],
+  "published": "2026-12-07",
+  "reading_min": 27,
+  "status": "Published",
+  "tags": [
+    "costing",
+    "sustainment",
+    "technical-debt",
+    "tokens",
+    "budget"
+  ],
+  "repo": null,
+  "abstract": "The Government of Alberta is measuring what it costs to deliver one feature of an application, by traditional teams and by AI agents. We scanned a decade of tickets, code repositories and project records to build a benchmark for traditional delivery, and we measured token usage across projects to build a comparable cost for agents. We use the two figures to inform budgets, to cost work in year and to model how sustainment money can fund the rebuild of legacy systems.",
+  "hero_image": {
+    "src": "public/images/cst4d/en/hero.jpg",
+    "alt": "An illustration of a brass balance scale on a wooden desk beside an open ledger. The left pan holds a tall stack of project binders and sits low. The right pan holds a small pile of round metal tokens. Behind the desk, rows of empty office chairs run along an open-plan floor.",
+    "image_prompt": "An editorial cover illustration of a brass balance scale standing on a long wooden office desk beside an open accounting ledger: on the left pan a tall heavy stack of bound project binders and timesheets, on the right pan a small neat pile of plain round metal tokens, with rows of empty office chairs receding into the background of a quiet open-plan floor. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+    "style_kind": "cover"
+  },
+  "tldr_presentation": {
+    "id": "cst4d-tldr",
+    "title": "Costing AI Delivery",
+    "locale": "en",
+    "owner_id": "cst4d",
+    "slides": [
+      {
+        "id": "01",
+        "title": "Costing AI Delivery",
+        "visual": "image",
+        "caption": "Paper 35 · Costing AI Delivery",
+        "subcaption": "The money has to come from somewhere.",
+        "image": {
+          "src": "public/images/cst4d/en/hero.jpg",
+          "alt": "An illustration of a brass balance scale on a wooden desk beside an open ledger. The left pan holds a tall stack of project binders and sits low. The right pan holds a small pile of round metal tokens. Behind the desk, rows of empty office chairs run along an open-plan floor.",
+          "image_prompt": "An editorial cover illustration of a brass balance scale standing on a long wooden office desk beside an open accounting ledger: on the left pan a tall heavy stack of bound project binders and timesheets, on the right pan a small neat pile of plain round metal tokens, with rows of empty office chairs receding into the background of a quiet open-plan floor. Muted Alberta cream palette, deep navy line work, rust accents, archival print quality. Wide cover aspect. No text, no lettering, no logos.",
+          "style_kind": "cover"
+        },
+        "text": "Costing AI Delivery. AI is a new cost for government, and the money has to come from somewhere. The biggest pot is application sustainment.",
+        "author_verbatim": true
+      },
+      {
+        "id": "02",
+        "title": "Cost per feature",
+        "visual": "stat",
+        "caption": "Traditional teams",
+        "visual_config": {
+          "stat_value": "$125,000 to $150,000",
+          "stat_label": "for one feature delivered end to end by traditional teams"
+        },
+        "text": "One feature delivered end to end by traditional teams costs about 125,000 to 150,000 dollars. The numbers are indicative.",
+        "author_verbatim": true
+      },
+      {
+        "id": "03",
+        "title": "With AI delivery",
+        "visual": "stat",
+        "caption": "AI delivery",
+        "visual_config": {
+          "stat_value": "About $3,000",
+          "stat_label": "a feature, with an allowance for human time and oversight"
+        },
+        "text": "With an allowance for human time and oversight, we estimate 3,000 dollars a feature, which is 42 to 50 times less than traditional delivery.",
+        "author_verbatim": true
+      },
+      {
+        "id": "04",
+        "title": "Measure your spread",
+        "visual": "stat",
+        "caption": "Treasury Boards",
+        "visual_config": {
+          "stat_value": "1 week",
+          "stat_label": "for a team of three to develop the cost of the current unit"
+        },
+        "text": "We recommend that every government measure its own spread, and that Treasury Boards ask for that analysis.",
+        "author_verbatim": true
+      }
+    ]
+  },
+  "embedded_presentations": [],
+  "sections": [
+    {
+      "n": "01",
+      "title": "Executive Summary"
+    },
+    {
+      "n": "02",
+      "title": "Sustainment Spending"
+    },
+    {
+      "n": "03",
+      "title": "Cost per Feature"
+    },
+    {
+      "n": "04",
+      "title": "The Rebuild Trade"
+    },
+    {
+      "n": "05",
+      "title": "Dark Data"
+    },
+    {
+      "n": "06",
+      "title": "Ground Truth"
+    },
+    {
+      "n": "07",
+      "title": "Budgets and Licences"
+    },
+    {
+      "n": "08",
+      "title": "Treasury Board Analysis"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "section_heading",
+      "n": "01",
+      "title": "Executive Summary",
+      "bid": "n1"
+    },
+    {
+      "type": "dropcap_paragraph",
+      "author_verbatim": true,
+      "bid": "n2",
+      "text": "AI is a new cost for government, and the money has to come from somewhere. The biggest pot is application sustainment, which typically takes 80% of a technology budget and leaves 20% for transformation. None of the metrics for sustainment look good: systems are not getting cheaper, safer, easier to use or better aligned to the law."
+    },
+    {
+      "type": "paragraph",
+      "text": "We set out to answer how much it costs to build an application. We chose the feature as the unit. We scanned about ten years of records from our product teams, and we measured token usage across agent projects to get a cost per agent hour.",
+      "author_verbatim": true,
+      "bid": "n3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The numbers are indicative. One feature delivered end to end by traditional teams costs about $125,000 to $150,000. An agent hour costs about $32. Measured on code alone, a feature built by agents costs as much as 3,000 times less. With an allowance for human time and oversight, we estimate $3,000 a feature, which is 42 to 50 times less than traditional delivery. At that spread, rebuilding a legacy application can cost less than one year of sustaining it, and sustainment after the rebuild costs less again.",
+      "author_verbatim": true,
+      "bid": "n4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Three problems remain. Our systems of record are inconsistent and incomplete, so we have to rebuild ground truth from first principles. Decades of integrations tie each system to many others. Each feature needs a person versed in it to approve it, and approving the methodology instead is an engineering problem we have not solved.",
+      "author_verbatim": true,
+      "bid": "n5"
+    },
+    {
+      "type": "paragraph",
+      "text": "We recommend that every government measure its own spread, and that Treasury Boards ask for that analysis.",
+      "author_verbatim": true,
+      "bid": "n6"
+    },
+    {
+      "type": "keystat",
+      "label": "COST OF ONE FEATURE",
+      "value": "$147,000 against $3,000",
+      "body": "On one major legacy system rebuild, a feature delivered end to end by traditional teams cost about $147,000. With AI delivery and an allowance for human time and oversight, we estimate about $3,000. The numbers are indicative.",
+      "bid": "n7"
+    },
+    {
+      "type": "section_heading",
+      "n": "02",
+      "title": "Sustainment Spending",
+      "bid": "n8"
+    },
+    {
+      "type": "paragraph",
+      "text": "We get asked a lot why Alberta is investing so heavily in AI. We talk about important things: cybersecurity, technical debt, the empowerment of staff, staying current, and keeping our systems safe and protected. There is also a financial aspect. AI costs money. It is a new cost, a thing we did not have before, like a new utility. Unlocking the opportunities comes with a lot of new consumption, and that money has to come from somewhere.",
+      "author_verbatim": true,
+      "bid": "n9"
+    },
+    {
+      "type": "paragraph",
+      "text": "The obvious area to look is where we spend money today, and where we get the highest and the lowest value from that money. A large amount of our budget goes towards maintaining our applications. That makes sense. We cannot simply let these systems not function. Keeping these systems working effectively is literally the purpose of the department.",
+      "author_verbatim": true,
+      "bid": "n10"
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem is the metrics by which you evaluate the success of this work. None of the metrics look good. Are the systems getting cheaper? No. The cost of information technology, according to Statistics Canada, is rising at nearly triple the rate of consumer price inflation. Are the systems getting safer? No. We see a mass explosion in the number of cyber vulnerabilities in our code. Are the systems getting easier to use? Not really. They are rusting out. They are not staying current with new operating systems and browsers, they do not work on your phone, and they do not work how people expect them to. Are they at least aligned to the law? Not really. Laws change, and systems take longer than the laws to change.",
+      "author_verbatim": true,
+      "bid": "n11"
+    },
+    {
+      "type": "paragraph",
+      "text": "Statistics Canada reports that the price of software and software licensing rose 6.0% in 2025, and the price of data processing and hosting rose 6.3% ([informatics professional services price indexes](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810013801)). The Consumer Price Index rose 2.1% in the same year ([Consumer Price Index portal](https://www.statcan.gc.ca/en/subjects-start/prices_and_price_indexes/consumer_price_indexes)). [Cyber 2.0](/paper/cyb2r) (Paper 27) describes the rise in vulnerabilities.",
+      "bid": "n12"
+    },
+    {
+      "type": "paragraph",
+      "text": "By any reasonable metric of success, the business of application sustainment is headed in the wrong direction. Yet this ministry has hundreds of millions of dollars of expense a year to support the IT systems of government. Some of it is paid through our core budget, and much of it is recovered from our partner ministries, who have to pay to support their own systems.",
+      "author_verbatim": true,
+      "bid": "n13"
+    },
+    {
+      "type": "paragraph",
+      "text": "Almost no one is happy with the situation. The vast majority of these systems are supported by vendors under contract, and the vendors are not thrilled either. It is increasingly difficult to find people who want to work on aging systems. People want to work on the new and have current skills. Demand grows as systems become more fragile, and critical systems need 24-hour support, so there is an economic opportunity for the vendors. It is a way to make money, and it is not the highest and best use of human time. Many of the vendors we meet who support our systems keenly want to work on the new, emerging opportunities. Collectively, we are all held back by the weight of technical debt.",
+      "author_verbatim": true,
+      "bid": "n14"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sustainment becomes a primary focus for two reasons. It is an obvious area of dissatisfaction for all parties, and economically it is not beneficial to the taxpayer. It is also the biggest opportunity for savings, the biggest pot of money to pull from. What typically happens in a budget is that 80% of the money is spent on sustainment and maybe 20% on transformation. Our job as leaders is to explore how to flip that ratio as much as possible and drive as much innovation spending as possible.",
+      "author_verbatim": true,
+      "bid": "n15"
+    },
+    {
+      "type": "paragraph",
+      "text": "The United States Government Accountability Office reports the same split: federal agencies have typically spent about 80% of their IT budgets on the operations and maintenance of existing systems ([GAO-25-107795](https://www.gao.gov/products/gao-25-107795)).",
+      "bid": "n16"
+    },
+    {
+      "type": "paragraph",
+      "text": "Practically and fiscally, sustainment is the most probable mechanism through which we can fund transformation and innovation, if we innovate in that area first. Technical debt becomes front and centre as an area of focus in the use of AI, and also, through efficiencies, as a way to fund AI.",
+      "author_verbatim": true,
+      "bid": "n17"
+    },
+    {
+      "type": "section_heading",
+      "n": "03",
+      "title": "Cost per Feature",
+      "bid": "n18"
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the things we set out to do this year is to figure out how much it costs to build an application. That is a difficult question to answer, because an application is not one thing. It is not just the code. It is the infrastructure, the training, the cybersecurity, the change management, the analysts and the database, the reporting and the accountabilities, and the integrations with other systems.",
+      "author_verbatim": true,
+      "bid": "n19"
+    },
+    {
+      "type": "paragraph",
+      "text": "Industry provides us with terms such as an epic and a feature. We multiply the complexity of a feature by its size, small, medium, large and extra large, to end up with a unit we call a capability point. One large, complex feature carries more capability points than a simple feature, even though each is one feature. In this paper we use the term feature.",
+      "author_verbatim": true,
+      "bid": "n20"
+    },
+    {
+      "type": "paragraph",
+      "text": "Luckily, we have a long record from our current product teams. Over roughly the last ten years, about 8,000 staff and contractors have taken part in the development and support of various IT solutions in some capacity. We have the hundreds of thousands of tickets that went into that work, and we have all of the GitHub histories and the repositories. We can develop heuristics to scan this record and create reasonable costing benchmarks that measure the cost of one feature delivered end to end by traditional teams.",
+      "author_verbatim": true,
+      "bid": "n21"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Git Insights](/paper/bbkac) (Paper 3) describes how we scanned the repositories and what we saw.",
+      "bid": "n22"
+    },
+    {
+      "type": "paragraph",
+      "text": "There is no way to answer this question definitively. Indicatively, on the best metric we have created today, one feature delivered end to end in a system costs about $125,000 to $150,000 Canadian. We have been able to measure that across tens of millions of dollars of projects with dozens of teams working on them. We can measure the median time from the opening of a ticket to its closure. We can measure rework. We can measure the time tax between teams that work in parallel on an initiative.",
+      "author_verbatim": true,
+      "bid": "n23"
+    },
+    {
+      "type": "paragraph",
+      "text": "The low figure is our early estimate, which [The Maximalist](/paper/jslrf) (Paper 23) reports. The high figure is a benchmark of one major legacy system rebuild. We sorted every ticket of its traditional product teams into features and other work, such as fixes, discovery, testing and support. The teams completed 285 features in 2.5 years, and a typical feature took 142 days from the day it was created to the day it was done. The spend over that period was $42 million Canadian for every contributor, which is about $147,000 for each completed feature.",
+      "bid": "n24"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same record shows the time tax. A ticket raised and closed inside one team took a median of 17 days. A ticket that depended on another team took a median of 99 days.",
+      "bid": "n25"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.1",
+      "title": "Time to close a ticket, inside a team and between teams",
+      "caption": "Median days: 16.9 for a ticket inside one team; 26.9 for a ticket raised by a member of another team; 99 for a ticket that depends on another team; 198.5 days of waiting for cross-team blockers still open in September 2026. On the AI-delivered rebuild a request between two agents was resolved in a median of 1.6 minutes.",
+      "image": {
+        "src": "public/images/cst4d/en/fig-31-3.jpg",
+        "alt": "Five horizontal bars drawn to scale in days. Ticket inside one team, median 16.9 days. Ticket raised by another team, median 26.9 days. Ticket that depends on another team, median 99 days. Cross-team blocker still open, median 198.5 days waiting, the longest bar. Request between two agents, median 1.6 minutes, in rust, a bar too short to see beyond a thin line.",
+        "image_prompt": "Drawn by code, not by an image model, from the figures in the caption. Script: scripts/draw-hours-bars.mjs.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "n26"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the agentic space, we can look at this in a couple of different ways to come up with a comparable number. First, by measuring token usage and the number of agents across numerous projects in a time window, we can develop the dollars per hour per agent: the agent hour. At our most recent check, an agent hour costs about $32. That is the cost of the tokens an agent consumes, after caching, at the input and output ratio of the leading frontier models in the world, in this case a mix of Opus 5.5 and Fable 5.2 with Gemini 4 Neon. Compared with a human contractor, that is about a fifth of the cost per hour, and the throughput in that hour is much, much higher.",
+      "author_verbatim": true,
+      "bid": "n27"
+    },
+    {
+      "type": "paragraph",
+      "text": "We priced one week of agent work across 25 projects, reply by reply, at the published list prices of the model vendors in US dollars. A list price is not the amount paid. The median was about $32 an agent hour, and the middle half of the projects ran from about $20 to $42. An agent hour here counts only the time an agent was active, which is why the figure is higher than the cost of an agent hour in The Maximalist.",
+      "bid": "n28"
+    },
+    {
+      "type": "paragraph",
+      "text": "Then we look at the cost of a feature. Measured just at the code level, the cost of a feature is as much as 3,000 times lower than the human cost per feature. The AI figure does not include the other human work of change management, research, design and communication. The AI does design as part of its coding work, and it is capable of developing change management, but those are additional agent hours. If code is the metric, line for line and at equivalent or superior quality, the agents are about 3,000 times cheaper.",
+      "author_verbatim": true,
+      "bid": "n29"
+    },
+    {
+      "type": "paragraph",
+      "text": "In one week of the rebuild of the same major legacy system, a work item with merged code cost about $43.50 in tokens at list prices. Against about $147,000 for a feature, the difference is more than 3,000 times. The two figures measure different things. The traditional figure pays for a whole programme, with its discovery, design, change management and the support of a live service. A feature is a larger unit than a work item. The work items of the rebuild have merged code and are not yet accepted, and the rebuild builds on what the first programme had already found and written.",
+      "bid": "n30"
+    },
+    {
+      "type": "paragraph",
+      "text": "When we gross that up for the human time that goes into the work and for oversight, we have settled on something closer to $3,000 a feature. That figure provides some allotment for the other human elements, and we are comfortable adjusting it if it turns out to be too low in aggregate.",
+      "author_verbatim": true,
+      "bid": "n31"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is an unfortunate coincidence that 3,000 came up in both of those scenarios. The real cost differential per feature that we use for estimating purposes is $125,000 divided by $3,000, with all other activities that are not centred on AI left offside, and with licensing and infrastructure costs kept equal between the two.",
+      "author_verbatim": true,
+      "bid": "n32"
+    },
+    {
+      "type": "paragraph",
+      "text": "That is about 42 times at $125,000 a feature and 50 times at $150,000.",
+      "bid": "n33"
+    },
+    {
+      "type": "table",
+      "title": "Three figures on three bases",
+      "columns": [
+        "Figure",
+        "What it measures"
+      ],
+      "rows": [
+        [
+          "About $125,000 to $150,000",
+          "One feature delivered end to end by traditional teams, with every contributor counted. The benchmark of one major legacy system rebuild is about $147,000."
+        ],
+        [
+          "About $3,000",
+          "One feature with AI delivery, with an allowance for human time and oversight. This is the figure we use for estimating."
+        ],
+        [
+          "About $43.50",
+          "One work item on the rebuild, agent tokens only, at list prices in US dollars."
+        ]
+      ],
+      "caption": "The first figure against the second is 42 to 50 times. The first against the third is more than 3,000 times, at the code level only.",
+      "bid": "n34"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.2",
+      "title": "The cost of one unit of delivery",
+      "caption": "About $147,000 for one feature delivered by traditional teams on one major legacy system rebuild; about $3,000 for one feature with AI delivery and people included; about $43.50 in tokens for one work item.",
+      "image": {
+        "src": "public/images/cst4d/en/fig-feature-cost.jpg",
+        "alt": "Three horizontal bars drawn to scale. One feature, traditional teams, about $147,000, fills the full width. One feature, AI delivery with people included, about $3,000, in rust, is a thin sliver. One work item, agent tokens only, about $43.50, is a hairline.",
+        "image_prompt": "Drawn by code (scripts/draw-hours-bars.mjs), with no image model. Three horizontal bars drawn to scale. One feature, traditional teams, about $147,000, fills the full width. One feature, AI delivery with people included, about $3,000, in rust, is a thin sliver. One work item, agent tokens only, about $43.50, is a hairline.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "n35"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have also benchmarked rework. Agent rework is between 10% and 20%, and human rework is higher. Many of the human activities themselves are still manual, and a disproportionately large tax on time is paid as a result. That tax is not the agent cost. It is the time cost of the humans waiting. If ten experts are helping to design an application, and those experts have to wait two weeks for access to the user testing environment because of some other delay in the pipeline, instead of waiting an hour, the project bears the cost of that delay and begins to get more expensive.",
+      "author_verbatim": true,
+      "bid": "n36"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the ticket record of the traditional teams, fixes add 28% to 47% on top of the work on features. [Hill Climbing and RSI](/paper/spd47) (Paper 25) describes how we measure the rework of agents, and The Maximalist describes the time tax of manual activities.",
+      "bid": "n37"
+    },
+    {
+      "type": "section_heading",
+      "n": "04",
+      "title": "The Rebuild Trade",
+      "bid": "n38"
+    },
+    {
+      "type": "paragraph",
+      "text": "This opens up a tremendous opportunity. Look at how we address technical debt. One way is through sustainment activities, just keeping the lights on. AI is quite capable of doing that. In the author's view, AI is more capable as a maintainer than as a builder, because it works within an existing framework where it makes only marginal, incremental changes, and presumably a test and quality framework is already built into the code.",
+      "author_verbatim": true,
+      "bid": "n39"
+    },
+    {
+      "type": "paragraph",
+      "text": "If we treat the money we spend on sustainment as money we can unlock for application development, we suddenly have a tantalizing ability. Say the applications we are sustaining come to a thousand features, and we spend $10 million a year sustaining them. If those features cost only $3,000 each to replace, the rebuild costs $3 million.",
+      "author_verbatim": true,
+      "bid": "n40"
+    },
+    {
+      "type": "paragraph",
+      "text": "We have unlocked two things. We have unlocked savings, because the rebuild is now cheaper than the maintenance. We have also opened a pathway to longer-term savings. Downstream sustainment costs will be, let us say, 50 times cheaper as AI takes over the sustainment of these applications as well. Divide $10 million a year by 50 and we end up with $200,000 a year. The rebuild is capital, and we pay to sustain the old applications during the rebuild.",
+      "author_verbatim": true,
+      "bid": "n41"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33) describes how AI takes over sustainment after a rebuild.",
+      "bid": "n42"
+    },
+    {
+      "type": "table",
+      "title": "The rebuild trade, an illustration",
+      "columns": [
+        "Item",
+        "Current path",
+        "Rebuild path"
+      ],
+      "rows": [
+        [
+          "Application size",
+          "1,000 features",
+          "1,000 features"
+        ],
+        [
+          "Sustainment a year",
+          "$10 million",
+          "$200,000 after the rebuild"
+        ],
+        [
+          "Rebuild cost",
+          "None",
+          "$3 million (1,000 features at $3,000)"
+        ],
+        [
+          "Year one",
+          "$10 million",
+          "$13 million (the rebuild and one year of the old sustainment)"
+        ],
+        [
+          "Four years",
+          "$40 million",
+          "$13.6 million"
+        ],
+        [
+          "Five years",
+          "$50 million",
+          "$13.8 million"
+        ]
+      ],
+      "caption": "The figures are illustrative and are not measured results. The illustration assumes that the rebuild takes one year. The rebuild path costs $3 million more in year one, and saves about $26 million over four years and about $36 million over five.",
+      "bid": "n43"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.3",
+      "title": "The rebuild trade over five years",
+      "caption": "Illustrative figures for 1,000 features. The current path costs $10 million in year one and $50 million over five years. The rebuild path costs $13 million in year one and $13.8 million over five years.",
+      "image": {
+        "src": "public/images/cst4d/en/fig-rebuild-trade.jpg",
+        "alt": "Four horizontal bars drawn to scale. Current path, year one, $10 million. Rebuild path, year one, $13 million. Current path, five years, $50 million, the longest. Rebuild path, five years, $13.8 million, in rust.",
+        "image_prompt": "Drawn by code (scripts/draw-hours-bars.mjs), with no image model. Four horizontal bars drawn to scale. Current path, year one, $10 million. Rebuild path, year one, $13 million. Current path, five years, $50 million, the longest. Rebuild path, five years, $13.8 million, in rust.",
+        "style_kind": "diagram",
+        "external": true
+      },
+      "bid": "n44"
+    },
+    {
+      "type": "section_heading",
+      "n": "05",
+      "title": "Dark Data",
+      "bid": "n45"
+    },
+    {
+      "type": "paragraph",
+      "text": "This costing work is foundational. If government cannot firmly articulate how much things cost, we cannot plan properly, build properly, scope properly or resource properly. We have decades of information sitting in dark data, underused. Those hundreds of thousands of tickets, those hundreds of millions of lines of code and those tens of thousands of pull requests all tell a story of how much things cost.",
+      "author_verbatim": true,
+      "bid": "n46"
+    },
+    {
+      "type": "paragraph",
+      "text": "The only way to read that story and understand it is with AI. To study the shape of the data, to learn the heuristics for measuring these things, and to itemize the outliers, such as the little licences or systems of lock-in that hold us back: this is the domain of AI.",
+      "author_verbatim": true,
+      "bid": "n47"
+    },
+    {
+      "type": "pullquote",
+      "text": "If government cannot firmly articulate how much things cost, we cannot plan properly.",
+      "cite": "Paper 35 · Costing AI Delivery",
+      "author_verbatim": true,
+      "bid": "n48"
+    },
+    {
+      "type": "paragraph",
+      "text": "It does not take a lot of time. We estimate that a reasonable finance team and somebody knowledgeable about the core systems, a team of three, would take about a week in any organization with reasonable record keeping to develop the cost of the current unit. The cost of the AI unit is a moving target.",
+      "author_verbatim": true,
+      "bid": "n49"
+    },
+    {
+      "type": "paragraph",
+      "text": "The spread is so significant that any organization that is not looking at this is walking into an arbitrage situation. If the cost per feature for us is $3,000, the cost for your vendor is $3,000. But they may in fact be selling it to you for closer to $150,000. That is a fairly big spread from a profitability standpoint.",
+      "author_verbatim": true,
+      "bid": "n50"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are a lot of bespoke parts to how Alberta got to this point, and none that could not be recreated by following the Alberta AI Academy and these white papers.",
+      "author_verbatim": true,
+      "bid": "n51"
+    },
+    {
+      "type": "section_heading",
+      "n": "06",
+      "title": "Ground Truth",
+      "bid": "n52"
+    },
+    {
+      "type": "paragraph",
+      "text": "These numbers are indicative. They presuppose that we are able to re-engineer the process sufficiently that AI can lead through a lot of this work. Costing will in some way stay impossible to state definitively.",
+      "author_verbatim": true,
+      "bid": "n53"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest problem we found is that our systems of record are insufficient to draw any conclusions definitively. Decades of information are inconsistent and incomplete. That is where the Garage and the Git Insights Hub are so foundational for any organization that wants to do this, because you have to rebuild ground truth.",
+      "author_verbatim": true,
+      "bid": "n54"
+    },
+    {
+      "type": "paragraph",
+      "text": "[AI Garage 2.0](/paper/gr4ge) (Paper 28) describes that work, and an Alberta AI Academy lesson, Mapping an Entire Ministry, shows the scan of a whole ministry.",
+      "bid": "n55"
+    },
+    {
+      "type": "paragraph",
+      "text": "People say that you have to fix your data to work with AI. It is true. At the same time, AI is the only thing that is capable of fixing your data, so you are in a bit of a catch-22. You have to start with messy data and work your way towards refined, high-quality data, and you do that by fixing your methodology and not your information: you go back to first principles and pull in the truth from there. Without first principles, it is fundamentally impossible to reconcile the faulty information in our systems today, and you are left lost in the weeds, with less than perfect clarity.",
+      "author_verbatim": true,
+      "bid": "n56"
+    },
+    {
+      "type": "pullquote",
+      "text": "AI is the only thing that is capable of fixing your data.",
+      "cite": "Paper 35 · Costing AI Delivery",
+      "author_verbatim": true,
+      "bid": "n57"
+    },
+    {
+      "type": "paragraph",
+      "text": "The other challenge is the amount of transformation. Say we plan to replace a thousand features within the year, and the year is 250 working days. That means replacing four features a day, end to end. AI is capable of that, provided the specifications are correct and exact and the AI can build towards a standard. It also requires that each feature is in some way standalone and does not depend on another feature.",
+      "author_verbatim": true,
+      "bid": "n58"
+    },
+    {
+      "type": "paragraph",
+      "text": "The real problem is that applications have been hot-wired together so inconsistently over decades that every protocol imaginable, or at least practical, over the last 30 years is applied in our environment. Every FTP transaction, direct database transaction, SOAP transaction, data download, CSV file and email stands between us and a clean implementation. Every government system has been hot-wired into every other government system on a limited basis, often with legislative limits on the specific fields that can be shared, or with memoranda of understanding or common data sharing agreements. As a result, the contracts by which data moves between systems are also inconsistent.",
+      "author_verbatim": true,
+      "bid": "n59"
+    },
+    {
+      "type": "paragraph",
+      "text": "It is like opening the hood of your car and finding that every single thing has been hot-wired to every other thing. Or, even worse, it is like opening the wall of your house and finding every voltage and wire type, data cable, copper and aluminum, all intermixed together. In some ways the only way forward is to rip off all the drywall, tear out all of the cabling and start over with a fresh standard. Until then you are always left with a bit of a fire risk.",
+      "author_verbatim": true,
+      "bid": "n60"
+    },
+    {
+      "type": "figure",
+      "fno": "FIG. 35.4",
+      "title": "Behind the wall",
+      "caption": "Every voltage and wire type, intermixed over decades. The only way forward is to tear out the cabling and start over with a fresh standard.",
+      "image": {
+        "src": "public/images/cst4d/en/fig-wall.jpg",
+        "alt": "An illustration of a house wall with the drywall torn away. Between the wooden studs is a dense tangle of old and new wires, cables and junction boxes of every kind. An electrician seen from behind shines a flashlight into the opening and holds a pair of cutters. One neat coil of new cable lies on the floor.",
+        "image_prompt": "An editorial illustration of the inside of a house wall with the drywall cut away in a large ragged opening. Behind the wall is a dense tangle of every kind of wiring from many decades, all intermixed: old cloth-covered wires, copper and aluminum cables, telephone wire, coaxial cable, ribbon cable and data cables, spliced and twisted together in knots between the wooden studs, with mismatched junction boxes. One electrician in plain work clothes, seen from behind, stands before the opening holding a flashlight and a pair of cutters, and beside them on the floor lies one neat new coil of a single standard cable. Muted Alberta cream palette, deep navy line work, rust accents on the tangled wires, archival print quality. Wide aspect. No text, no lettering, no logos.",
+        "style_kind": "cover"
+      },
+      "bid": "n61"
+    },
+    {
+      "type": "paragraph",
+      "text": "So the biggest challenge is not whether AI can build the thing. The challenge is how deeply we can rip down our presuppositions of how government is supposed to interact while we maintain the functioning of government day to day. This is the problem that organizations have painted themselves into. It is in part the compression problem that [Compression 2.0](/paper/cmp2x) (Paper 29) describes.",
+      "author_verbatim": true,
+      "bid": "n62"
+    },
+    {
+      "type": "paragraph",
+      "text": "In some ways you almost have to rebuild a fresh government from the ground up, beside the old one. It is a little like John Scalzi's novel Old Man's War, where, to create a new generation of super soldiers, senior citizens have their consciousness transplanted into a brand new body. By all intents it is them. But in fact it is in no way them at all: it is a brand new body, a young, fit super soldier. We need to figure out how to do that here. We cannot return this patient to 20 years old one organ and one surgery at a time. We need to transfer the consciousness over and leave the old body behind.",
+      "author_verbatim": true,
+      "bid": "n63"
+    },
+    {
+      "type": "paragraph",
+      "text": "That is a real leapfrog. The countries that are notable in their digital transformation are all countries that booted up in the last 50 or 60 years from essentially nothing: Estonia after the Soviet period, the United Arab Emirates since the founding of the country, and Singapore since the founding of that country. The speed at which an organization can unburden itself of the old way, or divorce itself from it, will be the indicator of the velocity it can achieve.",
+      "author_verbatim": true,
+      "bid": "n64"
+    },
+    {
+      "type": "paragraph",
+      "text": "Four features a day also presupposes that people are available who are sufficiently versed in each feature to approve it when it is done. There is an alternate way of working. If we agree on the legal protocols, the regulatory standards and the other standards that must be met, whether for accessibility, security or legality, which are what the people would use to sign off in the first place, then it is arguable that we do not need people to do that checking. If the people were only going to measure the feature against the rule book, and AI is capable of measuring the feature against the rule book, then the people move up a level of abstraction. They authorize the methodology by which a reasonable person would approve the system, and that becomes their primary means of approval. It replaces a feature-by-feature user testing flow of clicking buttons in browsers, which is perhaps the least optimized use of time for people who are subject-matter specialists.",
+      "author_verbatim": true,
+      "bid": "n65"
+    },
+    {
+      "type": "paragraph",
+      "text": "We are starting to look at that as a way of managing these larger projects, and a major legacy system rebuild is starting to lay the groundwork. We have by no means solved that problem. It is one of the remaining engineering problems that we must solve before this kind of wholesale optimization is achievable.",
+      "author_verbatim": true,
+      "bid": "n66"
+    },
+    {
+      "type": "paragraph",
+      "text": "The work items of that rebuild are not yet accepted. Other systems built with agents are in production, including [Atlas](/paper/at1as) (Paper 38), [ABC](/paper/abc5m) (Paper 32) and the MVAI service that [Storytelling in the AI Age](/paper/mv2ai) (Paper 37) describes.",
+      "bid": "n67"
+    },
+    {
+      "type": "section_heading",
+      "n": "07",
+      "title": "Budgets and Licences",
+      "bid": "n68"
+    },
+    {
+      "type": "paragraph",
+      "text": "We already use this methodology to inform future budgeting. We use it to inform costing in year, and to model our maximum current allotment: how much more can we do for less? Instead of cost savings, we are looking at cost optimization and throughput maximization. The capital cost of building a system shifts, and new measurements are required to keep track of the token spend and the other associated infrastructure costs that would otherwise be discounted as operating expenses. There is work to do there.",
+      "author_verbatim": true,
+      "bid": "n69"
+    },
+    {
+      "type": "paragraph",
+      "text": "The benchmark of the major legacy system rebuild, with its $42 million over 2.5 years, is the subject of an Alberta AI Academy lesson, Estimating the Token Cost per Feature.",
+      "bid": "n70"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is not simply a matter of replacing time and materials from vendor partners. Many of these legacy systems are built on a pastiche of legacy licences. Small components have made their way into the core of government operations and have become wired into many of our legacy applications, in a way that makes it impossible to extricate ourselves from these contracts. We fall into a dependency on a single vendor. We become beholden to these companies, and they become embedded in our operations, which is not always the best relationship for either party.",
+      "author_verbatim": true,
+      "bid": "n71"
+    },
+    {
+      "type": "paragraph",
+      "text": "These companies have moved on and built more innovative things, but the legacy nature of our systems requires us to continue to use the old product, and requires them to continue to support a product that they do not want to support any more. That is part of what drives costs up. We cannot shift onto the latest, more optimized products, and they need to maintain multiple suites in parallel, which is a cost driver for them as well, although arguably the application of AI should reduce that in time.",
+      "author_verbatim": true,
+      "bid": "n72"
+    },
+    {
+      "type": "paragraph",
+      "text": "This methodology breaks open that area of cost. Most of these products do some sort of data transformation under the hood, or are some sort of dashboard on top. A lot of this is easily replaced with open source code developed by AI and then shared broadly back into a larger community, including the vendor community if the code is co-developed with us. All of our code is, by policy, licensed MIT.",
+      "author_verbatim": true,
+      "bid": "n73"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cyber 2.0 describes the Open Source Code Policy.",
+      "bid": "n74"
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of these products cost between $100,000 and $1 million a year in licensing and have been present for decades. AI is quite capable of modernizing and replacing the functionality of those products with a drop-in replacement. That is part of what we need to do to modernize ourselves away from this technical debt.",
+      "author_verbatim": true,
+      "bid": "n75"
+    },
+    {
+      "type": "section_heading",
+      "n": "08",
+      "title": "Treasury Board Analysis",
+      "bid": "n76"
+    },
+    {
+      "type": "paragraph",
+      "text": "We will solve sign-off on the methodology, build the new measurements for token spend and infrastructure costs, and adjust the $3,000 a feature if it proves too low in aggregate.",
+      "author_verbatim": true,
+      "bid": "n77"
+    },
+    {
+      "type": "paragraph",
+      "text": "We would argue that it is impossible to meet your Treasury Board requirements for strong fiscal due diligence if you do not effectively measure what the spread is for you and your teams, and start to use tools like the AI Garage and the AI Factory in production.",
+      "author_verbatim": true,
+      "bid": "n78"
+    },
+    {
+      "type": "paragraph",
+      "text": "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9) describes production through the AI Factory.",
+      "bid": "n79"
+    },
+    {
+      "type": "paragraph",
+      "text": "We strongly recommend that any other government do the fiscally responsible thing. We recommend that Treasury Boards across Canada demand the kind of analysis we describe, and support the projects that have done a reasonable amount of due diligence early to find those operational and capital savings, and that provide the evidence within the body of their submissions.",
+      "author_verbatim": true,
+      "bid": "n80"
+    },
+    {
+      "type": "table",
+      "title": "Related papers",
+      "columns": [
+        "Paper",
+        "Why it is related"
+      ],
+      "rows": [
+        [
+          "[Git Insights](/paper/bbkac) (Paper 3)",
+          "How we scanned the repositories and what we saw"
+        ],
+        [
+          "[The AI Factory: Orchestration and Observation (Nexus)](/paper/uwpxr) (Paper 9)",
+          "Production through the AI Factory"
+        ],
+        [
+          "[The Maximalist](/paper/jslrf) (Paper 23)",
+          "The early estimate of cost per feature, and the time tax of manual activities"
+        ],
+        [
+          "[AI Garage 2.0](/paper/gr4ge) (Paper 28)",
+          "Rebuilding ground truth"
+        ],
+        [
+          "[Compression 2.0](/paper/cmp2x) (Paper 29)",
+          "The compression problem"
+        ],
+        [
+          "[Self-Healing Applications and the Future of Sustainment](/paper/sh3al) (Paper 33)",
+          "AI taking over sustainment after a rebuild"
+        ]
+      ],
+      "bid": "n81"
+    },
+    {
+      "type": "tag_row",
+      "tags": [
+        "costing",
+        "sustainment",
+        "technical-debt",
+        "tokens",
+        "budget"
+      ],
+      "bid": "n82"
+    },
+    {
+      "type": "related",
+      "bid": "n83"
+    }
+  ],
+  "category": "paper",
+  "related": [
+    "bbkac",
+    "uwpxr",
+    "jslrf",
+    "gr4ge",
+    "cmp2x",
+    "sh3al"
+  ],
+  "_meta": {
+    "placeholder": false,
+    "num_override": "35",
+    "written_by": "Ministry of Technology and Innovation",
+    "notes": "Volume Two. Written from the author's narration and from project records.",
+    "author_verbatim": [
+      "abstract"
+    ]
+  },
+  "audio": {
+    "src": "public/audio/en/cst4d.mp3",
+    "segments": [
+      {
+        "seg": "title",
+        "src": "public/audio/en/cst4d-seg/title.mp3",
+        "dur": 3,
+        "hash": "ff13ae1e7d84",
+        "chars": 28
+      },
+      {
+        "seg": "subtitle",
+        "src": "public/audio/en/cst4d-seg/subtitle.mp3",
+        "dur": 11,
+        "hash": "3a5b5d1992c2",
+        "chars": 169
+      },
+      {
+        "seg": "abstract",
+        "src": "public/audio/en/cst4d-seg/abstract.mp3",
+        "dur": 31,
+        "hash": "9c9bba9774fd",
+        "chars": 481
+      },
+      {
+        "seg": "n1",
+        "src": "public/audio/en/cst4d-seg/n1.mp3",
+        "dur": 1,
+        "hash": "e94ad6a82796",
+        "chars": 18
+      },
+      {
+        "seg": "n2",
+        "src": "public/audio/en/cst4d-seg/n2.mp3",
+        "dur": 22,
+        "hash": "59d50dcfe047",
+        "chars": 333
+      },
+      {
+        "seg": "n3",
+        "src": "public/audio/en/cst4d-seg/n3.mp3",
+        "dur": 14,
+        "hash": "5d90977e1704",
+        "chars": 239
+      },
+      {
+        "seg": "n4",
+        "src": "public/audio/en/cst4d-seg/n4.mp3",
+        "dur": 38,
+        "hash": "98c159f849bf",
+        "chars": 511
+      },
+      {
+        "seg": "n5",
+        "src": "public/audio/en/cst4d-seg/n5.mp3",
+        "dur": 21,
+        "hash": "55d24b7476d5",
+        "chars": 331
+      },
+      {
+        "seg": "n6",
+        "src": "public/audio/en/cst4d-seg/n6.mp3",
+        "dur": 6,
+        "hash": "bc443e069798",
+        "chars": 106
+      },
+      {
+        "seg": "n8",
+        "src": "public/audio/en/cst4d-seg/n8.mp3",
+        "dur": 2,
+        "hash": "c07657608ba4",
+        "chars": 21
+      },
+      {
+        "seg": "n9",
+        "src": "public/audio/en/cst4d-seg/n9.mp3",
+        "dur": 29,
+        "hash": "f5c1e26cf9eb",
+        "chars": 439
+      },
+      {
+        "seg": "n10",
+        "src": "public/audio/en/cst4d-seg/n10.mp3",
+        "dur": 20,
+        "hash": "85ad28d8bd4a",
+        "chars": 347
+      },
+      {
+        "seg": "n11",
+        "src": "public/audio/en/cst4d-seg/n11.mp3",
+        "dur": 44,
+        "hash": "0a87eb342d3c",
+        "chars": 721
+      },
+      {
+        "seg": "n12",
+        "src": "public/audio/en/cst4d-seg/n12.mp3",
+        "dur": 28,
+        "hash": "202e26a366c2",
+        "chars": 522
+      },
+      {
+        "seg": "n13",
+        "src": "public/audio/en/cst4d-seg/n13.mp3",
+        "dur": 22,
+        "hash": "254f3850bc18",
+        "chars": 370
+      },
+      {
+        "seg": "n14",
+        "src": "public/audio/en/cst4d-seg/n14.mp3",
+        "dur": 43,
+        "hash": "82e930521de3",
+        "chars": 692
+      },
+      {
+        "seg": "n15",
+        "src": "public/audio/en/cst4d-seg/n15.mp3",
+        "dur": 33,
+        "hash": "e6ba6252dbe4",
+        "chars": 496
+      },
+      {
+        "seg": "n16",
+        "src": "public/audio/en/cst4d-seg/n16.mp3",
+        "dur": 16,
+        "hash": "783a8a0dc963",
+        "chars": 259
+      },
+      {
+        "seg": "n17",
+        "src": "public/audio/en/cst4d-seg/n17.mp3",
+        "dur": 19,
+        "hash": "e03f4a6133a5",
+        "chars": 291
+      },
+      {
+        "seg": "n18",
+        "src": "public/audio/en/cst4d-seg/n18.mp3",
+        "dur": 1,
+        "hash": "48511fec3320",
+        "chars": 17
+      },
+      {
+        "seg": "n19",
+        "src": "public/audio/en/cst4d-seg/n19.mp3",
+        "dur": 25,
+        "hash": "f86b0150c764",
+        "chars": 404
+      },
+      {
+        "seg": "n20",
+        "src": "public/audio/en/cst4d-seg/n20.mp3",
+        "dur": 25,
+        "hash": "a39f5cd8c679",
+        "chars": 356
+      },
+      {
+        "seg": "n21",
+        "src": "public/audio/en/cst4d-seg/n21.mp3",
+        "dur": 31,
+        "hash": "0cc125070558",
+        "chars": 518
+      },
+      {
+        "seg": "n22",
+        "src": "public/audio/en/cst4d-seg/n22.mp3",
+        "dur": 6,
+        "hash": "2da125b23287",
+        "chars": 97
+      },
+      {
+        "seg": "n23",
+        "src": "public/audio/en/cst4d-seg/n23.mp3",
+        "dur": 32,
+        "hash": "82201535e2c6",
+        "chars": 497
+      },
+      {
+        "seg": "n24",
+        "src": "public/audio/en/cst4d-seg/n24.mp3",
+        "dur": 39,
+        "hash": "ffe67c8108f1",
+        "chars": 556
+      },
+      {
+        "seg": "n25",
+        "src": "public/audio/en/cst4d-seg/n25.mp3",
+        "dur": 13,
+        "hash": "4317c3cd1c89",
+        "chars": 169
+      },
+      {
+        "seg": "n27",
+        "src": "public/audio/en/cst4d-seg/n27.mp3",
+        "dur": 44,
+        "hash": "c4195be94ae5",
+        "chars": 665
+      },
+      {
+        "seg": "n28",
+        "src": "public/audio/en/cst4d-seg/n28.mp3",
+        "dur": 28,
+        "hash": "e236c7dc1a16",
+        "chars": 418
+      },
+      {
+        "seg": "n29",
+        "src": "public/audio/en/cst4d-seg/n29.mp3",
+        "dur": 33,
+        "hash": "298f44930549",
+        "chars": 522
+      },
+      {
+        "seg": "n30",
+        "src": "public/audio/en/cst4d-seg/n30.mp3",
+        "dur": 40,
+        "hash": "12b9577ab2b8",
+        "chars": 585
+      },
+      {
+        "seg": "n31",
+        "src": "public/audio/en/cst4d-seg/n31.mp3",
+        "dur": 16,
+        "hash": "861e9a9e5021",
+        "chars": 286
+      },
+      {
+        "seg": "n32",
+        "src": "public/audio/en/cst4d-seg/n32.mp3",
+        "dur": 23,
+        "hash": "c10ab94be225",
+        "chars": 324
+      },
+      {
+        "seg": "n33",
+        "src": "public/audio/en/cst4d-seg/n33.mp3",
+        "dur": 9,
+        "hash": "c26cb0a11887",
+        "chars": 70
+      },
+      {
+        "seg": "n36",
+        "src": "public/audio/en/cst4d-seg/n36.mp3",
+        "dur": 37,
+        "hash": "ebf08075a89d",
+        "chars": 579
+      },
+      {
+        "seg": "n37",
+        "src": "public/audio/en/cst4d-seg/n37.mp3",
+        "dur": 19,
+        "hash": "470e4cba5aed",
+        "chars": 259
+      },
+      {
+        "seg": "n38",
+        "src": "public/audio/en/cst4d-seg/n38.mp3",
+        "dur": 2,
+        "hash": "ce3ec7bede04",
+        "chars": 18
+      },
+      {
+        "seg": "n39",
+        "src": "public/audio/en/cst4d-seg/n39.mp3",
+        "dur": 28,
+        "hash": "c9580df5303e",
+        "chars": 433
+      },
+      {
+        "seg": "n40",
+        "src": "public/audio/en/cst4d-seg/n40.mp3",
+        "dur": 23,
+        "hash": "d56d71e0d963",
+        "chars": 336
+      },
+      {
+        "seg": "n41",
+        "src": "public/audio/en/cst4d-seg/n41.mp3",
+        "dur": 30,
+        "hash": "a824f595f3c5",
+        "chars": 451
+      },
+      {
+        "seg": "n42",
+        "src": "public/audio/en/cst4d-seg/n42.mp3",
+        "dur": 9,
+        "hash": "ce609e54e44f",
+        "chars": 139
+      },
+      {
+        "seg": "n45",
+        "src": "public/audio/en/cst4d-seg/n45.mp3",
+        "dur": 1,
+        "hash": "c8a399d532c9",
+        "chars": 10
+      },
+      {
+        "seg": "n46",
+        "src": "public/audio/en/cst4d-seg/n46.mp3",
+        "dur": 27,
+        "hash": "6889912691ba",
+        "chars": 408
+      },
+      {
+        "seg": "n47",
+        "src": "public/audio/en/cst4d-seg/n47.mp3",
+        "dur": 17,
+        "hash": "daeeb4cdcb98",
+        "chars": 269
+      },
+      {
+        "seg": "n49",
+        "src": "public/audio/en/cst4d-seg/n49.mp3",
+        "dur": 18,
+        "hash": "853ff30338ab",
+        "chars": 302
+      },
+      {
+        "seg": "n50",
+        "src": "public/audio/en/cst4d-seg/n50.mp3",
+        "dur": 22,
+        "hash": "0940fe6b2bb3",
+        "chars": 323
+      },
+      {
+        "seg": "n51",
+        "src": "public/audio/en/cst4d-seg/n51.mp3",
+        "dur": 9,
+        "hash": "00430971684b",
+        "chars": 163
+      },
+      {
+        "seg": "n52",
+        "src": "public/audio/en/cst4d-seg/n52.mp3",
+        "dur": 1,
+        "hash": "c60dbe001a06",
+        "chars": 13
+      },
+      {
+        "seg": "n53",
+        "src": "public/audio/en/cst4d-seg/n53.mp3",
+        "dur": 13,
+        "hash": "23df6d492fc3",
+        "chars": 211
+      },
+      {
+        "seg": "n54",
+        "src": "public/audio/en/cst4d-seg/n54.mp3",
+        "dur": 20,
+        "hash": "83167c7b4410",
+        "chars": 325
+      },
+      {
+        "seg": "n55",
+        "src": "public/audio/en/cst4d-seg/n55.mp3",
+        "dur": 12,
+        "hash": "4662d8cd19d1",
+        "chars": 159
+      },
+      {
+        "seg": "n56",
+        "src": "public/audio/en/cst4d-seg/n56.mp3",
+        "dur": 37,
+        "hash": "d28f003accf3",
+        "chars": 587
+      },
+      {
+        "seg": "n58",
+        "src": "public/audio/en/cst4d-seg/n58.mp3",
+        "dur": 27,
+        "hash": "88278cdf9e26",
+        "chars": 415
+      },
+      {
+        "seg": "n59",
+        "src": "public/audio/en/cst4d-seg/n59.mp3",
+        "dur": 45,
+        "hash": "aedfc59e9a3a",
+        "chars": 683
+      },
+      {
+        "seg": "n60",
+        "src": "public/audio/en/cst4d-seg/n60.mp3",
+        "dur": 29,
+        "hash": "b9ed01ae5217",
+        "chars": 462
+      },
+      {
+        "seg": "n62",
+        "src": "public/audio/en/cst4d-seg/n62.mp3",
+        "dur": 24,
+        "hash": "03d4db3b8f70",
+        "chars": 395
+      },
+      {
+        "seg": "n63",
+        "src": "public/audio/en/cst4d-seg/n63.mp3",
+        "dur": 40,
+        "hash": "3ce2b4f3e3ae",
+        "chars": 603
+      },
+      {
+        "seg": "n64",
+        "src": "public/audio/en/cst4d-seg/n64.mp3",
+        "dur": 28,
+        "hash": "8ca790c1110a",
+        "chars": 468
+      },
+      {
+        "seg": "n65",
+        "src": "public/audio/en/cst4d-seg/n65.mp3",
+        "dur": 56,
+        "hash": "5145b0e318e8",
+        "chars": 969
+      },
+      {
+        "seg": "n66",
+        "src": "public/audio/en/cst4d-seg/n66.mp3",
+        "dur": 18,
+        "hash": "17867c5315e8",
+        "chars": 310
+      },
+      {
+        "seg": "n67",
+        "src": "public/audio/en/cst4d-seg/n67.mp3",
+        "dur": 17,
+        "hash": "214180f4018c",
+        "chars": 269
+      },
+      {
+        "seg": "n68",
+        "src": "public/audio/en/cst4d-seg/n68.mp3",
+        "dur": 2,
+        "hash": "f412fdb7da5e",
+        "chars": 21
+      },
+      {
+        "seg": "n69",
+        "src": "public/audio/en/cst4d-seg/n69.mp3",
+        "dur": 31,
+        "hash": "cf8c426db21e",
+        "chars": 508
+      },
+      {
+        "seg": "n70",
+        "src": "public/audio/en/cst4d-seg/n70.mp3",
+        "dur": 12,
+        "hash": "d77eb36d6ef3",
+        "chars": 173
+      },
+      {
+        "seg": "n71",
+        "src": "public/audio/en/cst4d-seg/n71.mp3",
+        "dur": 33,
+        "hash": "974431787857",
+        "chars": 558
+      },
+      {
+        "seg": "n72",
+        "src": "public/audio/en/cst4d-seg/n72.mp3",
+        "dur": 31,
+        "hash": "d42b8a5aa566",
+        "chars": 502
+      },
+      {
+        "seg": "n73",
+        "src": "public/audio/en/cst4d-seg/n73.mp3",
+        "dur": 26,
+        "hash": "51fa12a76545",
+        "chars": 398
+      },
+      {
+        "seg": "n74",
+        "src": "public/audio/en/cst4d-seg/n74.mp3",
+        "dur": 4,
+        "hash": "788f68783162",
+        "chars": 48
+      },
+      {
+        "seg": "n75",
+        "src": "public/audio/en/cst4d-seg/n75.mp3",
+        "dur": 20,
+        "hash": "6ece43130588",
+        "chars": 316
+      },
+      {
+        "seg": "n76",
+        "src": "public/audio/en/cst4d-seg/n76.mp3",
+        "dur": 2,
+        "hash": "f1bd9cabe285",
+        "chars": 24
+      },
+      {
+        "seg": "n77",
+        "src": "public/audio/en/cst4d-seg/n77.mp3",
+        "dur": 11,
+        "hash": "04070ce3f8ff",
+        "chars": 178
+      },
+      {
+        "seg": "n78",
+        "src": "public/audio/en/cst4d-seg/n78.mp3",
+        "dur": 15,
+        "hash": "ca84d282c77f",
+        "chars": 262
+      },
+      {
+        "seg": "n79",
+        "src": "public/audio/en/cst4d-seg/n79.mp3",
+        "dur": 8,
+        "hash": "675f39ca0ae2",
+        "chars": 124
+      },
+      {
+        "seg": "n80",
+        "src": "public/audio/en/cst4d-seg/n80.mp3",
+        "dur": 21,
+        "hash": "b874487465f6",
+        "chars": 369
+      }
+    ],
+    "duration_sec": 1600
+  }
+}

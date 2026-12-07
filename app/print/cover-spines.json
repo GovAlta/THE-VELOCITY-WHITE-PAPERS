@@ -1,0 +1,6 @@
+{
+  "_note": "Per-locale hardcover SPINE width in inches, from Blurb's cover calculator for the CURRENT interior page count + paper. The spine is the ONLY cover dimension that changes with page count, so update these whenever the page count changes: run Blurb's calculator for your page count + paper, copy the 'Gutter / Spine' width here. The cover build REQUIRES a value per locale (it will not guess). Env vars SPINE_W_<LOCALE> override an entry; or set COVER_W_<LOCALE>/COVER_H_<LOCALE> to Blurb's exact final cover size (e.g. if you change paper/trim, which also changes the panel width and height).",
+  "_blurb_config": "8x10 Hardcover, ImageWrap, Standard Trade Paper, matte",
+  "en": { "spineW": 0.92, "pages": 260, "coverW": 18.17, "coverH": 10.861 },
+  "fr": { "spineW": 0.875, "pages": 280, "coverW": 18.125, "coverH": 10.861, "_stale": "FR is now 282 pages — get Blurb's spine for 282 and update spineW + coverW" }
+}

@@ -1,0 +1,128 @@
+{
+  "paper_id": "abc5m",
+  "locale": "es",
+  "slot": "fig-evolve",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/abc5m/es/fig-evolve.jpg",
+    "height": 640,
+    "lanes": [
+      {
+        "x": 30,
+        "y": 30,
+        "w": 750,
+        "h": 520,
+        "label": "EVOLUCIÓN DESDE DENTRO"
+      },
+      {
+        "x": 820,
+        "y": 30,
+        "w": 750,
+        "h": 520,
+        "label": "EVOLUCIÓN DESDE FUERA"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "w1",
+        "x": 205,
+        "y": 110,
+        "w": 400,
+        "h": 130,
+        "title": "El flujo de trabajo",
+        "lines": [
+          "lee su última ejecución, se modifica,",
+          "se ejecuta de nuevo y guarda los resultados"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "db",
+        "x": 205,
+        "y": 380,
+        "w": 400,
+        "h": 120,
+        "title": "Una base de datos",
+        "lines": [
+          "éxitos, fallos y comentarios",
+          "se conservan para la próxima generación"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "ag",
+        "x": 995,
+        "y": 110,
+        "w": 400,
+        "h": 130,
+        "title": "Un agente desde fuera",
+        "lines": [
+          "observa cada ejecución y",
+          "selecciona los rasgos más beneficiosos"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "w2",
+        "x": 995,
+        "y": 380,
+        "w": 400,
+        "h": 120,
+        "title": "El flujo de trabajo",
+        "lines": [
+          "se modifica su cuerpo",
+          "entre ejecuciones"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "db",
+        "to": "w1",
+        "fromSide": "t",
+        "toSide": "b",
+        "shift": -90,
+        "label": "lee",
+        "labelDx": -50,
+        "labelDy": 4
+      },
+      {
+        "from": "w1",
+        "to": "db",
+        "fromSide": "b",
+        "toSide": "t",
+        "shift": 90,
+        "label": "guarda",
+        "labelDx": 50,
+        "labelDy": 4
+      },
+      {
+        "from": "w2",
+        "to": "ag",
+        "fromSide": "t",
+        "toSide": "b",
+        "shift": -90,
+        "label": "observa",
+        "labelDx": -62,
+        "labelDy": 4
+      },
+      {
+        "from": "ag",
+        "to": "w2",
+        "fromSide": "b",
+        "toSide": "t",
+        "shift": 90,
+        "label": "modifica, mediante\nel servidor MCP",
+        "labelDx": 100,
+        "labelDy": -4,
+        "tone": "rust"
+      }
+    ],
+    "note": "CIEN EJECUCIONES SON CIEN GENERACIONES."
+  },
+  "generated_at": "2026-12-07T05:37:09.357Z",
+  "bytes_jpg": 88836,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

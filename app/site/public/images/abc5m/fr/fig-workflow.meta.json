@@ -1,0 +1,113 @@
+{
+  "paper_id": "abc5m",
+  "locale": "fr",
+  "slot": "fig-workflow",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/abc5m/fr/fig-workflow.jpg",
+    "height": 520,
+    "nodes": [
+      {
+        "id": "s",
+        "x": 40,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Recherche Web",
+        "lines": [
+          "Brave ou Perplexity",
+          "interroge Internet"
+        ]
+      },
+      {
+        "id": "r",
+        "x": 440,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Agent lecteur",
+        "lines": [
+          "lit les résultats"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "st",
+        "x": 840,
+        "y": 70,
+        "w": 330,
+        "h": 120,
+        "title": "Agent stratège",
+        "lines": [
+          "prépare une stratégie"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "i",
+        "x": 1240,
+        "y": 70,
+        "w": 320,
+        "h": 120,
+        "title": "Génération d’image",
+        "lines": [
+          "crée une infographie"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "d",
+        "x": 440,
+        "y": 300,
+        "w": 330,
+        "h": 120,
+        "title": "Extraction de la base",
+        "lines": [
+          "récupère les dossiers"
+        ]
+      },
+      {
+        "id": "t",
+        "x": 840,
+        "y": 300,
+        "w": 330,
+        "h": 120,
+        "title": "Tableau",
+        "lines": [
+          "rempli depuis la base"
+        ],
+        "tone": "navy"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "s",
+        "to": "r"
+      },
+      {
+        "from": "r",
+        "to": "st"
+      },
+      {
+        "from": "st",
+        "to": "i"
+      },
+      {
+        "from": "d",
+        "to": "t"
+      },
+      {
+        "from": "st",
+        "to": "t",
+        "fromSide": "b",
+        "toSide": "t",
+        "dashed": true
+      }
+    ],
+    "note": "CHAQUE BLOC EST UNE ÉTAPE. UNE PERSONNE PEUT LIRE LE FLUX COMME UN PLAN DIRECTEUR, LE RELANCER ET LE PARTAGER."
+  },
+  "generated_at": "2026-12-07T05:37:17.517Z",
+  "bytes_jpg": 58330,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}

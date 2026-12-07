@@ -1,0 +1,125 @@
+{
+  "paper_id": "abc5m",
+  "locale": "en",
+  "slot": "fig-body",
+  "external": true,
+  "source": "Drawn by code: scripts/draw-diagram.mjs (no image model)",
+  "spec": {
+    "out": "public/images/abc5m/en/fig-body.jpg",
+    "height": 640,
+    "lanes": [
+      {
+        "x": 30,
+        "y": 300,
+        "w": 1540,
+        "h": 250,
+        "label": ""
+      }
+    ],
+    "nodes": [
+      {
+        "id": "pf",
+        "x": 450,
+        "y": 40,
+        "w": 700,
+        "h": 130,
+        "title": "A self-driven intelligence layer",
+        "lines": [
+          "the prefrontal cortex: an autonomous agent applies the evals",
+          "and gathers the output"
+        ],
+        "tone": "navy"
+      },
+      {
+        "id": "a",
+        "x": 60,
+        "y": 380,
+        "w": 340,
+        "h": 130,
+        "title": "On a schedule",
+        "lines": [
+          "wakes up every morning",
+          "or every hour"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "b",
+        "x": 440,
+        "y": 380,
+        "w": 340,
+        "h": 130,
+        "title": "On a webhook",
+        "lines": [
+          "another system calls it and",
+          "is told when the run ends"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "c",
+        "x": 820,
+        "y": 380,
+        "w": 340,
+        "h": 130,
+        "title": "With a call-out",
+        "lines": [
+          "when a run ends, it tells",
+          "the next system"
+        ],
+        "tone": "rust"
+      },
+      {
+        "id": "d",
+        "x": 1200,
+        "y": 380,
+        "w": 340,
+        "h": 130,
+        "title": "Started by an agent",
+        "lines": [
+          "an agent builds, runs",
+          "and changes it"
+        ],
+        "tone": "rust"
+      }
+    ],
+    "arrows": [
+      {
+        "from": "pf",
+        "to": "a",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 240,
+        "dashed": true
+      },
+      {
+        "from": "pf",
+        "to": "b",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 240,
+        "dashed": true
+      },
+      {
+        "from": "pf",
+        "to": "c",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 240,
+        "dashed": true
+      },
+      {
+        "from": "pf",
+        "to": "d",
+        "fromSide": "b",
+        "toSide": "t",
+        "mid": 240,
+        "dashed": true
+      }
+    ],
+    "note": "THE ORGANS AND OPERATIONS: WORKFLOWS THAT RUN ON THEIR OWN TRIGGERS AND CYCLES."
+  },
+  "generated_at": "2026-11-30T22:37:47.345Z",
+  "bytes_jpg": 91353,
+  "provenance_note": "A box-and-arrow diagram drawn by code from a written spec. Drawn by code because an image model does not letter or connect a technical diagram reliably."
+}
